@@ -1,5 +1,5 @@
 window.MARIN_RESEARCH = {
-  "snapshot": "2026-11-28",
+  "snapshot": "2026-11-29",
   "coverageStart": "2026-08-29",
   "language": "en",
   "importedThrough": "2026-09-22",
@@ -5176,6 +5176,192 @@ window.MARIN_RESEARCH = {
       "url": "https://github.com/marin-community/marin/issues/12427",
       "title": "Newly published standup for the week ending November20",
       "kind": "standup"
+    },
+    {
+      "id": "M863",
+      "url": "https://github.com/marin-community/marin/issues/12103#issuecomment-7252809099",
+      "title": "Mochi S/L3/L10 study recipe, checkpoint selection and launch boundaries",
+      "kind": "issue"
+    },
+    {
+      "id": "M864",
+      "url": "https://github.com/marin-community/marin-logbooks/issues/91#issuecomment-7256750037",
+      "title": "L3 final Micro210 result and later sandbox-memory lead",
+      "kind": "issue"
+    },
+    {
+      "id": "M865",
+      "url": "https://github.com/marin-community/marin-logbooks/issues/91#issuecomment-7254838241",
+      "title": "Ratio-preserving LR arms prepared under an unchanged launch hold",
+      "kind": "issue"
+    },
+    {
+      "id": "M866",
+      "url": "https://github.com/marin-community/marin/issues/12438#issuecomment-7253492532",
+      "title": "Matched fifty-update weight-movement comparison corrects window mismatch",
+      "kind": "issue"
+    },
+    {
+      "id": "M867",
+      "url": "https://github.com/marin-community/marin/issues/12438#issuecomment-7254826877",
+      "title": "Output head and token-embedding optimizer grouping correction",
+      "kind": "issue"
+    },
+    {
+      "id": "M868",
+      "url": "https://github.com/marin-community/marin/issues/12103#issuecomment-7254516256",
+      "title": "Noise-only optimizer model limits interpretations of net movement",
+      "kind": "issue"
+    },
+    {
+      "id": "M869",
+      "url": "https://github.com/marin-community/marin-logbooks/issues/91#issuecomment-7246845737",
+      "title": "Campaign mix033 final50 frozen Micro210 result",
+      "kind": "issue"
+    },
+    {
+      "id": "M870",
+      "url": "https://github.com/marin-community/marin-logbooks/issues/91#issuecomment-7248965249",
+      "title": "Campaign mix019 final50 frozen Micro210 result",
+      "kind": "issue"
+    },
+    {
+      "id": "M871",
+      "url": "https://github.com/marin-community/marin-logbooks/issues/91#issuecomment-7243897090",
+      "title": "Completed exports reused for manifest-binding evaluation recovery",
+      "kind": "issue"
+    },
+    {
+      "id": "M872",
+      "url": "https://github.com/marin-community/marin-logbooks/issues/91#issuecomment-7246632565",
+      "title": "Campaign .726 OOM after step49 without final50 or export",
+      "kind": "issue"
+    },
+    {
+      "id": "M873",
+      "url": "https://github.com/marin-community/marin-logbooks/issues/91#issuecomment-7246788259",
+      "title": "Container-memory comparison leaves allocator ownership unresolved",
+      "kind": "issue"
+    },
+    {
+      "id": "M874",
+      "url": "https://github.com/marin-community/marin-logbooks/issues/91#issuecomment-7246490961",
+      "title": "Calibforge source-feedback masking census and retained-trajectory limits",
+      "kind": "issue"
+    },
+    {
+      "id": "M875",
+      "url": "https://github.com/marin-community/marin-logbooks/issues/91#issuecomment-7246089980",
+      "title": "Low-yield Calibforge rollout supply and bounded slowdown diagnosis",
+      "kind": "issue"
+    },
+    {
+      "id": "M876",
+      "url": "https://github.com/marin-community/marin/issues/12438#issuecomment-7248685861",
+      "title": "Seven public Snowball releases do not support a total-movement score ordering",
+      "kind": "issue"
+    },
+    {
+      "id": "M877",
+      "url": "https://github.com/marin-community/marin/issues/12438#issuecomment-7248658475",
+      "title": "Snowball Exp7 released configuration and five scaled expert banks",
+      "kind": "issue"
+    },
+    {
+      "id": "M878",
+      "url": "https://github.com/marin-community/marin/issues/12267#issuecomment-7255211688",
+      "title": "Plain-decoding gate threshold falls within observed self-variation",
+      "kind": "issue"
+    },
+    {
+      "id": "M879",
+      "url": "https://github.com/marin-community/marin/issues/12465",
+      "title": "Golden and empty controls miss known answer-grading defects",
+      "kind": "issue"
+    },
+    {
+      "id": "M880",
+      "url": "https://github.com/marin-community/marin/issues/12458",
+      "title": "Reasoning Gym accepts unevaluated integral and polynomial objects",
+      "kind": "issue"
+    },
+    {
+      "id": "M881",
+      "url": "https://github.com/marin-community/marin/issues/12464",
+      "title": "Proposed staged Mochi context-management measurement and training",
+      "kind": "issue"
+    },
+    {
+      "id": "M882",
+      "url": "https://github.com/marin-community/marin/issues/12444",
+      "title": "Surviving inference workers lose auxiliary metadata after broker restart",
+      "kind": "issue"
+    },
+    {
+      "id": "M883",
+      "url": "https://github.com/marin-community/marin/pull/12450",
+      "title": "Open retained rollout-rejection diagnostics",
+      "kind": "pr"
+    },
+    {
+      "id": "M884",
+      "url": "https://github.com/marin-community/marin/pull/12463",
+      "title": "Open trajectory loss and reward-baseline eligibility fields",
+      "kind": "pr"
+    },
+    {
+      "id": "M885",
+      "url": "https://github.com/marin-community/marin/pull/12442",
+      "title": "Open checkpoint lock-holder timeout repair",
+      "kind": "pr"
+    },
+    {
+      "id": "M886",
+      "url": "https://github.com/marin-community/marin/pull/12457",
+      "title": "Open bounded commit waves and abandoned-checkpoint cleanup",
+      "kind": "pr"
+    },
+    {
+      "id": "M887",
+      "url": "https://github.com/marin-community/marin/pull/12459",
+      "title": "Open MI355X native RCCL and launcher hardening",
+      "kind": "pr"
+    },
+    {
+      "id": "M888",
+      "url": "https://github.com/marin-community/marin/pull/11776",
+      "title": "Merged opt-in Snowball serving-parity preset and dtype-preserving conversion",
+      "kind": "pr"
+    },
+    {
+      "id": "M889",
+      "url": "https://github.com/marin-community/marin/pull/12445",
+      "title": "Open broker metadata renewal on worker heartbeats",
+      "kind": "pr"
+    },
+    {
+      "id": "M890",
+      "url": "https://github.com/marin-community/marin/pull/12454",
+      "title": "Merged launch-document census test removal",
+      "kind": "pr"
+    },
+    {
+      "id": "M891",
+      "url": "https://github.com/marin-community/marin/pull/12452",
+      "title": "Merged projected CoreWeave quota-warning rule",
+      "kind": "pr"
+    },
+    {
+      "id": "M892",
+      "url": "https://huggingface.co/open-athena/Snowball-LongLoop-Round6-2026.11.27.703/blob/348ee43ce17cae5f9505a9b0a532837a22e717de/config.json",
+      "title": "Pinned Exp7 public Snowball release config",
+      "kind": "code"
+    },
+    {
+      "id": "M893",
+      "url": "https://huggingface.co/open-athena/snowball-67b-a2b-base-262k-qk175-skew8/blob/3bbf729f0555965c8667600ee91c3c109ac21b19/config.json",
+      "title": "Pinned public Snowball base config",
+      "kind": "code"
     }
   ],
   "claimGroups": [
@@ -5245,7 +5431,8 @@ window.MARIN_RESEARCH = {
           "The #12185 wheel pin and #12192 restore metadata fix are merged. #12194 includes the opt-in chunked PPO/memory-preflight implementation; two later #12193 guards remain branch-only. #12167 TaskSpec migration and #12238 candidate-error grading repair are accepted repository changes with bounded tests, not demonstrated full long-loop production adoption.",
           "Public launch and first-update lineage confirm Mochi .131 running after an explicit gate waiver, not a passed numerical control; this is the named post-training round, not resumed Hero pretraining. DSpark preset, Snowball long-memory layout, math/Go/DS-1000 grading repairs and released-policy code-tag rule are merged repository changes.",
           "Hero multi-context evaluation, fixed FP32 row policy normalization, policy launch/status/verify and controller checkpoint-failure alert code are accepted repository changes. Their merges do not establish live GPU adoption, corrected historical loss or alert delivery. .131 selected34 export/evaluation has a later public preservation/seal receipt.",
-          "Top-level Arrow text-width alignment and spare-prompt parity fixture fixes are merged. Their accepted code does not establish resumed mix-009 training, a completed four-H100 parity rerun or Hero production adoption."
+          "Top-level Arrow text-width alignment and spare-prompt parity fixture fixes are merged. Their accepted code does not establish resumed mix-009 training, a completed four-H100 parity rerun or Hero production adoption.",
+          "The opt-in Snowball four-node32K serving-parity preset and dtype-preserving import diagnostics are merged; existing presets retain defaults. Separately projected-quota warning code and deletion of the launch-document census tests are accepted, with removed per-preset coverage acknowledged. No new production parity, alert-delivery or blanket launcher qualification follows."
         ]
       },
       "sourceIds": [
@@ -5510,7 +5697,10 @@ window.MARIN_RESEARCH = {
         "M833",
         "M809",
         "M855",
-        "M856"
+        "M856",
+        "M888",
+        "M891",
+        "M890"
       ],
       "reviewStatus": "reviewed"
     },
@@ -5557,7 +5747,8 @@ window.MARIN_RESEARCH = {
           "Full Mochi post-training qualification, downstream validation of teacher distillation and clean benchmark comparisons remain future work. The distillation and newer serving presets remain open proposals.",
           "The consolidated artifact loop, cross-rank executable guard, memory-layout refresh and host-rebind barrier remain open. Sustained Mochi RL, full GPU restart and revised clean evaluation policies remain future work.",
           "Byte-weighted BPB, shared partial-output deadline behavior, offline multilingual coding agents/separate verifier and native Micro210 binding remain open. GPU partial-abort validation and training-clock issues remain unresolved; no finalized November 30 policy or live alert deployment is established.",
-          "Asynchronous checkpoint publication, lexical training decontamination, the no-detected-copy LiveCodeBench subset, evaluation release manifests and lease-lost writer guards remain open. Next-Hero MFU gains are profile-dependent projections, with fresh shapes and loss parity still required."
+          "Asynchronous checkpoint publication, lexical training decontamination, the no-detected-copy LiveCodeBench subset, evaluation release manifests and lease-lost writer guards remain open. Next-Hero MFU gains are profile-dependent projections, with fresh shapes and loss parity still required.",
+          "Broker metadata renewal, per-holder checkpoint timeout, manifest waves/abandoned-save cleanup, AMD launcher hardening and retained eligibility/rejection telemetry remain open main PRs. Long-loop telemetry is forward-only. Context-compaction work is a staged measurement/training plan, not a new capability result."
         ]
       },
       "sourceIds": [
@@ -5793,7 +5984,14 @@ window.MARIN_RESEARCH = {
         "M853",
         "M858",
         "M861",
-        "M857"
+        "M857",
+        "M889",
+        "M885",
+        "M886",
+        "M887",
+        "M883",
+        "M884",
+        "M881"
       ],
       "reviewStatus": "reviewed"
     },
@@ -5860,7 +6058,7 @@ window.MARIN_RESEARCH = {
           "A longer full-Mochi trial completed one real update before operator termination; the full-step rollout rate was73.378tokens/s/GPU, not the synthetic-serving peak. Snowball sizing hit checkpoint host OOM after two steps. Fixed-weight MMLU-Pro prompt controls show large scoring effects on two Snowball models.",
           "A public snapshot reports Mochi .123 through step11 and .124 failing atstep4 after a shorter measured evaluation cycle. Short Snowball sizing,32-tokenTPUreplay,encoderdecontamination andgraderdiagnostics remainboundedoperatorreports,notproductionqualitygains.",
           "Mochi .129 best 24 now reports267/434 pass@1 with full coverage after rule-based recovery; parent V5 SFT is247/431 under the same policy but different coverage. Batch-invariance diagnostics are exact on the fixed panel; FA2 alone still fails. BixBench offline regrades are new artifacts, and zero-response timing evidence distinguishes lost partial work from presumed queue starvation.",
-          "Exp7 has terminal RL22 reward0.3550 versus its later published SFT655 baseline0.3756 on the same policy, with serving-region and coverage limits. Campaign .715 reports pooled reward0.6118904207 on422/434, not binary pass@1. Guardian sixteen-pool qualification passes and .726 is submitted without a first-update receipt. Polaris upstream-reference census finds1433 raises; wider source-format and grader-isolation defects remain bounded audits."
+          "Exp7 terminal RL22/SFT655 remains0.3550/0.3756 with serving/export confounds. Campaign .719/.721 finish at pooled reward0.58623/0.56138 with431/432 of434 scored. L3 .732 reports0.56671 on432/434 versus prior .7150.61189 on422/434. Matched50-update movement scales roughly3x in MuonH groups, not fixed-Adam groups. .726 reaches49 then OOMs without final50/export. Calibforge sampled feedback mostly fails; no clean mixture benefit follows."
         ]
       },
       "sourceIds": [
@@ -6067,7 +6265,14 @@ window.MARIN_RESEARCH = {
         "M839",
         "M841",
         "M843",
-        "M848"
+        "M848",
+        "M869",
+        "M870",
+        "M864",
+        "M866",
+        "M867",
+        "M872",
+        "M874"
       ],
       "reviewStatus": "reviewed"
     },
@@ -6132,7 +6337,7 @@ window.MARIN_RESEARCH = {
           "The old Mochi/Snowball SFT-to-RL contrast does not isolate model, data or optimizer causes. Cache-off cross-rank mismatch shows prefix caching is not necessary for that discrepancy, without identifying an arithmetic root cause. Saved-response regrading changes scores without model learning; partial-test timings do not certify production speed.",
           "The complete invariance bundle succeeds where FA2 alone does not; this does not identify a unique arithmetic cause or establish DSpark/trainer parity. Same-policy small-panel aggregates with different coverage/recovery are not a paired causal training effect. Recorded zero tokens need not mean no generation, and masked unavailable rewards are not trained negative examples.",
           "Different recipe, coverage, recovery history and grader populations prevent attributing the .131/.129 aggregate difference to DSpark. Zero antithrash exposure does not estimate active-penalty efficacy. Byte-weighted ratio repair is not a universal correction factor for existing Hero metrics, and network-assisted benchmark passes are not unaided solves.",
-          "The BF16 weight-movement explanation is an untested hypothesis across confounded recipes. Reward means, binary pass@1 and benchmark macro means are different statistics; their values cannot be directly ranked. Source-copy matches before sampling do not establish actual training exposure, and source shares in clipped SFT review are not defect prevalence."
+          "Seven public Snowball post-RL releases do not support a simple total-distance/SFT-score ordering; BF16 effects differ by parameter group and private SFT stages remain unseen. Exp7 export scale/bank differences are confounders, not proven causes. A fixed max numerical gate lies inside plain-serving variation; modelled power and new calibration are proposals. Constructed grader probes are not model exploit frequencies."
         ]
       },
       "sourceIds": [
@@ -6295,7 +6500,11 @@ window.MARIN_RESEARCH = {
         "M837",
         "M838",
         "M852",
-        "M849"
+        "M849",
+        "M876",
+        "M877",
+        "M878",
+        "M879"
       ],
       "reviewStatus": "reviewed"
     },
@@ -6346,7 +6555,7 @@ window.MARIN_RESEARCH = {
           "The averaged65K public export has generation_parity_tested=false. Its default selection does not establish validated generation, clean quality gains or finalSFT publication.",
           "Current sustained Mochi reliability, full GPU native restart, corrected .124 drain-run outcomes, truly saturated long-cycle Snowball sizing, complete nativeRLintegration,full-corpusdecontamination andcleanqualitygainsremainunverified.",
           "Clean paired Mochi holdout gains, complete contamination exclusion, private-test loss, full GPU optimizer restore, main-preset handoff and broad corrected evaluation rankings remain unverified.",
-          "Polaris retained-source qualification remains unresolved despite small passing controls; the exact retained census and native full replay are not established. Anonymous RL/Exp7 W&B remains unreadable. The removed .721 measurement checkpoint recovery, .726 actual-agent gate/first update, archive-upload incident impact, same-serving Exp7 repeat and proposed fixes’ production adoption remain unknown."
+          "Polaris retained-source native qualification and exact census remain unresolved; anonymous RL/Exp7 W&B is null. .726 allocation ownership and recovery, S cgroup-churn lead/fix, clean ratio-preserving LR outcomes, deleted measurement-input recovery, whole-population rejected causes and actual SFT655 consumed/export configuration remain unknown."
         ]
       },
       "sourceIds": [
@@ -6586,12 +6795,346 @@ window.MARIN_RESEARCH = {
         "M841",
         "M839",
         "M840",
-        "M836"
+        "M836",
+        "M872",
+        "M873",
+        "M864",
+        "M874",
+        "M877"
       ],
       "reviewStatus": "reviewed"
     }
   ],
   "updates": [
+    {
+      "id": "event-2026-11-29-lr3-final-small-panel",
+      "date": "2026-11-29",
+      "status": "experimental",
+      "title": {
+        "en": "Tripling one learning rate does not improve the first completed Mochi comparison"
+      },
+      "detail": {
+        "en": "The first completed higher-learning-rate arm scores below the earlier Mochi control on the frozen small evaluation panel. This supplies an outcome for the optimizer study, but one arm with incomplete coverage does not establish an optimal learning rate. L3 .732 final50 reports pooled scored-attempt reward0.5667113168 on432/434, two infrastructure exclusions, versus the earlier .715 control0.6118904207 on422/434, a descriptive difference of about-0.04518. Both start from the actual exp3-v5-bankadam SFT2100 initializer and the same93338-row pool; MuonH LR changes1e-5 to3e-5 while ordinary Adam stays2.307692307692308e-6, with clip0.5, staleness3, batch64x8 and constant schedule. This changes the relative optimizer-group balance too. The fixed-seed200-row validation subset remains in training, so its curve is not an unseen holdout; current first validations attempt194, with183 scored for S at50/100. S trains toward150, L10 is still training, and ratio-preserving arms are prepared or held, not completed results. L3 training ends50 without OOM; the final evaluation completes07:58EST November29. The public receipt pins the model manifest and matching EvalDash mean, not binary pass@1. No paired significance estimate or same-coverage causal benefit is established."
+      },
+      "sourceIds": [
+        "M863",
+        "M864",
+        "M865"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-11-29T14:09:41Z",
+      "concept": {
+        "en": "Changing one optimizer rate can also change the balance between parameter groups. A training-included validation curve is not an independent test."
+      },
+      "exercise": {
+        "en": "Which same-step, same-coverage and ratio-preserving controls would help interpret the next result?"
+      }
+    },
+    {
+      "id": "event-2026-11-29-matched-window-weight-movement",
+      "date": "2026-11-29",
+      "status": "experimental",
+      "title": {
+        "en": "Equal-length checkpoint comparisons show the higher learning rate actually moves the intended weights more"
+      },
+      "detail": {
+        "en": "A corrected comparison shows that tripling the MuonH rate produces roughly three times the net movement in its parameter groups. This checks that the intervention reached the weights, while movement alone says nothing about improved model quality. The read-only study compares each arm from the same initializer to step50, replacing an interim1.8x ratio that mixed a50-update net with short windows. Attention moves3.06x, expert banks3.10x and shared dense matrices3.06x; these are net displacement divided by50, not mean lengths of individual updates. A later tensor-level correction separates the output head, which follows the MuonH rate at about2.9-3.2x, from token embeddings on fixed ordinary Adam at about0.9-1.0x. Router movement is1.01x; ordinary-Adam norm vectors and convolution gates stay about1x. A noise-only momentum model can reproduce much of the window-cancellation pattern, so it does not demonstrate aligned learning directions. Its predictions and percentages are model-dependent. The later completed L3 evaluation supersedes the movement comment’s earlier pending-evaluation state; no quality gain follows from larger movement."
+      },
+      "sourceIds": [
+        "M866",
+        "M867",
+        "M868",
+        "M864"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-11-29T14:09:41Z",
+      "concept": {
+        "en": "Net displacement can shrink through cancellation over a long window. Match window length and separate tensors that follow different optimizer rules."
+      },
+      "exercise": {
+        "en": "Why can a larger fifty-update net prove exposure to a changed rate without proving useful learning?"
+      }
+    },
+    {
+      "id": "event-2026-11-29-two-campaign-final-evaluations",
+      "date": "2026-11-29",
+      "status": "experimental",
+      "title": {
+        "en": "Two more data-mix trials finish evaluation below the recorded supervised baseline"
+      },
+      "detail": {
+        "en": "Two additional Mochi data-mixture trials now have completed frozen-panel results, both below the recorded supervised baseline. This closes their export-and-evaluation gap without showing that a particular source caused the difference. Mix033 .719 final50 reports pooled reward0.5862276597 with431/434 scored, three TB2 attempts unscored, versus recorded SFT0.5971, a difference of-0.0108723403. Mix019 .721 final50 reports0.5613785184 with432/434, two TB2 absences, a difference of-0.0357214816 versus that baseline and-0.0505119023 versus .715. These are scored-attempt-weighted rewards, not binary pass rates or equal-benchmark means. Training and export complete; standalone canonical evaluations reuse those exports after an original model-manifest binding failure. A long-loop branch fix selects the native SkyRL manifest with the SFT serving profile; it reports63 focused tests and bounded broader checks, with an existing serialization failure reproduced on the parent. No retraining, duplicate export or repaired historical comparison is implied. The public result receipts report pinned model/policy digest readback; login-only raw archives were not independently downloaded."
+      },
+      "sourceIds": [
+        "M869",
+        "M870",
+        "M871"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-11-29T14:09:41Z",
+      "concept": {
+        "en": "A failed evaluation wrapper can be repaired while reusing a completed model export. Preserve which stages reran and which responses supplied the result."
+      },
+      "exercise": {
+        "en": "Which model, policy and response identities would you compare after an evaluation-only recovery?"
+      }
+    },
+    {
+      "id": "event-2026-11-29-mix028-oom-after49",
+      "date": "2026-11-29",
+      "status": "unknown",
+      "title": {
+        "en": "The replacement trial trains through49updates, then runs out of container memory before its final save"
+      },
+      "detail": {
+        "en": "Yesterday’s replacement trial did begin training, but it failed after49 completed updates without a final export. The failure is an out-of-memory kill; the allocation responsible and a verified fix remain unresolved. At16:58EST November28, .726 driver task0 is OOMKilled/exit137 and35 siblings are cosched_failed. Saved steps40/45 remain listed, with trainer_state.pt at45; step50 and an export child are absent. Observed container memory peaks at696.147GiB after rising during training49 and the batch50 wait; no save50 start is recorded. Ray object-store use1.38-13.57GiB cannot account for the roughly250GiB rise, and a process/pinned-allocator breakdown is unavailable. A later observation of separate arm S reports648.17GiB container peak against704GiB, including151.93GiB in memory.stat percpu and58216 dying memory-controller groups. Sandbox cgroup churn is an allocation lead in S, not proof of .726’s cause. The earlier871GiB headroom request could not fit current scheduler availability; a later ruling admits L3 with813GiB, and that arm finishes without OOM. Neither headroom revision nor S’s lead is a tested fix; .726 recovery and L3r-250 remain constrained by explicit qualification."
+      },
+      "sourceIds": [
+        "M872",
+        "M873",
+        "M864"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-11-29T14:09:41Z",
+      "concept": {
+        "en": "Container memory includes kernel allocations as well as process memory. A kill verdict identifies the failed resource boundary without identifying who allocated it."
+      },
+      "exercise": {
+        "en": "Which process and kernel-memory series would distinguish allocator growth, stored payloads and cgroup churn?"
+      }
+    },
+    {
+      "id": "event-2026-11-29-calibforge-feedback-loss",
+      "date": "2026-11-29",
+      "status": "experimental",
+      "title": {
+        "en": "A broken test script leaves most sampled Calibforge attempts without trainable feedback"
+      },
+      "detail": {
+        "en": "A campaign audit reports that a missing test script removes useful feedback from most retained Calibforge attempts. This changes what the mixture experiment can teach: slow training and high surviving rewards do not show that the intended source is being learned. In the November28 joined sample,755/802 trajectories fail with missing /tests/test.sh, exit127, and zero loss masks. Across931 observed group fates,78 are consumed,763 fully masked and90 below the minimum usable baseline group size. Only802 of the configured7448 rows are retained, about10.77%;17 groups are proven mixed and none has all eight trajectories retained, so914 complete group causes remain unidentified. Fully masked means no active training tokens, not necessarily zero reward-baseline contributors; zero reward alone is not a mask cause. A previous783-group selection reports75-84% of ordinary-step wall time waiting for rollout supply, not a sandbox-creation failure rate. .728 continues unchanged with an affected-source label under the reported ruling; .714’s label rests on source membership, not a separately audited failure frequency. .715 and its LR arms contain no Calibforge. Open main PRs#12450/#12463 retain rejection causes and loss/baseline eligibility; branch telemetry changes are forward-only and cannot reconstruct discarded old payloads."
+      },
+      "sourceIds": [
+        "M874",
+        "M875",
+        "M883",
+        "M884"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-11-29T14:09:41Z",
+      "concept": {
+        "en": "Missing feedback differs from a scored wrong answer. Partial trajectory retention cannot supply a complete population cause table."
+      },
+      "exercise": {
+        "en": "What denominator and retained fields would you need to compare a source’s configured weight with its actual training contribution?"
+      }
+    },
+    {
+      "id": "event-2026-11-29-snowball-movement-census-correction",
+      "date": "2026-11-29",
+      "status": "inference",
+      "title": {
+        "en": "The public Snowball census does not support a simple “less weight movement means better scores” rule"
+      },
+      "detail": {
+        "en": "A new census of seven public Snowball releases weakens yesterday’s proposed explanation that less overall weight movement explains the strongest supervised score. Some parameter groups barely move under BF16 storage, but the routed experts move further than in the FP32 rounds. The reported census compares all stored tensors against a pinned26-layer,256-expert base; released checkpoints include SFT plus RL, whereas the score column is SFT-only. Exp1 routed experts,97.54% of parameters, move9.79% on Adam; attention/shared/GatedNorm together1.45% move about0.20-0.22%. FP32 attention movement does not order the scores: Exp2 moves3.26% with score0.3989 while Exp4 moves0.61% with0.3196. The analysis separates a BF16 re-rounding effect from learning updates and notes that a uniformly interpolated checkpoint would not reproduce magnitude-dependent freezing. It also distinguishes this Snowball census from an earlier48-layer,384-expert Mochi per-update analysis. Reported additional expert-parallel dropping in some rounds adds another confound, with some consumed configs unavailable. These source-reported measurements were not independently recomputed from all weights. They do not establish a beneficial or harmful precision effect; a matched optimizer-group/precision pair remains needed."
+      },
+      "sourceIds": [
+        "M876"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-11-29T14:09:41Z",
+      "concept": {
+        "en": "An aggregate distance can hide opposite movement in different parameter groups. Keep model family and checkpoint stage aligned with the score being explained."
+      },
+      "exercise": {
+        "en": "Why does a post-RL weight census not directly isolate an SFT-only precision effect?"
+      }
+    },
+    {
+      "id": "event-2026-11-29-snowball703-export-confounds",
+      "date": "2026-11-29",
+      "status": "experimental",
+      "title": {
+        "en": "Exp7’s public export carries an attention-scale difference and reported expert-bank rescaling"
+      },
+      "detail": {
+        "en": "Exp7’s public Snowball export differs from the base in a setting that changes attention, and an audit reports unusually rescaled expert weights. These are additional comparison confounders, not an established explanation for its lower evaluation score. Independently read pinned config.json files show qk_mult1.5703274004 in release348ee43c versus1.75 in base3bbf729f, with26 layers and256 experts in both; the value scales query logits. The audit reports five expert down-projection banks at0.987,0.083,0.793,0.992 and0.894 of base norm in layers1/2/4/7/23, while remaining banks retain their norm. The full tensor census is source-reported, not rerun here. A request-versus-consumed-config export path is a code-based hypothesis: the private SFT655 handoff and actual consumed scale are unreadable. Short teacher-forced probes to2000tokens find small scale-related NLL differences of about-0.002 to-0.003, not a Micro210 rescore or long-context test. The scalar cause, stage of entry and quality effect remain unknown. Earlier releases do not show these two differences, so they cannot explain the entire Exp1-versus-FP32 pattern. Fixing or interpolating Exp7 needs explicit configuration and bank-norm controls."
+      },
+      "sourceIds": [
+        "M877",
+        "M892",
+        "M893"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-11-29T14:09:41Z",
+      "concept": {
+        "en": "An export’s configuration is part of the model being evaluated. Weight changes and configuration changes need separate controls."
+      },
+      "exercise": {
+        "en": "Which served configuration and pre-export checkpoint would locate a discrepancy introduced during export?"
+      }
+    },
+    {
+      "id": "event-2026-11-29-plain-gate-null-calibration",
+      "date": "2026-11-29",
+      "status": "inference",
+      "title": {
+        "en": "Plain decoding can exceed its own frozen numerical limit, so a failed gate does not identify a draft-model defect"
+      },
+      "detail": {
+        "en": "A new analysis shows that the plain-serving stack can exceed the numerical limit used to judge agreement with itself. This makes a failed maximum-difference gate insufficient to identify a defect in draft-assisted decoding, while the original waiver remains a waiver. Under automatic data-parallel routing, three of six repeated plain sweeps exceed the frozen0.243823-nat maximum; the six maxima span0.090251-0.345049. Six of seven unmodified cross-condition comparisons exceed it, and the earlier failing0.535611 lies within their range, with97 other prefixes at or below0.091498. Data-parallel rank comparisons and exact repeats under the batch-invariant preset point toward stable per-rank differences rather than proving a specific root cause. The author proposes calibrating mean and maximum thresholds against at least19 matched reference panels and reporting inconclusive inside the null range. This uses posted summaries, not public per-prefix arrays. Illustrative detection-power percentages assume a fitted two-part noise model; neither that model nor a proposed new rule is a fresh measured gate pass. The completed .131 evaluation and earlier numerical waiver are not retroactively relabelled."
+      },
+      "sourceIds": [
+        "M878"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-11-29T14:09:41Z",
+      "concept": {
+        "en": "A control needs a measured false-alarm rate under the same routing and concurrency. A threshold set from one panel may confuse ordinary variation with a defect."
+      },
+      "exercise": {
+        "en": "Which repeated plain-to-plain controls would you collect before judging a new decoding backend?"
+      }
+    },
+    {
+      "id": "event-2026-11-29-grader-controls-miss-defects",
+      "date": "2026-11-29",
+      "status": "experimental",
+      "title": {
+        "en": "Passing a reference and an empty answer can miss serious grader defects"
+      },
+      "detail": {
+        "en": "A new audit finds that existing positive and empty-answer controls pass even on rows with known grading defects. This explains why a source can look qualified while rejecting equivalent correct answers or rewarding a wrong shortcut. Local converted-row probes report ORZ with4813 accepted rows paying only the exact reference spelling and2303 paying a different value; existing empty/golden controls flag none. Constructed respellings, wrong-value mutations and prompt echoes detect many cases, but mutations also falsely flag161 legitimate ORZ representations and need exclusions. On a proposed math-fix head, plain-answer failures fall to1/1107, while a prompt echo still passes one and raises on one: an open repair, not full qualification. A separate Reasoning Gym audit shows unevaluated Integral objects scoring1 on2000 generated integration entries and15 public Ultra rows; even the generic three new controls miss all463 sampled affected integration entries. These are constructed adversarial submissions in local packaged scorers, not measured model exploit frequency, grader-image certification or pipeline-wide rejection. Full-source negative coverage and task-specific mathematical checks remain needed."
+      },
+      "sourceIds": [
+        "M879",
+        "M880",
+        "M844",
+        "M845"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-11-29T14:09:41Z",
+      "concept": {
+        "en": "A control proves only the behavior it challenges. Equivalent-answer, wrong-answer and task-specific shortcut controls test different failure modes."
+      },
+      "exercise": {
+        "en": "What valid answer and invalid shortcut would you add for a grader that checks an antiderivative by differentiation?"
+      }
+    },
+    {
+      "id": "event-2026-11-29-checkpoint-queue-versus-stuck-holder",
+      "date": "2026-11-29",
+      "status": "planned",
+      "title": {
+        "en": "A long checkpoint queue can lose a save even when no individual lock holder is stuck"
+      },
+      "detail": {
+        "en": "An AMD side-run report describes losing a checkpoint because a timeout bounded the whole commit queue rather than one stuck writer. Open fixes would distinguish stalled ownership from legitimate queued work and reduce save-time memory growth. On a two-by-eight MI355X67B-A2B run, a502GiB checkpoint uses453 serialized commits across two NFS clients. Eight saves settle in452-494seconds; step312 takes685seconds after a two-minute write stall, so tail commits exceed600seconds and metadata.json is absent despite data files. The error surfaces at the next save and the run resumes from257, losing about52minutes. Open#12442 resets the deadline when the lock changes holder, keeping600seconds per holder. Open#12457 always uses bounded manifest waves for multi-process lockfile saves, replaces per-chunk thread spawning with one writer and cleans abandoned incomplete directories only without a live writer lease. Unit/two-process tests are reported, not a completed new soak or Hero deployment. These Levanter/NFS fixes differ from yesterday’s still-open SkyRL asynchronous-upload proposal."
+      },
+      "sourceIds": [
+        "M885",
+        "M886"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-11-29T14:09:41Z",
+      "concept": {
+        "en": "A queue deadline and a lock-holder deadline diagnose different failures. Durable data without committed metadata may still be unusable for recovery."
+      },
+      "exercise": {
+        "en": "How would you test slow but advancing commits separately from a writer that never releases its lock?"
+      }
+    },
+    {
+      "id": "event-2026-11-29-mi355x-native-rccl-comparison",
+      "date": "2026-11-29",
+      "status": "experimental",
+      "title": {
+        "en": "A sixteen-GPU AMD comparison runs faster without an external communication plugin"
+      },
+      "detail": {
+        "en": "A paired AMD side test reports higher throughput when using bundled communication support instead of an external plugin. The result is specific to its sixteen-GPU model and network, not a measured speedup for Hero or a merged default. Under Simple protocol on two8-MI355X nodes, the67B-A2B comparison reports native RCCL median3.143seconds/step,334741tokens/second and13.92% MFU versus external librccl-anp.so3.967seconds,264356tokens/second and11.03% MFU, about26.2% higher throughput. Open#12459 would remove that plugin, put W&B files on node-local storage, cap glibc arenas and requeue wedged Slurm step creation; the PR reports launcher tests and shell/lint checks. The comparison also reports avoiding plugin initialization hangs, but no universal failure-rate or quality effect is measured. The checkpoint-queue incident and proposed garbage collection are separate recovery work, not proof that every memory or logging stall is fixed."
+      },
+      "sourceIds": [
+        "M887",
+        "M885"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-11-29T14:09:41Z",
+      "concept": {
+        "en": "Communication performance depends on the exact backend, protocol and topology. Throughput gains need their workload and denominator."
+      },
+      "exercise": {
+        "en": "Which matching model, topology, protocol and loss checks would you preserve before changing the communication default?"
+      }
+    },
+    {
+      "id": "event-2026-11-29-accepted-serving-parity-preset",
+      "date": "2026-11-29",
+      "status": "confirmed",
+      "title": {
+        "en": "An accepted opt-in preset makes Snowball serving-parity diagnostics easier to reproduce"
+      },
+      "detail": {
+        "en": "Marin merged an opt-in Snowball preset and documentation for checking numerical agreement with serving. This improves the available diagnostic recipe without changing existing presets or proving a new production parity pass. PR#11776 merges November28 at19:28:01UTC. The four-node32K preset sets expert capacity to the mesh expert-axis size and enables FP32 router scoring, router bias, activations and expert combination. The shared SFT launcher forwards explicit field-dtype overrides; native Grug rejects nonempty overrides at configuration time. A local conversion test preserves FP32 router bias with compute_dtype=None and demonstrates BF16 rounding under the default conversion. These are storage and serving-agreement checks, not a clean model-quality ablation, default serving replacement or correction of historical scores. The fresh plain-decoding threshold analysis still needs a calibrated decision rule."
+      },
+      "sourceIds": [
+        "M888",
+        "M878"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-11-29T14:09:41Z",
+      "concept": {
+        "en": "A reproducible numerical diagnostic needs explicit precision, routing and conversion settings. Opting into it is distinct from changing production defaults."
+      },
+      "exercise": {
+        "en": "Which stored dtypes and served configuration would you record before comparing two numerical paths?"
+      }
+    },
+    {
+      "id": "event-2026-11-29-broker-ready-with-missing-metadata",
+      "date": "2026-11-29",
+      "status": "planned",
+      "title": {
+        "en": "A restarted inference broker can report ready while model-info and tokenization requests fail"
+      },
+      "detail": {
+        "en": "A public incident describes surviving inference workers whose restarted broker reports ready but cannot serve model metadata or tokenization. An open repair would renew worker metadata on every heartbeat, rather than only at initial startup. The reported failure returns503 on model-info, metrics, tokenize and detokenize auxiliary routes while GPU workers remain alive. Broker heartbeats rebuild liveness records after restart, but auxiliary routing reads a separate in-memory metadata table that stays empty. PR#12445 proposes carrying metadata on each lease renewal. This identifies the code path in the reported brokered evaluation incident, not all evaluation failures; a merged fix, restart rehearsal and campaign deployment are not established. A live worker and a ready flag therefore do not independently establish that every required service route works."
+      },
+      "sourceIds": [
+        "M882",
+        "M889"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-11-29T14:09:41Z",
+      "concept": {
+        "en": "Readiness depends on the operation a caller needs. Liveness renewal and metadata restoration can diverge after a restart."
+      },
+      "exercise": {
+        "en": "Which post-restart generation, model-info and tokenization probes would you run before releasing the broker?"
+      }
+    },
+    {
+      "id": "event-2026-11-29-context-management-measurement-plan",
+      "date": "2026-11-29",
+      "status": "planned",
+      "title": {
+        "en": "A new plan would test what an agent loses when its conversation is shortened"
+      },
+      "detail": {
+        "en": "A new Mochi plan proposes measuring whether shortening a long agent conversation discards information needed to finish the task. This addresses a real comparison gap, but no new Mochi compaction result or trained context tool is reported. Issue#12464 separates measurement, fixed-budget sweeps, inexpensive harness changes and later supervised/RL arms. Every stage includes a doubled-budget control because overflowing a window can also reflect failure to solve, rather than insufficient space. Existing harness summaries, model-directed context tools and training across a summary boundary are distinct interventions. The plan asks for success, summary-use rate, fidelity, cost and matched budgets, with Snowball-first RL qualification before Mochi training. It explicitly notes small samples, benchmark contamination and different model protocols. Its cited historical studies retain their original harness and threshold caveats; none is presented as a new effect on the current run. Before the December21 milestone, only baseline instrumentation and the Pi reserve check are judged plausible in the proposal."
+      },
+      "sourceIds": [
+        "M881"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-11-29T14:09:41Z",
+      "concept": {
+        "en": "A longer history and better use of that history are different hypotheses. A budget control helps test whether context pressure is the actual bottleneck."
+      },
+      "exercise": {
+        "en": "What would it mean if doubling the available context failed to improve task success?"
+      }
+    },
     {
       "id": "event-2026-11-28-exp7-terminal-versus-sft",
       "date": "2026-11-28",
