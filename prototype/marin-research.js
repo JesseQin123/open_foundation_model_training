@@ -1,5 +1,5 @@
 window.MARIN_RESEARCH = {
-  "snapshot": "2026-11-29",
+  "snapshot": "2026-11-30",
   "coverageStart": "2026-08-29",
   "language": "en",
   "importedThrough": "2026-09-22",
@@ -5362,6 +5362,174 @@ window.MARIN_RESEARCH = {
       "url": "https://huggingface.co/open-athena/snowball-67b-a2b-base-262k-qk175-skew8/blob/3bbf729f0555965c8667600ee91c3c109ac21b19/config.json",
       "title": "Pinned public Snowball base config",
       "kind": "code"
+    },
+    {
+      "id": "M894",
+      "url": "https://github.com/marin-community/marin-logbooks/issues/91#issuecomment-7257765147",
+      "title": "S stops early for host growth; L10 fails GPU backward with native30 retained",
+      "kind": "issue"
+    },
+    {
+      "id": "M895",
+      "url": "https://github.com/marin-community/marin-logbooks/issues/91#issuecomment-7259447582",
+      "title": "Affected-kernel cgroup soak passes after initial candidate failure",
+      "kind": "issue"
+    },
+    {
+      "id": "M896",
+      "url": "https://github.com/marin-community/marin-logbooks/issues/91#issuecomment-7260517703",
+      "title": "L10 native30 frozen-panel result after later GPU failure",
+      "kind": "issue"
+    },
+    {
+      "id": "M897",
+      "url": "https://github.com/marin-community/marin-logbooks/issues/91#issuecomment-7262927668",
+      "title": "S best100 and separately labelled S50 frozen-panel results",
+      "kind": "issue"
+    },
+    {
+      "id": "M898",
+      "url": "https://github.com/marin-community/marin-logbooks/issues/91#issuecomment-7271128891",
+      "title": "Ninety-six-rank PP24 qualification and bounded future adoption approval",
+      "kind": "issue"
+    },
+    {
+      "id": "M899",
+      "url": "https://github.com/marin-community/marin-logbooks/issues/91#issuecomment-7271928828",
+      "title": "November30 bounded campaign state, sealed scores, PP24 submissions and recovery ruling",
+      "kind": "issue"
+    },
+    {
+      "id": "M900",
+      "url": "https://github.com/marin-community/marin-logbooks/issues/91#issuecomment-7278243113",
+      "title": "Initial validation-trace failure analysis, subject to later runtime and input-history corrections",
+      "kind": "issue"
+    },
+    {
+      "id": "M901",
+      "url": "https://github.com/marin-community/marin/issues/12103#issuecomment-7277712893",
+      "title": "Paired in-training validation and collapse time series; no causal proof",
+      "kind": "issue"
+    },
+    {
+      "id": "M902",
+      "url": "https://github.com/marin-community/marin/issues/12103#issuecomment-7280104415",
+      "title": "Correction: Terminal-Pivot input history is not generated multi-turn behavior",
+      "kind": "issue"
+    },
+    {
+      "id": "M903",
+      "url": "https://github.com/marin-community/marin/issues/12386#issuecomment-7279291959",
+      "title": "Correction: LR validation used lenient Polaris runtime, not strict packaged format gate",
+      "kind": "issue"
+    },
+    {
+      "id": "M904",
+      "url": "https://github.com/marin-community/marin/pull/12466",
+      "title": "Open bounded-reuse cgroup repair with affected-kernel soak",
+      "kind": "pr"
+    },
+    {
+      "id": "M905",
+      "url": "https://github.com/marin-community/marin/pull/12507",
+      "title": "Open per-task math preparation controls",
+      "kind": "pr"
+    },
+    {
+      "id": "M906",
+      "url": "https://github.com/marin-community/marin/pull/12506",
+      "title": "Open Reasoning Gym Integral and Poly shortcut repair",
+      "kind": "pr"
+    },
+    {
+      "id": "M907",
+      "url": "https://github.com/marin-community/marin/pull/12498",
+      "title": "Open stop-reason-based overlong filtering",
+      "kind": "pr"
+    },
+    {
+      "id": "M908",
+      "url": "https://github.com/marin-community/marin/pull/12493",
+      "title": "Merged Snowball policy projection memory bound",
+      "kind": "pr"
+    },
+    {
+      "id": "M909",
+      "url": "https://github.com/marin-community/marin/pull/12038",
+      "title": "Merged batch-invariant TPU RMSNorm and scoped replay test",
+      "kind": "pr"
+    },
+    {
+      "id": "M910",
+      "url": "https://github.com/marin-community/marin/pull/12495",
+      "title": "Open frozen-Hero MTP-head trainer port with three-step GPU check",
+      "kind": "pr"
+    },
+    {
+      "id": "M911",
+      "url": "https://github.com/marin-community/marin/pull/12503",
+      "title": "Open exchangeable plain-pair calibration candidate bounds",
+      "kind": "pr"
+    },
+    {
+      "id": "M912",
+      "url": "https://github.com/marin-community/marin/pull/12504",
+      "title": "Open paired archive interval; current reader excludes Micro210",
+      "kind": "pr"
+    },
+    {
+      "id": "M913",
+      "url": "https://github.com/marin-community/marin/pull/12508",
+      "title": "Open benchmark-level archive comparison",
+      "kind": "pr"
+    },
+    {
+      "id": "M914",
+      "url": "https://github.com/marin-community/marin/issues/12518",
+      "title": "Evaluation dumps omit grader failure detail",
+      "kind": "issue"
+    },
+    {
+      "id": "M915",
+      "url": "https://github.com/marin-community/marin/pull/12514",
+      "title": "Open Ray heap sizing with a small CPU cgroup probe",
+      "kind": "pr"
+    },
+    {
+      "id": "M916",
+      "url": "https://github.com/marin-community/marin/pull/12480",
+      "title": "Merged Hero alert-runbook corrections",
+      "kind": "pr"
+    },
+    {
+      "id": "M917",
+      "url": "https://github.com/marin-community/marin/issues/12494",
+      "title": "GPU executable divergence localized to PriorityFusion; CUDA upgrade proposed",
+      "kind": "issue"
+    },
+    {
+      "id": "M918",
+      "url": "https://github.com/openxla/xla/issues/49047",
+      "title": "Upstream nondeterministic GPU fusion investigation",
+      "kind": "issue"
+    },
+    {
+      "id": "M919",
+      "url": "https://github.com/openxla/xla/commit/ee21092a8af6136fedd448512297b830dc6984d3",
+      "title": "Upstream deterministic GPU cost-analysis ordering fix",
+      "kind": "code"
+    },
+    {
+      "id": "M920",
+      "url": "https://github.com/marin-community/marin/issues/12103#issuecomment-7279589602",
+      "title": "Archived detector replay with later single-turn correction",
+      "kind": "issue"
+    },
+    {
+      "id": "M921",
+      "url": "https://github.com/marin-community/marin-logbooks/issues/99",
+      "title": "Moved public Snowball weight-movement investigation; original dates retained",
+      "kind": "issue"
     }
   ],
   "claimGroups": [
@@ -5432,7 +5600,8 @@ window.MARIN_RESEARCH = {
           "Public launch and first-update lineage confirm Mochi .131 running after an explicit gate waiver, not a passed numerical control; this is the named post-training round, not resumed Hero pretraining. DSpark preset, Snowball long-memory layout, math/Go/DS-1000 grading repairs and released-policy code-tag rule are merged repository changes.",
           "Hero multi-context evaluation, fixed FP32 row policy normalization, policy launch/status/verify and controller checkpoint-failure alert code are accepted repository changes. Their merges do not establish live GPU adoption, corrected historical loss or alert delivery. .131 selected34 export/evaluation has a later public preservation/seal receipt.",
           "Top-level Arrow text-width alignment and spare-prompt parity fixture fixes are merged. Their accepted code does not establish resumed mix-009 training, a completed four-H100 parity rerun or Hero production adoption.",
-          "The opt-in Snowball four-node32K serving-parity preset and dtype-preserving import diagnostics are merged; existing presets retain defaults. Separately projected-quota warning code and deletion of the launch-document census tests are accepted, with removed per-preset coverage acknowledged. No new production parity, alert-delivery or blanket launcher qualification follows."
+          "The opt-in Snowball four-node32K serving-parity preset and dtype-preserving import diagnostics are merged; existing presets retain defaults. Separately projected-quota warning code and deletion of the launch-document census tests are accepted, with removed per-preset coverage acknowledged. No new production parity, alert-delivery or blanket launcher qualification follows.",
+          "Labelled-math choice grading#12435, bounded Snowball policy projection#12493 and batch-invariant TPU RMSNorm#12038 are accepted code. Hero alert-runbook corrections#12480 document a blind spot; they do not repair all alert behavior. Task-store rebuilds, current GPU memory/runtime and production adoption remain separate."
         ]
       },
       "sourceIds": [
@@ -5700,7 +5869,11 @@ window.MARIN_RESEARCH = {
         "M856",
         "M888",
         "M891",
-        "M890"
+        "M890",
+        "M845",
+        "M908",
+        "M909",
+        "M916"
       ],
       "reviewStatus": "reviewed"
     },
@@ -5748,7 +5921,8 @@ window.MARIN_RESEARCH = {
           "The consolidated artifact loop, cross-rank executable guard, memory-layout refresh and host-rebind barrier remain open. Sustained Mochi RL, full GPU restart and revised clean evaluation policies remain future work.",
           "Byte-weighted BPB, shared partial-output deadline behavior, offline multilingual coding agents/separate verifier and native Micro210 binding remain open. GPU partial-abort validation and training-clock issues remain unresolved; no finalized November 30 policy or live alert deployment is established.",
           "Asynchronous checkpoint publication, lexical training decontamination, the no-detected-copy LiveCodeBench subset, evaluation release manifests and lease-lost writer guards remain open. Next-Hero MFU gains are profile-dependent projections, with fresh shapes and loss parity still required.",
-          "Broker metadata renewal, per-holder checkpoint timeout, manifest waves/abandoned-save cleanup, AMD launcher hardening and retained eligibility/rejection telemetry remain open main PRs. Long-loop telemetry is forward-only. Context-compaction work is a staged measurement/training plan, not a new capability result."
+          "Broker metadata renewal, per-holder checkpoint timeout, manifest waves/abandoned-save cleanup, AMD launcher hardening and retained eligibility/rejection telemetry remain open main PRs. Long-loop telemetry is forward-only. Context-compaction work is a staged measurement/training plan, not a new capability result.",
+          "Whole-unboxed-answer grading, per-task math controls, Reasoning Gym shortcut repair, stop-reason filtering, Ray heap accounting, frozen-Hero MTP port and comparison/noise tools remain open. Cgroup reuse is qualified on the side branch but unmerged on main. .738 is in preflight; larger sampling scales and a staleness-one collapse intervention are not completed outcomes."
         ]
       },
       "sourceIds": [
@@ -5991,7 +6165,17 @@ window.MARIN_RESEARCH = {
         "M887",
         "M883",
         "M884",
-        "M881"
+        "M881",
+        "M844",
+        "M905",
+        "M906",
+        "M907",
+        "M915",
+        "M910",
+        "M912",
+        "M911",
+        "M904",
+        "M899"
       ],
       "reviewStatus": "reviewed"
     },
@@ -6058,7 +6242,7 @@ window.MARIN_RESEARCH = {
           "A longer full-Mochi trial completed one real update before operator termination; the full-step rollout rate was73.378tokens/s/GPU, not the synthetic-serving peak. Snowball sizing hit checkpoint host OOM after two steps. Fixed-weight MMLU-Pro prompt controls show large scoring effects on two Snowball models.",
           "A public snapshot reports Mochi .123 through step11 and .124 failing atstep4 after a shorter measured evaluation cycle. Short Snowball sizing,32-tokenTPUreplay,encoderdecontamination andgraderdiagnostics remainboundedoperatorreports,notproductionqualitygains.",
           "Mochi .129 best 24 now reports267/434 pass@1 with full coverage after rule-based recovery; parent V5 SFT is247/431 under the same policy but different coverage. Batch-invariance diagnostics are exact on the fixed panel; FA2 alone still fails. BixBench offline regrades are new artifacts, and zero-response timing evidence distinguishes lost partial work from presumed queue starvation.",
-          "Exp7 terminal RL22/SFT655 remains0.3550/0.3756 with serving/export confounds. Campaign .719/.721 finish at pooled reward0.58623/0.56138 with431/432 of434 scored. L3 .732 reports0.56671 on432/434 versus prior .7150.61189 on422/434. Matched50-update movement scales roughly3x in MuonH groups, not fixed-Adam groups. .726 reaches49 then OOMs without final50/export. Calibforge sampled feedback mostly fails; no clean mixture benefit follows."
+          "Sealed pooled reward outcomes are S1000.59866/431 of434, L10native300.02315/432, L3r500.59439/432, L10r150.009259/432 and affected Calibforge .728500.60195/429. These are not binary pass@1 or same-coverage causal comparisons. The affected-kernel cgroup soak passes;96-rank PP24 long-sequence stress passes with minimum13.12% headroom, while full scaled-batch qualification remains pending."
         ]
       },
       "sourceIds": [
@@ -6272,7 +6456,12 @@ window.MARIN_RESEARCH = {
         "M866",
         "M867",
         "M872",
-        "M874"
+        "M874",
+        "M896",
+        "M897",
+        "M899",
+        "M895",
+        "M898"
       ],
       "reviewStatus": "reviewed"
     },
@@ -6337,7 +6526,8 @@ window.MARIN_RESEARCH = {
           "The old Mochi/Snowball SFT-to-RL contrast does not isolate model, data or optimizer causes. Cache-off cross-rank mismatch shows prefix caching is not necessary for that discrepancy, without identifying an arithmetic root cause. Saved-response regrading changes scores without model learning; partial-test timings do not certify production speed.",
           "The complete invariance bundle succeeds where FA2 alone does not; this does not identify a unique arithmetic cause or establish DSpark/trainer parity. Same-policy small-panel aggregates with different coverage/recovery are not a paired causal training effect. Recorded zero tokens need not mean no generation, and masked unavailable rewards are not trained negative examples.",
           "Different recipe, coverage, recovery history and grader populations prevent attributing the .131/.129 aggregate difference to DSpark. Zero antithrash exposure does not estimate active-penalty efficacy. Byte-weighted ratio repair is not a universal correction factor for existing Hero metrics, and network-assisted benchmark passes are not unaided solves.",
-          "Seven public Snowball post-RL releases do not support a simple total-distance/SFT-score ordering; BF16 effects differ by parameter group and private SFT stages remain unseen. Exp7 export scale/bank differences are confounders, not proven causes. A fixed max numerical gate lies inside plain-serving variation; modelled power and new calibration are proposals. Constructed grader probes are not model exploit frequencies."
+          "Seven public Snowball post-RL releases do not support a simple total-distance/SFT-score ordering; BF16 effects differ by parameter group and private SFT stages remain unseen. Exp7 export scale/bank differences are confounders, not proven causes. A fixed max numerical gate lies inside plain-serving variation; modelled power and new calibration are proposals. Constructed grader probes are not model exploit frequencies.",
+          "Moderate-rate paired training-subset gains do not establish unseen capability; high-rate mismatch preceding collapse supports a staleness/movement hypothesis without causality. Input history is not generated multi-turn behavior. The strict Polaris curation gate is not the lenient runtime used by the LR study. Old MTP serving gains, TPU kernel timings and constructed grader checks retain their distinct baselines."
         ]
       },
       "sourceIds": [
@@ -6504,7 +6694,12 @@ window.MARIN_RESEARCH = {
         "M876",
         "M877",
         "M878",
-        "M879"
+        "M879",
+        "M901",
+        "M902",
+        "M903",
+        "M910",
+        "M909"
       ],
       "reviewStatus": "reviewed"
     },
@@ -6555,7 +6750,7 @@ window.MARIN_RESEARCH = {
           "The averaged65K public export has generation_parity_tested=false. Its default selection does not establish validated generation, clean quality gains or finalSFT publication.",
           "Current sustained Mochi reliability, full GPU native restart, corrected .124 drain-run outcomes, truly saturated long-cycle Snowball sizing, complete nativeRLintegration,full-corpusdecontamination andcleanqualitygainsremainunverified.",
           "Clean paired Mochi holdout gains, complete contamination exclusion, private-test loss, full GPU optimizer restore, main-preset handoff and broad corrected evaluation rankings remain unverified.",
-          "Polaris retained-source native qualification and exact census remain unresolved; anonymous RL/Exp7 W&B is null. .726 allocation ownership and recovery, S cgroup-churn lead/fix, clean ratio-preserving LR outcomes, deleted measurement-input recovery, whole-population rejected causes and actual SFT655 consumed/export configuration remain unknown."
+          "Anonymous RL W&B remains unreadable; exact SFT655 consumed/export configuration and Polaris retained-source native qualification remain unresolved. Runtime extraction/normalization defects lack full retained diagnostics. The old .734 recovery is abandoned; native45 A/A update drift has no localized kernel. Current .738 first update, larger-scale legal maxima, low-rate final Micro210, new clean causal gains and CUDA compiler-fix deployment are not established."
         ]
       },
       "sourceIds": [
@@ -6800,12 +6995,370 @@ window.MARIN_RESEARCH = {
         "M873",
         "M864",
         "M874",
-        "M877"
+        "M877",
+        "M914",
+        "M903",
+        "M899",
+        "M917"
       ],
       "reviewStatus": "reviewed"
     }
   ],
   "updates": [
+    {
+      "id": "event-2026-11-30-lr-grid-sealed-outcomes",
+      "date": "2026-11-30",
+      "status": "experimental",
+      "title": {
+        "en": "The highest-rate Mochi arms now have very low evaluation results, while the lower-rate arm stops early"
+      },
+      "detail": {
+        "en": "New frozen-panel results show very low scores for both high-learning-rate arms, while the lower-rate S arm stays near its earlier control. These are completed checkpoint outcomes from a small study, not a final ranking of learning rates or proof of the collapse mechanism. L10 .733 trains32 updates before GPU backward OOM; its saved native30 reports pooled scored-attempt reward0.0231536335 on432/434, two Humaneval+ absences and length-stop fraction0.6175. The ratio-preserving L10r .736 native15 reports0.0092592593 on432/434. S .731 stops by reported operator ruling at116 full updates for host-memory growth, with final durable115 and best-validation100; best100 scores0.5986567359 on431/434, and its separate50 checkpoint0.5989584138 on432/434. Prior .715 scores0.6118904207 on422/434. L3r .735 early50 scores0.5943902934 on432/434 and continues toward250; low-rate .737 finishes50/export but its evaluation is still running. The affected Calibforge mix .728 finishes50 and reports0.6019545032 on429/434; its missing-script label remains, not a clean source-effect result. Keep different checkpoints, coverage and reward weighting explicit; none of these means is binary pass@1. Raw private artifacts were not independently downloaded."
+      },
+      "sourceIds": [
+        "M894",
+        "M896",
+        "M897",
+        "M899"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-11-30T14:05:43Z",
+      "concept": {
+        "en": "A result belongs to a particular saved checkpoint, not necessarily the last completed update or intended training length."
+      },
+      "exercise": {
+        "en": "How would you label native30 from a run that failed at32 so it cannot be mistaken for a50-step result?"
+      }
+    },
+    {
+      "id": "event-2026-11-30-paired-validation-not-causal",
+      "date": "2026-11-30",
+      "status": "inference",
+      "title": {
+        "en": "Paired training-subset results favor a moderate rate at50steps, but do not prove better held-out capability"
+      },
+      "detail": {
+        "en": "A paired analysis finds a moderate learning rate ahead on the study’s training-included validation subset at50steps. The result answers a narrower question than the final evaluation, and longer training has no clear gain in this analysis. On183 jointly scored rows, S1e-5@50 to3e-5@50 gains0.06557 with a row-bootstrap95% interval[0.01093,0.12022], for both trunk-only and ratio-preserving arms. Ratio versus trunk has mean difference0 with interval[-0.06011,0.06011]. S50 to100 and L3r50 to75/100 intervals include zero. The nominal200-row cohort has194 attempted rows and remains in training; only L3r retains exposure history supporting unseen-at-both comparisons, and those gains also have intervals including zero. The10000-resample intervals describe row sampling, not independent training replicas, with no multiple-comparison adjustment. In both1e-4 arms, pooled train/serving mismatch rises before sustained reward collapse; mean staleness nears2.59-2.97 against limit3. This is consistent with an off-policy-instability hypothesis, not causal proof. Router entropy, expert-load concentration and gradient-clipped fraction are unlogged; PPO ratio clipping is a different field. A staleness-one intervention is submitted or queued, not a completed causal test."
+      },
+      "sourceIds": [
+        "M901",
+        "M899"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-11-30T14:05:43Z",
+      "concept": {
+        "en": "Pairing the same rows removes shared item difficulty, but does not turn a training-included subset or one training run into an independent test."
+      },
+      "exercise": {
+        "en": "Which new run and unseen evaluation would distinguish a staleness cause from a correlated warning signal?"
+      }
+    },
+    {
+      "id": "event-2026-11-30-bounded-cgroup-reuse-qualified",
+      "date": "2026-11-30",
+      "status": "experimental",
+      "title": {
+        "en": "A stronger sandbox-lifetime test now bounds the kernel-memory growth that stopped one trial"
+      },
+      "detail": {
+        "en": "A revised sandbox cleanup scheme passes a stronger test on the affected Linux kernel after its first candidate failed. This qualifies bounded reuse in that tested environment, not a claim that every training memory problem is solved. Open main PR#12466 reuses empty memory-control groups in long-lived RL factories, resets limits before reuse and prevents a released lease from killing a later occupant. Cached file pages can retain offlined groups and per-CPU allocations; guest-init reaping also avoids retained perf-event groups. The affected aarch64/CoreWeave6.17.13 soak runs94296 machine lifetimes with eight concurrent machines and pool16 for66.2 minutes after warmup. Across67 late samples, dying memory groups stay0, total dying14-16, no guest PIDs/zombies remain, retained file charge126-467MB and per-CPU charge22.727-22.802MB. The long-loop branch lands the repair and later starts ratio-preserving training. Current .735 reports dying memory groups0 while host peak still reaches716.328GiB under813GiB: other allocations remain. Main PR is unmerged and ongoing memory monitoring is still required; the older .726 allocation owner is not independently established by this soak."
+      },
+      "sourceIds": [
+        "M904",
+        "M895",
+        "M899",
+        "M894"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-11-30T14:05:43Z",
+      "concept": {
+        "en": "A fix can eliminate one measured leak mechanism while leaving other memory consumers. A positive retained-cache stress condition makes the test more informative."
+      },
+      "exercise": {
+        "en": "Which kernel and process memory counters would show a bounded lifetime test remains representative during real training?"
+      }
+    },
+    {
+      "id": "event-2026-11-30-pp24-qualification-and-pending-scale",
+      "date": "2026-11-30",
+      "status": "experimental",
+      "title": {
+        "en": "A larger pipeline layout passes the stated memory stress gate, while larger sampling batches remain unqualified"
+      },
+      "detail": {
+        "en": "A96-GPU pipeline layout passes the declared long-sequence stress checks after the64-GPU layout misses its memory margin. This supports a qualified configuration for future Mochi experiments, not a speedup or a completed larger-batch trial. The PP24/CP4/TP1/BF16/EP4 unchunked test uses131072 context and98304 response tokens, balanced routing plus four captured router cases; all96 ranks pass, minimum GPU headroom13.12%, host peak512.45GiB across24pods. A matched512-sequence update takes256.849s warm versus557.685s cold. The previous PP16 test passes59/64 ranks at the required10% margin; an attempted chunked path fails its numerical gate, so no tolerance is weakened. Future total allocation176GPUs,22.2% more, is accepted in the reported ruling. .738 uses the qualified layout and staleness1 but only preflight is running at08:38EST; no first update yet. Proposed128x16 and256x32 sampling yield2048/8192 trajectories per update,4x/16x baseline, with trainer/rollout qualification pending. A one-admitted-batch rollout probe does not certify steady-state prefetch or legal maximum scale."
+      },
+      "sourceIds": [
+        "M898",
+        "M899"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-11-30T14:05:43Z",
+      "concept": {
+        "en": "A memory gate must cover the worst rank and representative routing, not an average. More devices can buy headroom without proving a speed improvement."
+      },
+      "exercise": {
+        "en": "Which worst-rank and steady-prefetch checks would you require before enabling a sixteenfold rollout batch?"
+      }
+    },
+    {
+      "id": "event-2026-11-30-native45-aa-drift-recovery-abandoned",
+      "date": "2026-11-30",
+      "status": "unknown",
+      "title": {
+        "en": "An identical-checkpoint repeat still changes after one update, so the old trial’s resume plan is abandoned"
+      },
+      "detail": {
+        "en": "A same-checkpoint repeat changes stored weights after one update even when its starting state matches exactly. This prevents treating conversion as the demonstrated cause of the proposed resume mismatch, and the old trial’s recovery is abandoned. The .726 run stopped after49 updates with native45 retained; the .734 recovery lane now has no resume or further proof planned. Native45 export is sealed and a canonical evaluation at45 is accepted, not completed at the receipt. In original45 A/A tests,64/64 ranks start exactly, including the Megatron RNG tracker, yet64/64 show post-update differences. First flagged BF16 differences reach6.1e-5 with the same policy loss and gradient norm differing0.1059%. This establishes backward/update nonrepeatability in that test, not the exact kernel or an acceptable new tolerance. It does not identify the earlier host-memory allocation. Record evaluated-at45 only after the evaluation completes; do not label this final50 or successful optimizer-resharded recovery."
+      },
+      "sourceIds": [
+        "M899",
+        "M894"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-11-30T14:05:43Z",
+      "concept": {
+        "en": "A same-input A/A repeat tests the numerical floor before comparing a conversion or intervention. Identical starts do not guarantee identical updates."
+      },
+      "exercise": {
+        "en": "Which intermediate gradient and kernel outputs would help localize drift that first appears after a matched update?"
+      }
+    },
+    {
+      "id": "event-2026-11-30-polaris-runtime-correction",
+      "date": "2026-11-30",
+      "status": "unknown",
+      "title": {
+        "en": "The LR study used a lenient math grader, so a stricter format gate cannot explain its validation zeros"
+      },
+      "detail": {
+        "en": "A follow-up retracts the claim that a strict packaged answer-format gate caused the LR study’s Polaris validation zeros. The defect exists on the curation path, but the actual study used a different, lenient runtime path. The public correction probes115 Polaris rows across five dumps:72-78 rows per split earn1 with neither a closing think tag nor a boxed answer. It therefore attributes none of these validation zeros to that packaged gate. Several failures contain matching reference fragments but still score0, pointing toward runtime extraction/normalization mismatches; uid110 passes three of five splits in the same final shape. Two-part-answer ambiguity remains separate. The served release is reported pre-fix retained-20261116-b-v1@9079512fe, and the latest ruling keeps the original pool for .738/.739/.740 with no Polaris re-pin. Private row archives were not fetched here. Open issue#12518 reports that dumps omit grader stderr, typed failure and per-row reason; this weakens diagnosis, not evidence that scores should be silently changed. Retained-source native qualification remains unresolved."
+      },
+      "sourceIds": [
+        "M903",
+        "M899",
+        "M914"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-11-30T14:05:43Z",
+      "concept": {
+        "en": "Two graders can share a source name while enforcing different contracts. Diagnose the bytes and runtime that actually graded the responses."
+      },
+      "exercise": {
+        "en": "Which packaged script identity, release pin and per-row diagnostic would distinguish format rejection from extraction failure?"
+      }
+    },
+    {
+      "id": "event-2026-11-30-input-history-is-not-model-looping",
+      "date": "2026-11-30",
+      "status": "experimental",
+      "title": {
+        "en": "A trace correction shows the agent’s apparent long episode was supplied history, not generated behavior"
+      },
+      "detail": {
+        "en": "A corrected trace review shows that the LR study’s Terminal-Pivot tasks ask for one next action, rather than running a long agent episode. This changes the explanation of failures and invalidates reading input-message counts as model looping. Across305 samples in five dumps, the3-93 messages are dataset-supplied history and the model produces one final assistant reply; every sample ends with stop_reason=stop. The earlier claims of unfinished multi-turn episodes and pending commands mistakenly read those strings from the input. A20-failure hand review instead finds11 replies with a different or extra action set, seven reasoning-heavy or lacking action JSON and two special mismatches. Some over-generation remains: one reply repeats a line104 times and the longest has21546 generated tokens, but these are single-reply behaviors. String-only next-action matching is narrower than executing an entire workflow. A separate detector replay finds7/452 failed samples caught by the current tail loop detector, with no false positive among465 passes; its Terminal-Pivot cross-turn interpretation must be read with this later correction. Public reports, not private traces, were independently read."
+      },
+      "sourceIds": [
+        "M902",
+        "M900",
+        "M920"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-11-30T14:05:43Z",
+      "concept": {
+        "en": "Separate prompt history from generated output before measuring an agent’s behavior. A message count is not automatically an episode length."
+      },
+      "exercise": {
+        "en": "How would you reconstruct which turns were supplied and which were generated before designing a loop intervention?"
+      }
+    },
+    {
+      "id": "event-2026-11-30-labelled-choice-repair-merged",
+      "date": "2026-11-30",
+      "status": "confirmed",
+      "title": {
+        "en": "The accepted math-choice fix now credits an option letter or its equivalent value"
+      },
+      "detail": {
+        "en": "Marin merged a repair for math questions whose stored reference combines a choice letter with its answer. This corrects that grading contract in code, without proving old task stores were rebuilt or the running LR study adopted it. PR#12435 merges November30 at13:55:31UTC. A reply can name the uppercase option letter or an equivalent value; if it gives both, both must match. Separately checking the label avoids a wrong option earning credit merely because its value is zero. Conversion validates the parsed value and handles declared label/prose or undefined-value cases with a documented text comparison fallback. A36990-reference pinned NuminaMath scan recovers all351 rows a previous draft dropped and verifies seven time references now accept their stored answer. Multi-label lists and some whole-LaTeX combined spellings retain whole-expression grading. This is not the still-open whole-unboxed-answer repair#12436, not the Polaris script, and not evidence of a corrected historical model comparison."
+      },
+      "sourceIds": [
+        "M845",
+        "M844",
+        "M903"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-11-30T14:05:43Z",
+      "concept": {
+        "en": "A multiple-choice answer has both an option identity and a value. Treating their written combination as an algebraic product changes the intended task."
+      },
+      "exercise": {
+        "en": "Which wrong-label/zero-value and correct-letter-only cases would you retain as regressions?"
+      }
+    },
+    {
+      "id": "event-2026-11-30-per-task-controls-and-symbolic-shortcuts",
+      "date": "2026-11-30",
+      "status": "planned",
+      "title": {
+        "en": "Proposed preparation checks would reject more bad math tasks before sampling source quality"
+      },
+      "detail": {
+        "en": "Open changes would test each prepared math task instead of relying only on a sampled source check. This could catch known false rewards earlier, but neither complete source qualification nor production rollout is established. PR#12507 checks empty, boxed reference and selected wrong-expression/answer-sentence controls before source sampling; it stacks on open#12436. On that head it reports zero rejects among7473 GSM8K, ten among39939 DeepScaleR and six among17219 converted NuminaMath sample rows, with two deadline cases left unverified. The author reviews the16 rejects as genuine; checks can still run without the main-thread deadline under LocalClient, and do not catch every prompt echo. Separately draft#12506 blocks Integral/Poly/PurePoly shortcuts on their specific Reasoning Gym tasks and rejects83 generated plus11 TaskTrove unevaluated references, bumping recipe identities. Constructed shortcuts lose credit in bounded generated/public tests; three open models’44 correct replies among348 contain none of the banned names. This does not certify all valid mathematical representations, model behavior rates or rebuilt training stores."
+      },
+      "sourceIds": [
+        "M905",
+        "M844",
+        "M906"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-11-30T14:05:43Z",
+      "concept": {
+        "en": "A per-row gate and a sampled source pass rate have different coverage. Task-specific shortcut controls complement generic correct/incorrect-answer controls."
+      },
+      "exercise": {
+        "en": "How would you test that rejecting a symbolic shortcut does not reject an ordinary correct solution?"
+      }
+    },
+    {
+      "id": "event-2026-11-30-overlong-stop-reason-proposal",
+      "date": "2026-11-30",
+      "status": "planned",
+      "title": {
+        "en": "A proposed filter stops treating a normal chat-turn ending as an overlong answer"
+      },
+      "detail": {
+        "en": "An open filter repair would preserve training on replies that ended normally with a chat-turn marker. The old end-token test can confuse a finished turn with output cut off by its length budget. PR#12498 uses the recorded stop_reason=length rather than requiring tokenizer.eos_token_id. In a fixed historical v104 step1 trace,3096/3125 stop rows end with eot_id128009 while the tokenizer’s end-of-text is128001. The old filter masks6437/6467 loss-eligible rows; the proposed filter masks1986 actual length stops. These are a replay on a September artifact, not a measurement from today’s LR runs. max_turns, budget_reached, timeouts and errors keep their existing treatment, and masked rows still participate in the group baseline as before. The proposal does not change generation, prove live adoption or fix every exclusion rule; the configured overlong filter was disabled in the earlier Calibforge audit."
+      },
+      "sourceIds": [
+        "M907"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-11-30T14:05:43Z",
+      "concept": {
+        "en": "A turn can finish normally without ending the entire document. Use the recorded termination reason to decide what a response means."
+      },
+      "exercise": {
+        "en": "Which normal turn-end, length-stop and tool-call cases would you compare before changing a loss mask?"
+      }
+    },
+    {
+      "id": "event-2026-11-30-snowball-projection-memory-fix",
+      "date": "2026-11-30",
+      "status": "confirmed",
+      "title": {
+        "en": "Accepted chunked policy statistics avoid one full-sequence vocabulary-gradient allocation"
+      },
+      "detail": {
+        "en": "Marin merged a bounded-memory calculation for Snowball’s learning-medium recipe after a nightly backward pass ran out of GPU memory. This fixes the allocation strategy in code, while a new GPU peak and runtime remain unverified. PR#12493 merges November30 at01:22:50UTC. It computes policy output statistics in1024-token chunks and recomputes each chunk during backward instead of allocating the full vocabulary gradient. The motivating November29 replica fails at update24 when the gradient needs4.97GiB but the H100 has2.06GiB free. CPU checks cover configuration, the allocation bound and value/gradient parity; the new preset identity needs its own scheduled control cohort. This Snowball nightly failure differs from Mochi L10’s GPU OOM and S’s host/kernel growth. Separately open#12514 lets Ray account for existing container memory when sizing the worker heap; its3GiB CPU-pod probe is scheduler accounting, not a whole Mochi RSS cap."
+      },
+      "sourceIds": [
+        "M908",
+        "M915",
+        "M894"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-11-30T14:05:43Z",
+      "concept": {
+        "en": "Reducing an intermediate allocation can prevent a specific OOM, but must preserve values and gradients and be measured on the real accelerator."
+      },
+      "exercise": {
+        "en": "Which peak-memory and update-parity observations would validate this fix on the next nightly?"
+      }
+    },
+    {
+      "id": "event-2026-11-30-tpu-batch-invariant-rmsnorm",
+      "date": "2026-11-30",
+      "status": "confirmed",
+      "title": {
+        "en": "An accepted TPU normalization kernel keeps a fixed reduction order with scoped replay evidence"
+      },
+      "detail": {
+        "en": "Marin merged a normalization primitive designed to give the same forward bits when serving and learning batch rows differently. Its TPU microbenchmarks and small replay overlay are useful qualification, not a full-training throughput or quality result. PR#12038 merges November29 at23:09:53UTC, using fixed hidden-axis FP32 reduction order for positive widths divisible by128. At8192x2560 FP32 on four explicitly row-sharded chips, one-call forward medians are0.311/0.252/0.230ms on v4/v5p/v6e versus native JAX0.342/0.262/0.243ms; dispatch is included. Vectorized gradients improve16-20% over the earlier tiled custom gradient, not over native JAX, and differ from tiled gradients by at most3.2e-7 relative L2. All three slices pass21 cases. An open replay-scoring overlay matches32 served scores bitwise and retains zero KL on TPUv4. That overlay and the complete Snowball replay path remain separate from accepting this primitive or adopting it on Hero GPUs."
+      },
+      "sourceIds": [
+        "M909"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-11-30T14:05:43Z",
+      "concept": {
+        "en": "A local kernel baseline and a full model-step baseline answer different performance questions. Numerical reproducibility also needs callers to use the tested path."
+      },
+      "exercise": {
+        "en": "Which end-to-end caller and batch-shape tests would connect this primitive to a training replay claim?"
+      }
+    },
+    {
+      "id": "event-2026-11-30-gpu-compiler-divergence-localized",
+      "date": "2026-11-30",
+      "status": "experimental",
+      "title": {
+        "en": "A GPU compiler investigation finds different executables from the same input, with an upstream ordering fix"
+      },
+      "detail": {
+        "en": "A side investigation reports GPU ranks compiling different programs from identical compiler input. This can explain an executable-consistency startup failure, but is separate from the earlier slow-process investigation and from Mochi serving or update drift. On64 H100s with a Snowball FP32 distillation evaluation program, fresh compiles produce13 and17 optimized-HLO hashes; three more recompiles per process yield31 variants, with63/64 processes changing at least once. The first differing pass is PriorityFusion while preceding dumps and Triton GEMM configurations match. The upstream issue and fix were read independently: GPU cost analysis accumulated floating-point utilization in pointer-hash order, and commit ee21092a8a makes that ordering deterministic. Marin’s reported CUDA jaxlib0.11.1 predates that fix; a move to0.12.1 and a patched aarch64 wheel rebuild are proposed, not deployed. Two train-step runs agree across ranks, which does not prove all programs safe. A shared persistent-cache executable avoids this tested recompilation path, not every numerical disagreement."
+      },
+      "sourceIds": [
+        "M917",
+        "M918",
+        "M919"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-11-30T14:05:43Z",
+      "concept": {
+        "en": "Identical high-level code does not guarantee identical compiled programs. Locate the first differing compiler pass before blaming runtime kernels."
+      },
+      "exercise": {
+        "en": "Which before-pass, after-pass and executable hashes would distinguish compiler nondeterminism from autotuning differences?"
+      }
+    },
+    {
+      "id": "event-2026-11-30-frozen-hero-mtp-port",
+      "date": "2026-11-30",
+      "status": "planned",
+      "title": {
+        "en": "A proposed frozen-Hero draft head has earlier serving results, while its current trainer port has only a short GPU check"
+      },
+      "detail": {
+        "en": "An open port would train a small multi-token prediction head on a frozen Hero model to draft several tokens for verification. Earlier serving results are promising in their own setup, but the current port has not completed its intended training run or been adopted by the main run. PR#12495 reports earlier4xB200 agent traffic at208 agents with26.4%[25.0,27.9] higher generated tokens per second perB200 than prompt-lookupK3 over four paired windows; weights trained from a private SFT are unpublished. That earlier trainer used an older Marin. Current-main port checks on8xB200 need host-launched ragged transport and16 sequence chunks because an unchunked receive/send buffer would use24/6GiB. Three frozen steps run inside the cap, later steps18.0-18.6s with157GiB device peak and no dropped tokens; loss agrees with the original within3e-4. The planned fourth step is cut, so this is still a draft. Tiny CPU checks match the old trainer bitwise; GB200 has not run. Offline expected-token counts and prior serving gain do not prove current-port end-to-end speed, numerical qualification or public reproducibility."
+      },
+      "sourceIds": [
+        "M910"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-11-30T14:05:43Z",
+      "concept": {
+        "en": "A measured predecessor and a short port smoke are different artifacts. A drafter’s offline acceptance metric is also different from actual serving throughput."
+      },
+      "exercise": {
+        "en": "Which full-run export and same-traffic serving test would be needed before claiming the new port’s speedup?"
+      }
+    },
+    {
+      "id": "event-2026-11-30-comparison-tools-still-proposed",
+      "date": "2026-11-30",
+      "status": "planned",
+      "title": {
+        "en": "Proposed comparison tools make pairing and noise assumptions explicit, without certifying today’s model rankings"
+      },
+      "detail": {
+        "en": "New open tools would compare matching evaluation items and calibrate numerical checks against repeated plain-serving noise. They improve the proposed review method, not the evidence that any current model difference or decoding gate has passed. PR#12504 averages attempts within each item and pairs equal-weight benchmark outcomes; missing grades are bounded, and unequal item weights or different row selections are rejected. Its current archive reader does not read SkyRL Micro210 tables, and the interface does not call it yet, so no paired Micro210 claim follows from the code. PR#12508 demonstrates curated CruxEval regrading with1600 paired trials and40 increases, which is a corpus/regrade example rather than a new model improvement. Open#12503 writes candidate bounds from K plain sweep-pairs: exchangeability gives at mostm/(K+1) false failure for m checks, requiring39 pairs for max and mean together at5%. Two plain controls, cross-serve differences and cold-cache effects need additional assumptions; the frozen gate and SHA are unchanged, and reported focused tests need an augmented dependency environment. These assumptions differ from the study’s row-bootstrap validation intervals."
+      },
+      "sourceIds": [
+        "M912",
+        "M913",
+        "M911",
+        "M901"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-11-30T14:05:43Z",
+      "concept": {
+        "en": "Pairing requires shared item identity, and a false-alarm bound requires comparable calibration and test samples. Tools do not create missing measurements."
+      },
+      "exercise": {
+        "en": "What archive identity and serving conditions would you verify before applying either proposed comparison?"
+      }
+    },
     {
       "id": "event-2026-11-29-lr3-final-small-panel",
       "date": "2026-11-29",
