@@ -1,5 +1,5 @@
 window.MARIN_RESEARCH = {
-  "snapshot": "2026-12-04",
+  "snapshot": "2026-12-05",
   "coverageStart": "2026-08-29",
   "language": "en",
   "importedThrough": "2026-09-22",
@@ -6142,6 +6142,120 @@ window.MARIN_RESEARCH = {
       "url": "https://github.com/marin-community/marin/blob/b155670aca8191fb9896141896d6c1fd1ffc00a4/experiments/post_training/long_loop/tests/data/sft655-consumed-config.json",
       "title": "Pinned Snowball step655 consumed configuration points to V10.1",
       "kind": "code"
+    },
+    {
+      "id": "M1024",
+      "url": "https://github.com/marin-community/marin/issues/12936",
+      "title": "Concurrent RL jobs exhaust shared Daytona disk capacity",
+      "kind": "issue"
+    },
+    {
+      "id": "M1025",
+      "url": "https://github.com/marin-community/marin/issues/12937",
+      "title": "Verifier startup deadline includes admission waiting",
+      "kind": "issue"
+    },
+    {
+      "id": "M1026",
+      "url": "https://github.com/marin-community/marin/issues/12925",
+      "title": "Failure-storm driver memory growth and exit137",
+      "kind": "issue"
+    },
+    {
+      "id": "M1027",
+      "url": "https://github.com/marin-community/marin/pull/12932",
+      "title": "Open dependency barrier for pinned-host optimizer copies",
+      "kind": "pr"
+    },
+    {
+      "id": "M1028",
+      "url": "https://github.com/marin-community/marin/pull/12930",
+      "title": "Open full-grade judge timeout budget",
+      "kind": "pr"
+    },
+    {
+      "id": "M1029",
+      "url": "https://github.com/marin-community/marin/pull/12905",
+      "title": "Open upstream IFBench checker alignment",
+      "kind": "pr"
+    },
+    {
+      "id": "M1030",
+      "url": "https://github.com/marin-community/marin/pull/12477",
+      "title": "Merged forward expert-choice preservation for unused offload mode",
+      "kind": "pr"
+    },
+    {
+      "id": "M1031",
+      "url": "https://github.com/marin-community/marin/pull/12701",
+      "title": "Merged opt-in wall-clock timeout classification",
+      "kind": "pr"
+    },
+    {
+      "id": "M1032",
+      "url": "https://github.com/marin-community/marin/pull/12639",
+      "title": "Merged agent verifier-timeout scoring protocol",
+      "kind": "pr"
+    },
+    {
+      "id": "M1033",
+      "url": "https://github.com/marin-community/marin/pull/12784",
+      "title": "Merged isolated-pack cross-document target masking",
+      "kind": "pr"
+    },
+    {
+      "id": "M1034",
+      "url": "https://github.com/marin-community/marin/pull/12801",
+      "title": "Merged linear-cost document packer",
+      "kind": "pr"
+    },
+    {
+      "id": "M1035",
+      "url": "https://github.com/marin-community/marin/pull/12699",
+      "title": "Merged outcome-gated static detector family",
+      "kind": "pr"
+    },
+    {
+      "id": "M1036",
+      "url": "https://github.com/marin-community/marin/pull/12840",
+      "title": "Open launch branch with memory and capacity incident repairs",
+      "kind": "pr"
+    },
+    {
+      "id": "M1037",
+      "url": "https://github.com/marin-community/marin-logbooks/issues/105#issuecomment-7414720759",
+      "title": "Twenty-one-step judge audit separates penalty incidence from task quality",
+      "kind": "issue"
+    },
+    {
+      "id": "M1038",
+      "url": "https://github.com/marin-community/marin-logbooks/issues/105#issuecomment-7413804737",
+      "title": "Restart mix replaces terminal pivot with SWE-rebench",
+      "kind": "issue"
+    },
+    {
+      "id": "M1039",
+      "url": "https://github.com/marin-community/marin-logbooks/issues/105#issuecomment-7417735463",
+      "title": "Restart runbook separates transport failures and masked timeouts",
+      "kind": "issue"
+    },
+    {
+      "id": "M1040",
+      "url": "https://github.com/marin-community/marin-logbooks/issues/105#issuecomment-7420381490",
+      "title": "Restart static-detector identity differs from old trial",
+      "kind": "issue"
+    },
+    {
+      "id": "M1041",
+      "url": "https://github.com/marin-community/marin/issues/12610#issuecomment-7418711938",
+      "title": "Snowball bank-only learning-rate sweep mini-suite readout",
+      "kind": "issue"
+    },
+    {
+      "id": "M1042",
+      "url": "https://github.com/marin-community/marin/issues/12610#issuecomment-7432083590",
+      "title": "Leave-one-evaluation-out audit of optimizer comparison",
+      "kind": "issue"
     }
   ],
   "claimGroups": [
@@ -6217,7 +6331,8 @@ window.MARIN_RESEARCH = {
           "Shadow-expert SFT implementation/defaults, bounded async checkpoint staging, container-aware Ray heap sizing, one-nightly Mochi control, stock CUDA serving/follower caches and corrective judge retry are merged code. Desired13-rack quotas and cache archives do not prove healthy capacity or startup gain. Small tests and accepted defaults are not a new main-run deployment.",
           "Configurable expert-bank optimizer12611 and direct multi-axis optimizer reshard12681 are merged. The former preserves the default; the latter has CPU-only compile/equality evidence. Neither proves accelerator improvement or a new main-run deployment.",
           "Merged12466 bounds reusable LOCAL memory cgroups using earlier94296-lifetime qualification; merged12705 archives native conversations/grades/provenance before buffer admission. Merged11668 makes unpinned Snowball EP dropless while existing SFT presets retain capacity1.0. These are repository facts, not fresh main-run adoption or universal memory/recovery guarantees.",
-          "Preemption12352, fixed-item subsets12657 and binaryMAX ARCpass@2 metrics12658 are merged repository changes. Final preemption code retains existing rolling paths/TTLs; saved-capacity and compatibility claims need separate operational receipts. No new Hero main-run handoff is established."
+          "Preemption12352, fixed-item subsets12657 and binaryMAX ARCpass@2 metrics12658 are merged repository changes. Final preemption code retains existing rolling paths/TTLs; saved-capacity and compatibility claims need separate operational receipts. No new Hero main-run handoff is established.",
+          "December 5 review: decode graphs12787, norm arithmetic12685, unused offload routing12477, timeout classification12701, agent evaluation protocol12639, V10.1 presets12622, pack-boundary masking12784, faster construction12801, static loop family12699 and callback12700 are merged repository code. Each retains its local measurement and adoption limits; no new main-run deployment is confirmed."
         ]
       },
       "sourceIds": [
@@ -6506,7 +6621,17 @@ window.MARIN_RESEARCH = {
         "M983",
         "M808",
         "M1017",
-        "M1018"
+        "M1018",
+        "M981",
+        "M959",
+        "M1030",
+        "M1031",
+        "M1032",
+        "M960",
+        "M1033",
+        "M1034",
+        "M1035",
+        "M988"
       ],
       "reviewStatus": "reviewed"
     },
@@ -6557,9 +6682,10 @@ window.MARIN_RESEARCH = {
           "Broker metadata renewal, per-holder checkpoint timeout, manifest waves/abandoned-save cleanup, AMD launcher hardening and retained eligibility/rejection telemetry remain open main PRs. Long-loop telemetry is forward-only. Context-compaction work is a staged measurement/training plan, not a new capability result.",
           "Whole-unboxed-answer grading, per-task math controls, Reasoning Gym shortcut repair, stop-reason filtering, frozen-Hero MTP port and comparison/noise tools remain open. Cgroup reuse is qualified on the side branch but unmerged on main. .738 later failed after two updates; the completed stale1 and larger-sampling outcomes are recorded in the December1 review.",
           "Native learner policy-identity persistence and captured-route loss replay remain open. Full async-checkpoint Mochi timing/recovery, new five-control nightly baselines and current replay GPU qualification are still required. Closed-unmerged lease/wave follow-ups are not accepted fixes; the legacy campaign is terminal; separately authorized structure-closure and judge-callback lanes are outside its freeze.",
-          "The December2 judge callback105 was unsubmitted; the later December3 matched jobs are now submitted, with treatment allocation pending; its proposed penalty skips passes/infra and off-policy flags. V10.1 SFT presets12622 and detached launcher12627 remain open, with GPU data approval false. Mini evaluation12667 and token-weight12680 fixes remain open, with unresolved prerequisites and no new fixed main-run score.",
+          "The December2 judge callback105 was unsubmitted; the later December3 matched jobs are now submitted, with treatment allocation pending; its proposed penalty skips passes/infra and off-policy flags. V10.1 SFT presets12622 are now merged with CPU-only qualification; detached launcher12627 remains open, with GPU data approval false. Mini evaluation12667 is now merged; token-weight12680 remains open, with unresolved prerequisites and no new fixed main-run score.",
           "December3’s submitted judge pair later failed and was replaced; the active branch fixed-judge trial has real penalties but no held-out efficacy result. The old104 long-arm plan is withdrawn in favor of115. Preemption12352, subsets12657 andARC12658 are now merged; open performance proposals remain unadopted. Polaris v6 is SAMPLE-qualified and consumed by selection.6, not yet proved clean in every runtime case.",
-          "Content-hash validation12864, full-prompt archive12872 and universal-fail-closed alert12869 remain open; backward12867, momentum12870 and embedding12868 have no accelerator qualification. BigMochiV10.3 and250k candidate pool are proposals, with base selection/current-policy filtering and runnable-task validation still required."
+          "Content-hash validation12864, full-prompt archive12872 and universal-fail-closed alert12869 remain open; backward12867, momentum12870 and embedding12868 have no accelerator qualification. BigMochiV10.3 and250k candidate pool are proposals, with base selection/current-policy filtering and runnable-task validation still required.",
+          "Shared provider admission12936, queue-versus-startup separation12937, open launch repairs12840, pinned-host copy barrier12932, full-grade budget12930 and IFBench checkers12905 remain proposals or branch repairs. V10.1 GPU data approval and current-policy contamination/split receipts remain required."
         ]
       },
       "sourceIds": [
@@ -6840,7 +6966,13 @@ window.MARIN_RESEARCH = {
         "M1015",
         "M1016",
         "M1019",
-        "M1020"
+        "M1020",
+        "M1024",
+        "M1025",
+        "M1036",
+        "M1027",
+        "M1028",
+        "M1029"
       ],
       "reviewStatus": "reviewed"
     },
@@ -6911,7 +7043,8 @@ window.MARIN_RESEARCH = {
           "Stale1 .745 native25 seals pooled0.0 on433/434 after collapse; low .73750 is0.59097/431 and old .72645 is0.57043/431. Shape1 .74450 scores0.60967/430 versus unshaped .73550 0.59439/432, one run per arm with different episode/row denominators. Exact-tail FTPO closes negative; the later December2 judge result passes its amended offline TEST bars on a new corpus; training integration remains planned.",
           "Fresh557-row loop-judge TEST reports0.808recall,0.988precision,0.009confirmed pass false flags and kappa0.777 under the amended metric; different TEST populations prevent a causal before/after gain. Activation filters close negative. Campaign75/25 final scores0.572184/433 and0.599126/430 are sealed. Mochi optimizer13-benchmark means61.07%/60.58% do not rank the methods with repeated-run confidence; Snowball150-update rate screening keeps2e-5.",
           "Judge control/treatment submission is branch experimentation, not main adoption; both exports will use identical frozen Micro210 scoring on its own route. The104 pilot later closes as stood down; reported tiny score changes do not establish efficacy.115 supersedes it with real tasks. One Snowball bank100x checkpoint has52.89/51.52%clean14 repeats with differing Harbor masks; aggregate definitions differ. Open full-size checkpoint and one-rack decode/overflow trials retain their stage, coverage and single-pair limits.",
-          "The full-AB report scans216stores/21.245Mconversations and reports21885matched conversations, with conservative50/80%thresholds and missingreferencecoverage disclosed. Fixed judge84d5caf0 makes real calls after an invalid dead-judge arm; early matched rewards do not establish benefit. Old104synthetic pilot is stood down;115uses shared84114-rowPolaris.6 selection with provisional compiler weights and absentclass4qualification. Two evaluation seeds favor Snowballbank100x on mini pooled+0.0489, but no replicatedtrainingdesign;Mochibank100x has mixed tradeoffs."
+          "The full-AB report scans216stores/21.245Mconversations and reports21885matched conversations, with conservative50/80%thresholds and missingreferencecoverage disclosed. Fixed judge84d5caf0 makes real calls after an invalid dead-judge arm; early matched rewards do not establish benefit. Old104synthetic pilot is stood down;115uses shared84114-rowPolaris.6 selection with provisional compiler weights and absentclass4qualification. Two evaluation seeds favor Snowballbank100x on mini pooled+0.0489, but no replicatedtrainingdesign;Mochibank100x has mixed tradeoffs.",
+          "The 21-step judge audit proves charges land, not quality benefit; its raw flag trend lacks repeated task IDs. Mix-v2 capacity masks differ287 versus7 starts and grading queues consume startup deadlines. Snowball LR sweep and one-rack decode trial have single-pair/seed and protocol limits; no full held-out judge/closure efficacy result is independently read."
         ]
       },
       "sourceIds": [
@@ -7161,7 +7294,12 @@ window.MARIN_RESEARCH = {
         "M1005",
         "M1004",
         "M1006",
-        "M1007"
+        "M1007",
+        "M1037",
+        "M1024",
+        "M1025",
+        "M1041",
+        "M1042"
       ],
       "reviewStatus": "reviewed"
     },
@@ -7231,7 +7369,8 @@ window.MARIN_RESEARCH = {
           "Staleness-one collapse weakens a sufficient-fix hypothesis but changed runtime/layout prevent isolated causality. Lower raw detector hits, outcome-gated penalty shares and canonical pooled reward are separate quantities. Larger-sampling failures are infrastructure outcomes, not quality verdicts; fewer expert drops in a500-step SFT test does not establish long-run learning benefit.",
           "Boundary examples may explain improved judge decisions, but the two TEST generations differ. Raw flag rates, confirmed mistakes and outcome-gated reward charges are different quantities. CPU buffer plans are not measured GPU savings, and a matched expert-set replay is not numerical equality. Small activation probes cannot establish absence of useful information.",
           "A calibrated threshold changes admission, not the underlying serving mismatch. Collective-region doubling and inferred23.6GiB NCCL buffers need on-device allocation logs; CPU buffer plans and bandwidth estimates are not measuredGPU savings. Repeat evaluations of one trained checkpoint do not establish a training effect, and missing SFT filtering lineage is not proof of leakage.",
-          "Reported benchmarktextoverlap is not a measured score-inflation estimate; sharedtemplates,fullpoolsvssubsets,shorttextandparaphrase limits remain. Lower earlyloop flags and shapedreward differences are not causal quality gains. Repeated evaluation seeds do not estimate independently repeatedtraining, and combinedGPUcompile savings do not imply additive measured runtime gains."
+          "Reported benchmarktextoverlap is not a measured score-inflation estimate; sharedtemplates,fullpoolsvssubsets,shorttextandparaphrase limits remain. Lower earlyloop flags and shapedreward differences are not causal quality gains. Repeated evaluation seeds do not estimate independently repeatedtraining, and combinedGPUcompile savings do not imply additive measured runtime gains.",
+          "Changed detector definitions, task supply, timeout policy and grader versions can move scores or flag rates without a model improvement. Adam0.3x aggregate gain vanishes without genomeqa; item bootstrap does not measure repeated training. CPU and compile-only fixes cannot establish a GPU drift cure or additive memory savings."
         ]
       },
       "sourceIds": [
@@ -7422,7 +7561,14 @@ window.MARIN_RESEARCH = {
         "M998",
         "M1006",
         "M1014",
-        "M1015"
+        "M1015",
+        "M1040",
+        "M1024",
+        "M1031",
+        "M1032",
+        "M1042",
+        "M959",
+        "M1027"
       ],
       "reviewStatus": "reviewed"
     },
@@ -7477,7 +7623,8 @@ window.MARIN_RESEARCH = {
           "Scale2 stride-overflow receive shape/root cause and the largest host Python allocation are unidentified. Native75/25 wrap evaluations are now sealed; scale4 is unqualified. Anonymous RL W&B, SFT655 consumed configuration, replacement Polarisv6 qualification (custom draft retired unmerged) and full native learner restart/correctness remain unresolved. All legacy campaign training is terminal; separately authorized new lanes remain gated; no voluntary-stop/CUDA-OOM/root-cause substitution is inferred from exit137 or Ray pressure.",
           "Structure-closure v11 executes two real updates with capacity/capture passes but fails all three frozen probability gates; the later operational gate is explicitly amended after measurement; a recovery pilot now completes update1, while long-arm efficacy remains unmeasured. Hero/canary norm drift has unknown training impact and no GPU-validated root cause or deployed repair. Exact current SFT configuration and anonymous RL W&B remain unavailable; legacy scale2 receive shape and native restart qualification remain unresolved.",
           "The public production full-AB scan reports benchmark-text overlap; impact on model scores is unmeasured. V5 has scoped Atlas filtering evidence, current-policy suite coverage is not verified. The public step655 fixture identifies SnowballExp7/V10.1, not a Mochi run; other exact export/clean-lineage links remain unresolved.104 is stood down;115 has provisional class coverage. Levanterrollback remains a tinyCPU reproduction, not a confirmed Hero incident.",
-          "Current-policy filtering receipt forproductionSFT and latermixes, natural-taskheldoutefficacy, compilerclass4/samplelocalization, fullsystemprompttracecoverage and freshmain-run Paloma/UncheatableEval remain unresolved. Public newlynamed marin-rl candidates are null anonymously here. Sharedcontrol earlynoise, invalidtreatment provenance, fail-closedparse rejects andETA-vs-completion limits must accompany future comparisons."
+          "Current-policy filtering receipt forproductionSFT and latermixes, natural-taskheldoutefficacy, compilerclass4/samplelocalization, fullsystemprompttracecoverage and freshmain-run Paloma/UncheatableEval remain unresolved. Public newlynamed marin-rl candidates are null anonymously here. Sharedcontrol earlynoise, invalidtreatment provenance, fail-closedparse rejects andETA-vs-completion limits must accompany future comparisons.",
+          "Fresh main-run Paloma/UncheatableEval, current-policy filtering receipts, fair natural-task judge/closure efficacy, failure-storm retained-object cause, admission repair qualification, on-GPU norm/host-copy behavior and exact anonymous current RL telemetry remain unknown. No production promotion follows from accepted code or operator-only run reports."
         ]
       },
       "sourceIds": [
@@ -7745,12 +7892,430 @@ window.MARIN_RESEARCH = {
         "M994",
         "M998",
         "M1004",
-        "M1010"
+        "M1010",
+        "M1037",
+        "M1024",
+        "M1026",
+        "M1025",
+        "M1027"
       ],
       "reviewStatus": "reviewed"
     }
   ],
   "updates": [
+    {
+      "id": "event-2026-12-05-shared-capacity-confounds-trial",
+      "date": "2026-12-05",
+      "status": "experimental",
+      "title": {
+        "en": "Shared sandbox shortages give the experimental arms different tasks, weakening their comparison"
+      },
+      "detail": {
+        "en": "A public incident report says competing Mochi experiments lost different amounts of work when shared sandbox disk capacity filled. That means a difference between arms could reflect which tasks ran rather than whether the loop penalty helped. The December 5 mix-v2 report records 1,997 sandboxes reserving 19,010 of 18,626 GiB disk; treatment root a607e4bb had 287 rejected starts versus 7 for control 0b0f30d5, while closure had not started rollouts. These are reported operator observations, not independently read private telemetry. Issue 12936 proposes about 550 slots per arm, a reserve, and capacity held until confirmed deletion. The open launch branch contains admission repairs, but review still identifies deletion-lease and task-versus-grader pool risks. No fair held-out efficacy result or production handoff follows from a restarted job."
+      },
+      "sourceIds": [
+        "M1024",
+        "M1036"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-05T14:08:16Z",
+      "concept": {
+        "en": "A fair experiment needs comparable opportunities to attempt tasks, not just the same nominal task mixture."
+      },
+      "exercise": {
+        "en": "If one arm loses 287 starts and the other 7, what evidence would make their surviving-score comparison trustworthy?"
+      }
+    },
+    {
+      "id": "event-2026-12-05-grading-queue-budget",
+      "date": "2026-12-05",
+      "status": "planned",
+      "title": {
+        "en": "An open repair keeps waiting for a grading machine from consuming its startup time"
+      },
+      "detail": {
+        "en": "A verifier can time out before it even starts grading because its deadline also includes waiting for a machine. An open repair separates that queue from actual startup, which could prevent infrastructure congestion from becoming misleading task failures. Issue 12937 reports 387 curriculum and 412 reasoning_gym timeout warnings in the December 5 control during 04:00–04:45 EST, with all 44 local slots occupied by image sandboxes, no package grader sandbox, and waits up to 599.6 seconds against a 600-second limit. The launch branch repair is 90939d6102; main needs the corresponding ShellboxContext change. Regression tests reported on that branch do not prove the incident is resolved. Role-based capacity, confirmed cleanup and a bounded startup after admission still need qualification."
+      },
+      "sourceIds": [
+        "M1025",
+        "M1024",
+        "M1036"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-05T14:08:16Z",
+      "concept": {
+        "en": "Queue time and execution time describe different bottlenecks. A grader that never starts has not tested the model answer."
+      },
+      "exercise": {
+        "en": "Which timestamps distinguish queue delay, machine startup and grading execution?"
+      }
+    },
+    {
+      "id": "event-2026-12-05-failure-storm-host-memory",
+      "date": "2026-12-05",
+      "status": "unknown",
+      "title": {
+        "en": "A failed experimental control exhausted host memory; the per-failure retention cause remains unresolved"
+      },
+      "detail": {
+        "en": "A Mochi loop-judge control was killed after its driver host memory kept growing during a rollout-failure storm. This is a reliability failure in the experiment, not evidence that its model quality deteriorated. The public December 4 report gives 334.5 GiB at 02:59 UTC, 452.75 GiB at 03:13, and task 0 exit 137 at 03:14:06; other workers stayed at 44–76 GiB. Roughly 2,100 SWE-rebench starts failed and 640 math_tir starts timed out, with Ray task-event limits and reference warnings. The issue attributes the event to host-memory exhaustion, but which retained task events, object references or rollout records dominate is not established here. The open launch branch adds trace-retention controls; review finds remaining accounting, serialization and retained-prefix risks. A bounded high-failure-rate soak test is still required; exit 137 alone would not establish a GPU OOM or its root cause."
+      },
+      "sourceIds": [
+        "M1026",
+        "M1036"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-05T14:08:16Z",
+      "concept": {
+        "en": "A host-memory failure can stop every worker even when device memory is healthy. Correlated warnings do not identify the largest retained allocation."
+      },
+      "exercise": {
+        "en": "What memory profile and failure-storm soak would distinguish the suspected retained objects?"
+      }
+    },
+    {
+      "id": "event-2026-12-05-judge-effect-audit",
+      "date": "2026-12-05",
+      "status": "experimental",
+      "title": {
+        "en": "The working judge applies penalties, but its lower shaped reward does not show better task performance"
+      },
+      "detail": {
+        "en": "A deeper audit of the small loop-judge trial finds that reward charges land as intended without establishing a task-quality benefit. The treatment’s lower adjusted reward is almost entirely the subtraction itself. The December 4 twenty-one-step analysis reports 3,357 calls, 1,076 penalty mass, 80 parse rejects and 1 transport failure; the floor never clips. Treatment-minus-control shaped reward is −0.1173 versus mean penalty −0.1180, while unshaped outcome stays within seed variation. In sampled failed rows, the judge flags reasoning_gym more often than deterministic rules (0.72 versus 0.478), but that is detector disagreement, not a verified improvement. The earlier 0.399→0.290 flag decline is not task-controlled: 854 task IDs each appear in only one round. Public summaries were read; private trace execution was not rerun. The recommendation retains penalty 1.0 and floor −2.0 for restart, with per-family monitoring."
+      },
+      "sourceIds": [
+        "M1037",
+        "M1039"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-05T14:08:16Z",
+      "concept": {
+        "en": "Subtracting a penalty necessarily lowers shaped reward. Its benefit must appear in independent task outcomes or a controlled behavior measure."
+      },
+      "exercise": {
+        "en": "Which outcome would demonstrate learning beyond merely applying the reward subtraction?"
+      }
+    },
+    {
+      "id": "event-2026-12-05-restart-detector-identity",
+      "date": "2026-12-05",
+      "status": "confirmed",
+      "title": {
+        "en": "Accepted detector code excludes legitimate waiting, so its restart rates cannot be compared directly with the old trial"
+      },
+      "detail": {
+        "en": "An accepted loop-detector change avoids treating wait-only tool polling as repeated action. It changes what the restart measures, so a lower flag rate across versions would not by itself show improved behavior. Merged 12699 supplies the outcome-gated detector family; the December 4 runbook pins family implementation f3672b3b3d and excludes wait-only action identities. Numeric thresholds and penalty 1.0 remain unchanged, while near-duplicate chains are refined. Merged 12700 adds the failed-rollout judge callback; neither merge proves main-run adoption. The restart also replaces terminal_pivot with sealed SWE-rebench V2.1 and six families in 64 groups: 11 each calibforge, curriculum_easy, Polaris and reasoning_gym, 10 each math_tir and SWE-rebench. New families lack the old judge history. Within-restart arms must match code and data; across-restart comparisons need version-aware analysis."
+      },
+      "sourceIds": [
+        "M1035",
+        "M988",
+        "M1040",
+        "M1038"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-05T14:08:16Z",
+      "concept": {
+        "en": "A changed detector changes the measuring instrument even when its numeric threshold stays the same."
+      },
+      "exercise": {
+        "en": "How would you separate fewer false alarms from a real reduction in repeated actions?"
+      }
+    },
+    {
+      "id": "event-2026-12-05-optimizer-sweep-fragility",
+      "date": "2026-12-05",
+      "status": "experimental",
+      "title": {
+        "en": "A small optimizer sweep finds promising settings, but one benchmark explains an apparent broad gain"
+      },
+      "detail": {
+        "en": "A Snowball learning-rate sweep suggests that moderate expert-bank updates are more promising than the largest ones tried. Its apparent broad Adam gain mostly comes from one benchmark, so it does not select a production optimizer. On the mini suite, Adam 0.3× versus 1× gains pooled 0.0435 over 783 matched items, but the equal-evaluation interval includes zero; removing genomeqa leaves 0.0001 with 95% confidence interval [−0.0304, 0.0298]. On that benchmark the 1× arm scores zero on 100 items, 76 hitting the length cap, versus 0.340 and 1 cap hit for 0.3×. Muon-H 10× has a promising chat result; the best observed Adam 0.3× versus Muon-H 10× gap 0.0256 has a 95% confidence interval [−0.0039, 0.0562] over 782 items. The addendum recomputes stored results without rerunning. One evaluation seed, earlier control code, agent floors and missing items limit inference; item bootstrap intervals do not cover repeated training."
+      },
+      "sourceIds": [
+        "M1041",
+        "M1042"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-05T14:08:16Z",
+      "concept": {
+        "en": "An aggregate gain can be dominated by a single benchmark. Reusing stored scores adds an analysis, not a new experiment."
+      },
+      "exercise": {
+        "en": "Why does removing genomeqa weaken a claim of broad optimizer superiority?"
+      }
+    },
+    {
+      "id": "event-2026-12-05-full-graph-decode",
+      "date": "2026-12-05",
+      "status": "experimental",
+      "title": {
+        "en": "One matched rack trial generates more tokens per second after an accepted decode-graph change"
+      },
+      "detail": {
+        "en": "An accepted serving change makes small decoding batches cheaper to launch, and one matched Mochi RL pair reports faster generation. This supports a bounded performance result, not a demonstrated three-rack gain or better model quality. Merged 12787 switches to full-and-piecewise CUDA graph replay. Two one-rack 60-GB200 runs over updates 2–10 generate 12.30 M versus 12.27 M tokens at 2,842 versus 4,757 tokens/s, roughly 1.7×. Total update time drops 4,325 to 2,579 seconds; optimizer time stays 110 seconds. Graph capture grows 54 to 78 seconds and 1.21 to 1.49 GiB per rank, with a small KV-cache reduction. Three-rack presets inherit the setting, but all reported measurements are one-rack and one pair; variable update times and larger-scale qualification remain limits. No separate new main-run handoff is supplied."
+      },
+      "sourceIds": [
+        "M981"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-05T14:08:16Z",
+      "concept": {
+        "en": "A generation speedup can leave optimizer time unchanged. Startup cost and cache capacity are part of the tradeoff."
+      },
+      "exercise": {
+        "en": "What matched three-rack measurements would justify extending the one-rack throughput claim?"
+      }
+    },
+    {
+      "id": "event-2026-12-05-unit-norm-arithmetic",
+      "date": "2026-12-05",
+      "status": "confirmed",
+      "title": {
+        "en": "An accepted numerical repair reduces CPU norm drift; the observed GPU drift still needs a run"
+      },
+      "detail": {
+        "en": "An accepted optimizer arithmetic change reduces tiny accumulated norm errors in CPU tests. It has not yet shown that it fixes the drift observed in Hero GPU runs. Merged 12685 rewrites MuonH’s unit-norm restoration to avoid dividing two nearly equal rounded norms. At learning rate 1.1e−4, the step’s own CPU norm error is reported 3e−14 versus 5e−8 RMS; final float32 storage still rounds. The original Hero upward drift was not reproduced on CPU. A two-layer GPU-target compilation has 42 more kernel launches and no added collective, but full Hero was not compiled and no accelerator ran. Some float32 stored weights differ, so this is not bitwise-equivalent training. The Torch port and other optimizer branches keep the old formula. Accepted code and local numerical evidence do not establish a deployed drift cure."
+      },
+      "sourceIds": [
+        "M959"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-05T14:08:16Z",
+      "concept": {
+        "en": "A more stable formula can fix one error source without reproducing the error seen in a different execution environment."
+      },
+      "exercise": {
+        "en": "Which GPU norm and loss comparison would test whether this arithmetic explains Hero’s observed drift?"
+      }
+    },
+    {
+      "id": "event-2026-12-05-unused-offload-routing",
+      "date": "2026-12-05",
+      "status": "confirmed",
+      "title": {
+        "en": "An accepted offload fix preserves expert choices in a mode that current runs do not use"
+      },
+      "detail": {
+        "en": "An accepted correctness fix keeps backward gradients tied to the experts chosen in the forward pass. Its practical scope is a manual offload experiment, not the current Hero run. Merged 12477 saves the top-k expert choice on device in moe_hero_fsdp offload_moe; otherwise recomputation can route gradients differently near a tie. A CPU test intentionally shifts router weights during backward and detects the prior mismatch. The PR explicitly reports no current or scheduled offload_moe run; the daily canary uses moe_hero_ep with offload_carry. Those paths are outside this fix. A passing targeted test does not establish a new production deployment or a measured speed or quality gain."
+      },
+      "sourceIds": [
+        "M1030"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-05T14:08:16Z",
+      "concept": {
+        "en": "Recomputing a discrete decision near a tie can change which parameters receive gradients. Saving the original decision preserves its identity."
+      },
+      "exercise": {
+        "en": "Why does a correctness repair to an unused mode not demonstrate an improvement in the active canary?"
+      }
+    },
+    {
+      "id": "event-2026-12-05-timeout-classification",
+      "date": "2026-12-05",
+      "status": "confirmed",
+      "title": {
+        "en": "Accepted timeout handling restores each run’s explicit choice to mask failed timed-out trajectories"
+      },
+      "detail": {
+        "en": "An accepted repair makes failed wall-clock timeouts follow a run’s declared error policy again. This matters because masking a trajectory removes its learning signal, whereas an ordinary failed task can still train the model. Merged 12701 classifies AgentTimeoutError only when the run opts into mask_exceptions or zero_exceptions. MASK clears loss masks, excludes the baseline and skips loop judging; ZERO clears optimization and per-step/token rewards. Runs that do not opt in retain ordinary graded negatives and their rewards and token credit. A timeout that passes final-state grading keeps its reward. Both loop-judge arms mask failed timeouts identically, so the judge comparison covers non-timeout failures only. New failure dashboards can rise because visibility changed, not because failures increased. This is merged policy code, not a fresh production rollout receipt."
+      },
+      "sourceIds": [
+        "M1031",
+        "M1039"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-05T14:08:16Z",
+      "concept": {
+        "en": "A masked example contributes no training loss; a zero-reward example can still affect learning through its loss and baseline."
+      },
+      "exercise": {
+        "en": "Why must a failure-rate comparison record whether timeout classification was enabled?"
+      }
+    },
+    {
+      "id": "event-2026-12-05-agent-eval-timeout-protocol",
+      "date": "2026-12-05",
+      "status": "confirmed",
+      "title": {
+        "en": "Accepted evaluation rules count a verifier timeout as a failed attempt and give the new protocol a new identity"
+      },
+      "detail": {
+        "en": "An accepted evaluation change counts a verifier’s own timeout as a failed agent attempt rather than automatically retrying it. Scores can therefore change even when the model does not, so old and new attempts must remain separate. Merged 12639 uses reward 0 for the verifier command or engine verifier-deadline timeout, while unrelated grading archive or machine-start failures remain infrastructure errors. A content rejection after at least one model answer ends the episode and grades its existing state; first-request content rejection and authentication/not-found errors still stop the run. Agent harness revisions change so resumed runs do not mix scoring protocols; chat identities are unchanged. Open 12930 separately proposes enough time for all permitted judge calls, because prematurely cutting a multi-call judge can now create a zero. Neither accepted protocol nor proposed budget is a newly measured model gain."
+      },
+      "sourceIds": [
+        "M1032",
+        "M1028"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-05T14:08:16Z",
+      "concept": {
+        "en": "Changing retry and timeout rules changes the evaluation protocol. Stable model weights alone do not make two scores comparable."
+      },
+      "exercise": {
+        "en": "Which scoring identity should a resumed evaluation check before reusing old attempts?"
+      }
+    },
+    {
+      "id": "event-2026-12-05-prepared-v101-presets",
+      "date": "2026-12-05",
+      "status": "confirmed",
+      "title": {
+        "en": "Accepted V10.1 presets make a fine-tuning recipe selectable, but no GPU training step is qualified"
+      },
+      "detail": {
+        "en": "Accepted presets let Snowball and Mochi select the V10.1 fine-tuning mixture as prepared data. This is recipe readiness checked on CPU, not approval or evidence of a new training run. Merged 12622 declares 360 Snowball updates or 524 Mochi updates at 262,144 positions. Derived packing uses 256 documents and 128 lookahead; six sampled sequences reach the configured positions, but two hit the document cap with about 155,000 actual tokens. Rebuilt assistant-only masks match 49 of 50 sampled chat sources; terminus2 instead scores every assistant turn, an explicitly accepted 1.1%-weight difference. Mochi collapses identical mixture stages; differing stages raise rather than silently misalign. Cache paths remain personal pending Marin-owned copies, and GPU training approval remains false with no training step run. CPU recipe checks do not resolve yesterday’s current-policy contamination or validation-split concerns."
+      },
+      "sourceIds": [
+        "M960"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-05T14:08:16Z",
+      "concept": {
+        "en": "A selectable data recipe, its exact masks and its approval to consume accelerator time are separate readiness conditions."
+      },
+      "exercise": {
+        "en": "Which input, mask and approval receipts would be needed before calling this a new V10.1 training lineage?"
+      }
+    },
+    {
+      "id": "event-2026-12-05-isolated-pack-targets",
+      "date": "2026-12-05",
+      "status": "confirmed",
+      "title": {
+        "en": "Accepted masking stops isolated documents from learning a target across their boundary"
+      },
+      "detail": {
+        "en": "An accepted data-loss fix makes the next-token target respect the same document boundary as isolated attention. This removes a target whose preceding context cannot see the next document. Merged 12784 masks cross-document targets only for isolated packs; continuous attention retains them. The reported C150 sample has 452 EOS-to-BOS joins across 113 of 114 sampled leaves. That local audit motivates a correctness fix without a training A/B, but it is not a newly measured quality gain or proof that an active Hero run consumed the corrected caches. Scope and attention mode must accompany later comparisons."
+      },
+      "sourceIds": [
+        "M1033"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-05T14:08:16Z",
+      "concept": {
+        "en": "The attention mask determines what context is visible; the loss mask should not ask an isolated document to predict another document’s first token."
+      },
+      "exercise": {
+        "en": "Why should continuous and isolated packs use different boundary-target rules?"
+      }
+    },
+    {
+      "id": "event-2026-12-05-dataset-packer-cost",
+      "date": "2026-12-05",
+      "status": "confirmed",
+      "title": {
+        "en": "Accepted packing code builds the same batches faster, with no training-throughput claim"
+      },
+      "detail": {
+        "en": "An accepted packer change avoids repeatedly adding the same document lengths while building data. Its small benchmark produces identical packs faster; it does not speed up training steps. Merged 12801 keeps a running token total instead of quadratic re-summing. Two single-leaf cache tests at 262,144 tokens and up to 256 documents report 3.7× and 5.1× packing speedups, from 0.55 to 0.15 seconds and 0.26 to 0.05 seconds. Packing happens once per built dataset, saving under half a second per component in these tests. Different pack shapes have smaller gains. This is accepted construction-code evidence, not new accelerator MFU or main-run adoption."
+      },
+      "sourceIds": [
+        "M1034"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-05T14:08:16Z",
+      "concept": {
+        "en": "A large multiplier on a tiny one-time operation can have little effect on total training time."
+      },
+      "exercise": {
+        "en": "How would you estimate end-to-end savings from a half-second per-component construction reduction?"
+      }
+    },
+    {
+      "id": "event-2026-12-05-host-copy-dependency-proposal",
+      "date": "2026-12-05",
+      "status": "planned",
+      "title": {
+        "en": "An open scheduling barrier delays host-state copies until backward finishes; GPU savings are still predicted"
+      },
+      "detail": {
+        "en": "An open optimizer proposal prevents large host-state copies from occupying device memory before they are needed. Compilation predicts a lower peak, but no accelerator run or step-time measurement verifies the benefit. Open 12932 ties pinned-host copies to the completed gradient norm. Canary compilation predicts 129.65 to 128.80 GiB; master-on-host predicts 126.83 to 96.11 GiB, without a measured matching host-master run. Synthetic scheduling-cost profiles are stress cases, not recorded timings. Three CPU steps match bitwise in the tested configurations. The default schedule also changes collective overlap, so cost and real device allocation need validation. This follows yesterday’s lifetime and bandwidth proposals; do not add their interacting predicted savings as independent runtime gains."
+      },
+      "sourceIds": [
+        "M1027"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-05T14:08:16Z",
+      "concept": {
+        "en": "Keeping a buffer alive before its consumer needs it can raise the peak even though the total bytes copied stay the same."
+      },
+      "exercise": {
+        "en": "Which device allocation trace and matched step timing would validate the proposed dependency?"
+      }
+    },
+    {
+      "id": "event-2026-12-05-judge-budget-proposal",
+      "date": "2026-12-05",
+      "status": "planned",
+      "title": {
+        "en": "An open grading-budget repair would allow all permitted judge calls before declaring a timeout"
+      },
+      "detail": {
+        "en": "An open evaluation repair gives a multi-call judge enough time for the full grade rather than just one request. This could change which attempts receive an actual grade, so it requires a new execution identity. Open 12930 reports FACTS Grounding declares 3,660 seconds but previously got 1,230; the proposal gives 3,690 including 30 seconds overhead. IMO-ProofBench would move 1,230 to 3,630 seconds and pairwise EconEvals 930 to 1,830. A small test with three 19-second calls passes at 57 seconds instead of being cut at 50. The proposed revision is 2026.12.05, not an accepted/deployed policy here. OlympiadBench’s separate scorer-budget mismatch remains out of scope. Longer timeout budgets do not themselves mean better model answers."
+      },
+      "sourceIds": [
+        "M1028",
+        "M1032"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-05T14:08:16Z",
+      "concept": {
+        "en": "A per-request deadline does not bound a grade that legitimately makes several requests."
+      },
+      "exercise": {
+        "en": "Why should a score record include the evaluation execution revision after a budget change?"
+      }
+    },
+    {
+      "id": "event-2026-12-05-ifbench-checker-proposal",
+      "date": "2026-12-05",
+      "status": "planned",
+      "title": {
+        "en": "An open IFBench checker update changes some verdicts without changing any model reply"
+      },
+      "detail": {
+        "en": "An open grader update fixes instruction checks that can accept an answer contrary to their own wording. Regrading fixed replies changes scores, illustrating why grading versions matter. Open 12905 ports five upstream checker fixes to allenai/IFBench36e538d. Its reported 127 tests and 177 subtests pass in the pinned grader environment. Regrading greedy replies from 16 open-model configurations changes 32 prompt verdicts, all pass-to-fail, with strict accuracy shifts 0 to −2.00 percentage points and −0.67 on average. These are existing external replies, not new Mochi measurements. The proposal changes IFBench’s scorer-derived corpus version, leaves IFEval unchanged and remains open. That fixes grading semantics, not yesterday’s training-input contamination, and cannot certify clean evaluation data."
+      },
+      "sourceIds": [
+        "M1029"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-05T14:08:16Z",
+      "concept": {
+        "en": "The same answer can receive different scores when a faulty checker is repaired. Model change and grader change must be separated."
+      },
+      "exercise": {
+        "en": "Which fixed-reply replay and corpus version would distinguish a grading change from a capability change?"
+      }
+    },
+    {
+      "id": "event-2026-12-05-main-run-public-evidence",
+      "date": "2026-12-05",
+      "status": "unknown",
+      "title": {
+        "en": "Public checks show active experiments but no fresh verified main-run quality measurement"
+      },
+      "detail": {
+        "en": "Today’s public review finds experimental activity and accepted code changes without a new verified main-run quality measurement. The required Hero design, status and hang threads have no new comments in the overlapping review window; the latest standup is still week-ending November 27, published December 3. Public W&B still reads the finished hero-lce-log65536sq-step390k at its original November 9 UTC terminal row 393490: loss 0.8093996, MFU 34.0806%, 29.1814 seconds/step; latest readable Paloma 0.75412846 and UncheatableEval 0.46591750 BPB are historical, not fresh fixed evaluations. Other finished lineages, pinned fixed reports and HF main f683d02a remain unchanged. Anonymous queries for the named RL candidates, including the new incident roots, return project null; current loss, MFU and step time remain unavailable independently here. Today’s dated report URL returns 404, not proof no other report exists. Exact-author Tarsight discovery returns no items. Current-policy contamination receipts and held-out efficacy remain unresolved; no forecast is promoted to a final checkpoint."
+      },
+      "sourceIds": [
+        "M2",
+        "M3",
+        "M45",
+        "M993",
+        "M619",
+        "M1024"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-05T14:08:16Z",
+      "concept": {
+        "en": "Old public telemetry and a current operator report are different evidence levels. Missing access is unknown, not proof of no change."
+      },
+      "exercise": {
+        "en": "Which timestamped artifact and running-lineage receipt would support a fresh main-run claim?"
+      }
+    },
     {
       "id": "event-2026-12-04-reported-sft-benchmark-overlap",
       "date": "2026-12-04",
