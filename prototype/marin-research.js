@@ -1,5 +1,5 @@
 window.MARIN_RESEARCH = {
-  "snapshot": "2026-12-05",
+  "snapshot": "2026-12-06",
   "coverageStart": "2026-08-29",
   "language": "en",
   "importedThrough": "2026-09-22",
@@ -6256,6 +6256,126 @@ window.MARIN_RESEARCH = {
       "url": "https://github.com/marin-community/marin/issues/12610#issuecomment-7432083590",
       "title": "Leave-one-evaluation-out audit of optimizer comparison",
       "kind": "issue"
+    },
+    {
+      "id": "M1043",
+      "url": "https://github.com/marin-community/marin/issues/12951",
+      "title": "Reported CPU zero-rate AdamH weight movement",
+      "kind": "issue"
+    },
+    {
+      "id": "M1044",
+      "url": "https://github.com/marin-community/marin/issues/12952",
+      "title": "Reported fused mean-loss zero-weight NaN gradients",
+      "kind": "issue"
+    },
+    {
+      "id": "M1045",
+      "url": "https://github.com/marin-community/marin/issues/12953",
+      "title": "Reported earlier-step advantage truncation",
+      "kind": "issue"
+    },
+    {
+      "id": "M1046",
+      "url": "https://github.com/marin-community/marin/issues/12399",
+      "title": "Legacy Atlas ETL migration closed as superseded",
+      "kind": "issue"
+    },
+    {
+      "id": "M1047",
+      "url": "https://github.com/marin-community/marin/pull/12954",
+      "title": "Open fast_track conditional-stack copy removal",
+      "kind": "pr"
+    },
+    {
+      "id": "M1048",
+      "url": "https://github.com/marin-community/marin/pull/12956",
+      "title": "Open per-task math grader probes",
+      "kind": "pr"
+    },
+    {
+      "id": "M1049",
+      "url": "https://github.com/marin-community/marin/pull/12948",
+      "title": "Open database-first Atlas v2 pipeline with unresolved evidence gates",
+      "kind": "pr"
+    },
+    {
+      "id": "M1050",
+      "url": "https://github.com/marin-community/marin/pull/12950",
+      "title": "Open verifier-deadline archival schema repair",
+      "kind": "pr"
+    },
+    {
+      "id": "M1051",
+      "url": "https://github.com/marin-community/marin/pull/12804",
+      "title": "Merged TPU paged-cache batched writes",
+      "kind": "pr"
+    },
+    {
+      "id": "M1052",
+      "url": "https://github.com/marin-community/marin/pull/12033",
+      "title": "Merged raw-policy scoring with reported TPU replay tests",
+      "kind": "pr"
+    },
+    {
+      "id": "M1053",
+      "url": "https://github.com/marin-community/marin/pull/12907",
+      "title": "Execution-schema cleanup merged into integration branch only",
+      "kind": "pr"
+    },
+    {
+      "id": "M1054",
+      "url": "https://github.com/marin-community/marin/pull/12906",
+      "title": "Open consolidated rollout storage and schema integration",
+      "kind": "pr"
+    },
+    {
+      "id": "M1055",
+      "url": "https://github.com/marin-community/marin/pull/12698",
+      "title": "Merged explicit completion instruction for shell tasks",
+      "kind": "pr"
+    },
+    {
+      "id": "M1056",
+      "url": "https://github.com/marin-community/marin/pull/12870#issuecomment-7430035260",
+      "title": "Author withdraws unneeded barrier after correcting memory-kind setup",
+      "kind": "issue"
+    },
+    {
+      "id": "M1057",
+      "url": "https://github.com/marin-community/marin/pull/12948#issuecomment-7457561284",
+      "title": "Review identifies empty benchmark corpus and bypassed merge check",
+      "kind": "issue"
+    },
+    {
+      "id": "M1058",
+      "url": "https://github.com/marin-community/marin/pull/12948#issuecomment-7458021720",
+      "title": "Review identifies fabricated QC defaults in clean-room replay",
+      "kind": "issue"
+    },
+    {
+      "id": "M1059",
+      "url": "https://github.com/marin-community/marin/pull/12840#issuecomment-7442915417",
+      "title": "Five-family launch excludes math_tir; cache and lease risks remain",
+      "kind": "issue"
+    },
+    {
+      "id": "M1060",
+      "url": "https://github.com/marin-community/marin/pull/12402#issuecomment-7444834212",
+      "title": "Legacy lexical decontamination port retired without merge",
+      "kind": "issue"
+    },
+    {
+      "id": "M1061",
+      "url": "https://github.com/marin-community/marin-logbooks/issues/115",
+      "title": "Existing mandatory primary source",
+      "kind": "issue"
+    },
+    {
+      "id": "M1062",
+      "url": "https://wandb.ai/marin-community/marin_moe/runs/hero-canary-46541040976-1",
+      "title": "December1 finished canary used for memory forecast comparison",
+      "kind": "report"
     }
   ],
   "claimGroups": [
@@ -6332,7 +6452,8 @@ window.MARIN_RESEARCH = {
           "Configurable expert-bank optimizer12611 and direct multi-axis optimizer reshard12681 are merged. The former preserves the default; the latter has CPU-only compile/equality evidence. Neither proves accelerator improvement or a new main-run deployment.",
           "Merged12466 bounds reusable LOCAL memory cgroups using earlier94296-lifetime qualification; merged12705 archives native conversations/grades/provenance before buffer admission. Merged11668 makes unpinned Snowball EP dropless while existing SFT presets retain capacity1.0. These are repository facts, not fresh main-run adoption or universal memory/recovery guarantees.",
           "Preemption12352, fixed-item subsets12657 and binaryMAX ARCpass@2 metrics12658 are merged repository changes. Final preemption code retains existing rolling paths/TTLs; saved-capacity and compatibility claims need separate operational receipts. No new Hero main-run handoff is established.",
-          "December 5 review: decode graphs12787, norm arithmetic12685, unused offload routing12477, timeout classification12701, agent evaluation protocol12639, V10.1 presets12622, pack-boundary masking12784, faster construction12801, static loop family12699 and callback12700 are merged repository code. Each retains its local measurement and adoption limits; no new main-run deployment is confirmed."
+          "December 5 review: decode graphs12787, norm arithmetic12685, unused offload routing12477, timeout classification12701, agent evaluation protocol12639, V10.1 presets12622, pack-boundary masking12784, faster construction12801, static loop family12699 and callback12700 are merged repository code. Each retains its local measurement and adoption limits; no new main-run deployment is confirmed.",
+          "December6: IFBench12905, symbolic-shortcut guard12506 and explicit shell completion12698 merge into main, alongside bounded TPU serving changes. Legacy Atlas ETL stage ports close as superseded without merge. No new main-run adoption is established;12907 merges only into an integration branch."
         ]
       },
       "sourceIds": [
@@ -6631,7 +6752,12 @@ window.MARIN_RESEARCH = {
         "M1033",
         "M1034",
         "M1035",
-        "M988"
+        "M988",
+        "M1029",
+        "M906",
+        "M1055",
+        "M1046",
+        "M1053"
       ],
       "reviewStatus": "reviewed"
     },
@@ -6685,7 +6811,8 @@ window.MARIN_RESEARCH = {
           "The December2 judge callback105 was unsubmitted; the later December3 matched jobs are now submitted, with treatment allocation pending; its proposed penalty skips passes/infra and off-policy flags. V10.1 SFT presets12622 are now merged with CPU-only qualification; detached launcher12627 remains open, with GPU data approval false. Mini evaluation12667 is now merged; token-weight12680 remains open, with unresolved prerequisites and no new fixed main-run score.",
           "December3’s submitted judge pair later failed and was replaced; the active branch fixed-judge trial has real penalties but no held-out efficacy result. The old104 long-arm plan is withdrawn in favor of115. Preemption12352, subsets12657 andARC12658 are now merged; open performance proposals remain unadopted. Polaris v6 is SAMPLE-qualified and consumed by selection.6, not yet proved clean in every runtime case.",
           "Content-hash validation12864, full-prompt archive12872 and universal-fail-closed alert12869 remain open; backward12867, momentum12870 and embedding12868 have no accelerator qualification. BigMochiV10.3 and250k candidate pool are proposals, with base selection/current-policy filtering and runnable-task validation still required.",
-          "Shared provider admission12936, queue-versus-startup separation12937, open launch repairs12840, pinned-host copy barrier12932, full-grade budget12930 and IFBench checkers12905 remain proposals or branch repairs. V10.1 GPU data approval and current-policy contamination/split receipts remain required."
+          "Shared provider admission12936, queue-versus-startup separation12937, open launch repairs12840, pinned-host copy barrier12932, full-grade budget12930 . IFBench checkers12905 have now merged into main; actual regrading remains separate. The other items remain proposals or branch repairs. V10.1 GPU data approval and current-policy contamination/split receipts remain required.",
+          "Atlas v2 pipeline12948, per-task math probes12956, verifier archive12950 and fast_track copy12954 remain open. Launch12840 now consumes a five-family filtered view without math_tir; healthy matched-arm and held-out receipts are missing. Memory proposals are recompiled with real pinned-host placement; momentum barrier withdrawn, GPU qualification still absent. Consolidated storage12906 remains open."
         ]
       },
       "sourceIds": [
@@ -6972,7 +7099,13 @@ window.MARIN_RESEARCH = {
         "M1036",
         "M1027",
         "M1028",
-        "M1029"
+        "M1029",
+        "M1049",
+        "M1048",
+        "M1050",
+        "M1047",
+        "M1056",
+        "M1054"
       ],
       "reviewStatus": "reviewed"
     },
@@ -7044,7 +7177,8 @@ window.MARIN_RESEARCH = {
           "Fresh557-row loop-judge TEST reports0.808recall,0.988precision,0.009confirmed pass false flags and kappa0.777 under the amended metric; different TEST populations prevent a causal before/after gain. Activation filters close negative. Campaign75/25 final scores0.572184/433 and0.599126/430 are sealed. Mochi optimizer13-benchmark means61.07%/60.58% do not rank the methods with repeated-run confidence; Snowball150-update rate screening keeps2e-5.",
           "Judge control/treatment submission is branch experimentation, not main adoption; both exports will use identical frozen Micro210 scoring on its own route. The104 pilot later closes as stood down; reported tiny score changes do not establish efficacy.115 supersedes it with real tasks. One Snowball bank100x checkpoint has52.89/51.52%clean14 repeats with differing Harbor masks; aggregate definitions differ. Open full-size checkpoint and one-rack decode/overflow trials retain their stage, coverage and single-pair limits.",
           "The full-AB report scans216stores/21.245Mconversations and reports21885matched conversations, with conservative50/80%thresholds and missingreferencecoverage disclosed. Fixed judge84d5caf0 makes real calls after an invalid dead-judge arm; early matched rewards do not establish benefit. Old104synthetic pilot is stood down;115uses shared84114-rowPolaris.6 selection with provisional compiler weights and absentclass4qualification. Two evaluation seeds favor Snowballbank100x on mini pooled+0.0489, but no replicatedtrainingdesign;Mochibank100x has mixed tradeoffs.",
-          "The 21-step judge audit proves charges land, not quality benefit; its raw flag trend lacks repeated task IDs. Mix-v2 capacity masks differ287 versus7 starts and grading queues consume startup deadlines. Snowball LR sweep and one-rack decode trial have single-pair/seed and protocol limits; no full held-out judge/closure efficacy result is independently read."
+          "The 21-step judge audit proves charges land, not quality benefit; its raw flag trend lacks repeated task IDs. Mix-v2 capacity masks differ287 versus7 starts and grading queues consume startup deadlines. Snowball LR sweep and one-rack decode trial have single-pair/seed and protocol limits; no full held-out judge/closure efficacy result is independently read.",
+          "Reported CPU reproductions find zero-rate AdamH movement, zero-weight fused-CE NaN gradients and truncated earlier-step advantages, without measured current-run impact. TPU cache writes have warmed local device gains and raw-policy scoring has bounded replay equality. December1 canary is finished and historically dated, not a new main-run evaluation."
         ]
       },
       "sourceIds": [
@@ -7299,7 +7433,13 @@ window.MARIN_RESEARCH = {
         "M1024",
         "M1025",
         "M1041",
-        "M1042"
+        "M1042",
+        "M1043",
+        "M1044",
+        "M1045",
+        "M1051",
+        "M1052",
+        "M1062"
       ],
       "reviewStatus": "reviewed"
     },
@@ -7370,7 +7510,8 @@ window.MARIN_RESEARCH = {
           "Boundary examples may explain improved judge decisions, but the two TEST generations differ. Raw flag rates, confirmed mistakes and outcome-gated reward charges are different quantities. CPU buffer plans are not measured GPU savings, and a matched expert-set replay is not numerical equality. Small activation probes cannot establish absence of useful information.",
           "A calibrated threshold changes admission, not the underlying serving mismatch. Collective-region doubling and inferred23.6GiB NCCL buffers need on-device allocation logs; CPU buffer plans and bandwidth estimates are not measuredGPU savings. Repeat evaluations of one trained checkpoint do not establish a training effect, and missing SFT filtering lineage is not proof of leakage.",
           "Reported benchmarktextoverlap is not a measured score-inflation estimate; sharedtemplates,fullpoolsvssubsets,shorttextandparaphrase limits remain. Lower earlyloop flags and shapedreward differences are not causal quality gains. Repeated evaluation seeds do not estimate independently repeatedtraining, and combinedGPUcompile savings do not imply additive measured runtime gains.",
-          "Changed detector definitions, task supply, timeout policy and grader versions can move scores or flag rates without a model improvement. Adam0.3x aggregate gain vanishes without genomeqa; item bootstrap does not measure repeated training. CPU and compile-only fixes cannot establish a GPU drift cure or additive memory savings."
+          "Changed detector definitions, task supply, timeout policy and grader versions can move scores or flag rates without a model improvement. Adam0.3x aggregate gain vanishes without genomeqa; item bootstrap does not measure repeated training. CPU and compile-only fixes cannot establish a GPU drift cure or additive memory savings.",
+          "Displayed zero loss does not guarantee valid gradients; same golden answer can coexist with wrong-answer rewards. Atlas row parity does not prove QC or decontamination evidence. Compile busy-time estimates are not exposed wall time, changed memory placement corrects forecasts, and a branch merge is not mainline delivery."
         ]
       },
       "sourceIds": [
@@ -7568,7 +7709,14 @@ window.MARIN_RESEARCH = {
         "M1032",
         "M1042",
         "M959",
-        "M1027"
+        "M1027",
+        "M1044",
+        "M1048",
+        "M1057",
+        "M1058",
+        "M1047",
+        "M1056",
+        "M1053"
       ],
       "reviewStatus": "reviewed"
     },
@@ -7624,7 +7772,8 @@ window.MARIN_RESEARCH = {
           "Structure-closure v11 executes two real updates with capacity/capture passes but fails all three frozen probability gates; the later operational gate is explicitly amended after measurement; a recovery pilot now completes update1, while long-arm efficacy remains unmeasured. Hero/canary norm drift has unknown training impact and no GPU-validated root cause or deployed repair. Exact current SFT configuration and anonymous RL W&B remain unavailable; legacy scale2 receive shape and native restart qualification remain unresolved.",
           "The public production full-AB scan reports benchmark-text overlap; impact on model scores is unmeasured. V5 has scoped Atlas filtering evidence, current-policy suite coverage is not verified. The public step655 fixture identifies SnowballExp7/V10.1, not a Mochi run; other exact export/clean-lineage links remain unresolved.104 is stood down;115 has provisional class coverage. Levanterrollback remains a tinyCPU reproduction, not a confirmed Hero incident.",
           "Current-policy filtering receipt forproductionSFT and latermixes, natural-taskheldoutefficacy, compilerclass4/samplelocalization, fullsystemprompttracecoverage and freshmain-run Paloma/UncheatableEval remain unresolved. Public newlynamed marin-rl candidates are null anonymously here. Sharedcontrol earlynoise, invalidtreatment provenance, fail-closedparse rejects andETA-vs-completion limits must accompany future comparisons.",
-          "Fresh main-run Paloma/UncheatableEval, current-policy filtering receipts, fair natural-task judge/closure efficacy, failure-storm retained-object cause, admission repair qualification, on-GPU norm/host-copy behavior and exact anonymous current RL telemetry remain unknown. No production promotion follows from accepted code or operator-only run reports."
+          "Fresh main-run Paloma/UncheatableEval, current-policy filtering receipts, fair natural-task judge/closure efficacy, failure-storm retained-object cause, admission repair qualification, on-GPU norm/host-copy behavior and exact anonymous current RL telemetry remain unknown. No production promotion follows from accepted code or operator-only run reports.",
+          "Current-policy contamination receipts, fair five-family judge/closure efficacy, admission/retention repairs, GPU AdamH drift/NaN/credit impacts, on-device memory-proposal savings and fresh main-run Paloma/UncheatableEval remain unresolved. Anonymous named RL project-null and missing dated reports are access/coverage limits, not no-change proof."
         ]
       },
       "sourceIds": [
@@ -7897,12 +8046,413 @@ window.MARIN_RESEARCH = {
         "M1024",
         "M1026",
         "M1025",
-        "M1027"
+        "M1027",
+        "M1062",
+        "M1036",
+        "M1057",
+        "M1043",
+        "M1044",
+        "M1045"
       ],
       "reviewStatus": "reviewed"
     }
   ],
   "updates": [
+    {
+      "id": "event-2026-12-06-zero-rate-adamh-report",
+      "date": "2026-12-06",
+      "status": "experimental",
+      "title": {
+        "en": "A CPU reproduction reports weight movement at zero learning rate in another Hero optimizer path"
+      },
+      "detail": {
+        "en": "A public CPU reproduction reports that a supposedly zero-size optimizer step still changes some output weights. This extends yesterday’s numerical concern to another code path, without demonstrating GPU drift or a deployed repair. Issue 12951 reports 1,189,144 of 6,291,456 float32 entries changing by one representable increment in Hero AdamH’s output projection at learning rate zero. The previously accepted MuonH repair does not cover this AdamH copy or the fast_track copy. The report attributes the effect to divide-and-multiply norm restoration and proposes porting the stable formula; approximate GPU arithmetic is a hypothesis, not a measured cause here. This review reads the public reproduction and pinned code references rather than independently rerunning JAX. The impact at nonzero rates and on training quality remains unmeasured."
+      },
+      "sourceIds": [
+        "M1043"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-06T14:07:55Z",
+      "concept": {
+        "en": "A zero learning rate is a useful numerical invariant: an update should leave stored parameters unchanged."
+      },
+      "exercise": {
+        "en": "What zero-rate test and matched GPU norm trace would distinguish a local rounding defect from observed training drift?"
+      }
+    },
+    {
+      "id": "event-2026-12-06-zero-weight-gradient-report",
+      "date": "2026-12-06",
+      "status": "experimental",
+      "title": {
+        "en": "A CPU report finds a zero loss can still carry invalid gradients when every token is masked"
+      },
+      "detail": {
+        "en": "A public CPU reproduction returns a harmless-looking zero loss while its gradients are all invalid. If a training batch has no labeled tokens, checking the displayed loss alone could miss a broken update. Issue 12952 reports NaNs in all 256 hidden and 1,024 weight-gradient entries for the fused mean cross-entropy APIs with all-zero weights. The proposed cause is division by zero inside a branch whose output is discarded; automatic differentiation still visits the invalid arithmetic. An earlier repair in another loss implementation does not cover these two APIs. The issue proposes carrying that fix over, but supplies no new production incident or accepted repair here. This is a public small reproduction, not an independently rerun accelerator test or evidence that Hero actually consumed such a batch."
+      },
+      "sourceIds": [
+        "M1044"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-06T14:07:55Z",
+      "concept": {
+        "en": "A finite forward value does not guarantee finite derivatives. Zero-weight cases need a safe denominator before division."
+      },
+      "exercise": {
+        "en": "Why is asserting loss equals zero weaker than also asserting zero, finite gradients?"
+      }
+    },
+    {
+      "id": "event-2026-12-06-earlier-step-token-credit",
+      "date": "2026-12-06",
+      "status": "experimental",
+      "title": {
+        "en": "A small reproduction reports that earlier reasoning steps lose learning signal after the final step ends"
+      },
+      "detail": {
+        "en": "A public small reproduction finds that earlier steps can receive a training advantage on too few tokens. This could leave part of a multi-step answer untrained, but the reported test does not measure a model-quality effect. Issue 12953 uses two trajectories with response lengths 6 then 2; every row gets nonzero advantage on only 2 tokens, including the six-token earlier responses. Advantage means the signal telling the policy which sampled answer was better than its comparison. The report says the last step’s already-masked advantage is copied backward to earlier steps, carrying its shorter mask. The validation recipe enables step-wise training, but current loop-judge adoption is not established. The author explicitly leaves room for an intended reason; no merged fix or large-run diagnosis is supplied."
+      },
+      "sourceIds": [
+        "M1045"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-06T14:07:55Z",
+      "concept": {
+        "en": "Each step’s trainable-token mask should match its own response length, even when the trajectory shares an outcome."
+      },
+      "exercise": {
+        "en": "What should the nonzero-advantage counts be for response lengths 6 and 2 in each trajectory?"
+      }
+    },
+    {
+      "id": "event-2026-12-06-memory-forecast-correction",
+      "date": "2026-12-06",
+      "status": "planned",
+      "title": {
+        "en": "Memory proposals have corrected forecasts after a more realistic host-state setup; GPU savings remain untested"
+      },
+      "detail": {
+        "en": "The author of several open memory proposals corrected how their compilation models host-stored optimizer state. The correction removes an unnecessary barrier and changes forecasts; it does not turn them into measured GPU savings. The December 5 comment on 12870 says the earlier compile omitted memory kinds, hiding a host-to-device copy. With pinned-host placement, momentum copies once with or without that barrier, so it is withdrawn. Corrected canary peak is 129.56 GiB, not 128.80; BF16 momentum still predicts unchanged peak and host-state traffic 38.55 to 22.74 GiB each way. Related corrected forecasts are 129.56 to 113.92 GiB for layer casting, 129.56 to 123.02 for chunk backward, and 129.56 to 127.38 for embedding sharding. Their combined dependencies are not independent savings. The December 1 canary logs 129.9308 GiB, but none of these changes ran on a GPU. Historical forecast entries remain dated; these updated numbers supersede their current summary."
+      },
+      "sourceIds": [
+        "M1056",
+        "M1015",
+        "M986",
+        "M1014",
+        "M1016",
+        "M1062"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-06T14:07:55Z",
+      "concept": {
+        "en": "A compiler experiment must place inputs as a real run does. A changed forecast is a correction to the model of execution, not measured progress."
+      },
+      "exercise": {
+        "en": "Which input memory placement and allocator measurements should accompany a future memory-saving claim?"
+      }
+    },
+    {
+      "id": "event-2026-12-06-fast-track-copy-proposal",
+      "date": "2026-12-06",
+      "status": "planned",
+      "title": {
+        "en": "An open scan-backward change removes large compiled copies, while its step-time benefit remains estimated"
+      },
+      "detail": {
+        "en": "An open fast_track proposal replaces repeated whole-stack copies with smaller in-place writes. Compilation and CPU equality checks support the mechanism, but no new GPU timing shows how much wall time it saves. Open 12954 removes 48 copies of a 6-GiB gradient stack per device and 40 partial copies in the compiled 64-GB200 target. Pricing instructions from an older 12.10-second profile suggests about 0.08 seconds of busy time saved, not exposed step-time saving; the added work was never profiled. The compiler’s temporary allocation actually grows 0.19 GiB even while its scheduling peak estimate falls 6 GiB. Three CPU steps across two seeds report all 290 arrays bit-equal. Custom kernels are opaque compile stand-ins, so device scheduling and allocation remain qualification tasks. This concerns a fast_track experiment, not a newly adopted main-run optimization."
+      },
+      "sourceIds": [
+        "M1047"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-06T14:07:55Z",
+      "concept": {
+        "en": "Busy time can overlap other work. Removing bytes copied or kernel durations does not directly predict elapsed step time."
+      },
+      "exercise": {
+        "en": "What matched GPU profile would reveal whether the removed copies were on the critical path?"
+      }
+    },
+    {
+      "id": "event-2026-12-06-ifbench-checkers-accepted",
+      "date": "2026-12-06",
+      "status": "confirmed",
+      "title": {
+        "en": "The IFBench checker repair is now accepted; unchanged model answers can receive different scores"
+      },
+      "detail": {
+        "en": "Yesterday’s proposed instruction-checker repair has now merged into main. It fixes grading rules, so any score change must be separated from a change in model capability. PR 12905 merged December 6 at 10:10 UTC and aligns five checkers with upstream allenai/IFBench36e538d. The already reported fixed-reply regrade across 16 external model configurations changes 32 prompt verdicts pass-to-fail, with 0 to −2.00 percentage points strict accuracy change; these are not new Mochi results. The scorer-derived IFBench corpus version changes from 600ee28c8ff45b24 to 9313e64aaa70ea8e, while IFEval’s does not. This promotes code acceptance only. A frozen evaluation’s continued old scorer, a newly prepared corpus and an actual regraded run are separate identities; no new main-run evaluation or training-input decontamination receipt is established."
+      },
+      "sourceIds": [
+        "M1029"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-06T14:07:55Z",
+      "concept": {
+        "en": "A corrected grader changes the measuring instrument. Always record scorer and corpus versions alongside model identity."
+      },
+      "exercise": {
+        "en": "Which receipt would distinguish an accepted checker from an evaluation actually regraded with it?"
+      }
+    },
+    {
+      "id": "event-2026-12-06-symbolic-shortcut-closed",
+      "date": "2026-12-06",
+      "status": "confirmed",
+      "title": {
+        "en": "An accepted math-grader repair stops unevaluated symbolic expressions from earning full credit"
+      },
+      "detail": {
+        "en": "An accepted grader repair stops answers that merely restate a math operation from earning a solved-task reward. It closes a concrete shortcut rather than demonstrating improved model reasoning. Merged 12506 gives zero to scored replies naming Integral on the integration tasks, or Poly/PurePoly on polynomial multiplication. Previously an unevaluated integral copied from the question differentiates back to its integrand, and a polynomial wrapper computes the product for the model. The reported generated probes changed 2,000 integration echoes and 995 of 1,000 polynomial shortcuts from full reward to zero. Converters drop 83 generated and 11 TaskTrove references that rely on these forms; recipe revisions change task identities. Correct expanded answers wrapped in the banned classes also score zero, an explicit restriction, although none of 44 passing sampled model replies used them. Existing active runs are not automatically shown to consume the new task versions."
+      },
+      "sourceIds": [
+        "M906"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-06T14:07:55Z",
+      "concept": {
+        "en": "A verifier must check that the answer did the work rather than delegating it to a symbolic parser. Restricting syntax can also reject valid equivalent forms."
+      },
+      "exercise": {
+        "en": "What positive and adversarial replies would test both shortcut rejection and legitimate-answer preservation?"
+      }
+    },
+    {
+      "id": "event-2026-12-06-math-grader-control-proposal",
+      "date": "2026-12-06",
+      "status": "planned",
+      "title": {
+        "en": "An open per-task probe would test whether math graders reject wrong answers as well as accept references"
+      },
+      "detail": {
+        "en": "An open curation repair checks more than one answer for each math task. This could catch graders that accept a correct reference while also rewarding a prompt echo or wrong value. Open 12956 proposes empty replies, boxed references, supported equivalent spellings, eligible scalar mutations and the last user message as probes during preparation and sampled verification. Failed checks reject the row with an audit label. Its regressions cover a rewarded echo, a wrong radical variant for a small decimal, and a refused equivalent symbolic sentence. The work remains open; the listed tests do not establish complete source qualification or clean current training inputs. It complements the accepted Integral/Poly guard by checking task-specific answer behavior rather than assuming one good golden reply proves the grader is sound."
+      },
+      "sourceIds": [
+        "M1048",
+        "M906"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-06T14:07:55Z",
+      "concept": {
+        "en": "A golden answer is a positive control. Wrong answers and echoes are negative controls, and equivalent forms test false rejections."
+      },
+      "exercise": {
+        "en": "Why can a grader pass its golden control while still rewarding a constant or copied answer?"
+      }
+    },
+    {
+      "id": "event-2026-12-06-legacy-atlas-stack-retired",
+      "date": "2026-12-06",
+      "status": "confirmed",
+      "title": {
+        "en": "The old Atlas migration stack is retired without merging, so its closures do not prove completed data qualification"
+      },
+      "detail": {
+        "en": "The legacy Atlas migration and its stage ports were closed as superseded by a fresh design. This is a change of implementation plan, not evidence that all data checks or production migration finished. The public closing comments freeze atlas-env-audit and retire the old 140-module ingest/release tree. The lexical decontamination port 12402, QC port 12446 and retained-release binding PRs close without merge; ETL burndown 12399 and catalog port 12401 close for the same reason. Draft 12947’s database tables remain additive, but its migration code is not accepted. Previously sealed evidence retains its own historical limits; a closed port does not certify the replacement’s benchmark coverage or negate yesterday’s reported production-text overlap. New 12948 is open and requires separate qualification."
+      },
+      "sourceIds": [
+        "M1046",
+        "M1060",
+        "M1049"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-06T14:07:55Z",
+      "concept": {
+        "en": "Closed means work stopped or was resolved; only the merge record and its destination establish accepted code."
+      },
+      "exercise": {
+        "en": "Which evidence distinguishes a superseded decontamination port from a completed clean-data release?"
+      }
+    },
+    {
+      "id": "event-2026-12-06-atlas-v2-evidence-gates",
+      "date": "2026-12-06",
+      "status": "planned",
+      "title": {
+        "en": "A fresh Atlas pipeline is proposed, but its current checks can report more qualification than their evidence supports"
+      },
+      "detail": {
+        "en": "An open database-first Atlas replacement aims to make source qualification and release state explicit. Its reported parity tests do not yet prove a working, evidence-backed production migration. Open 12948 reports 391 recreated sources and 48 tests, but public review of head 758bfa78 identifies an empty benchmark corpus that passes decontamination and an on-main override that bypasses ancestry verification. Replay also supplies Good and zero issue-rate defaults or missing grader fields without the corresponding assessment evidence. The latest review says unavailable and uncertain judgments use inconsistent issue-rate denominators. These are source-review findings read here, not independently executed exploits; branch revisions may repair them later. The proposal writes isolated atlas_v2 tables, and its test surface must be distinguished from the existing live catalog. No new model training lineage or current-policy clean-input receipt follows from the open architecture."
+      },
+      "sourceIds": [
+        "M1049",
+        "M1057",
+        "M1058"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-06T14:07:55Z",
+      "concept": {
+        "en": "Matching visible rows is weaker than reproducing the evidence behind them. Unknown QC and empty benchmark coverage must remain unknown."
+      },
+      "exercise": {
+        "en": "Why can391-of 391 row parity coexist with an invalid clean-data or quality claim?"
+      }
+    },
+    {
+      "id": "event-2026-12-06-five-family-launch-view",
+      "date": "2026-12-06",
+      "status": "planned",
+      "title": {
+        "en": "The loop-judge launch branch drops another task family, changing the experiment’s effective mixture"
+      },
+      "detail": {
+        "en": "The open loop-judge launch branch now excludes math_tir because its local starts prevented groups from completing. That may help the experiment run, but it changes which tasks its result would describe. At head 2e17f0e the unchanged published selection 2026.12.04.2 is viewed through a five-family filter; the batch allocates 13/13/13/13/12 groups instead of keeping math_tir’s 10. Original kept-row offsets and identities are preserved, so published and consumed populations must both be recorded. Public review still identifies a sandbox-deletion lease leak after 10 seconds and uncached re-preparation when exclusions are enabled. Its old 100k-task cache benchmark is 275 versus 13.9 seconds, not a newly measured restart time. There are no new logbook 105/115 results across this review window. Branch code and review do not establish a healthy restart, complete held-out evaluation or fair treatment comparison."
+      },
+      "sourceIds": [
+        "M1036",
+        "M1059",
+        "M951",
+        "M1061"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-06T14:07:55Z",
+      "concept": {
+        "en": "A frozen release can remain unchanged while a runtime filter changes the training population. The consumed view is part of experiment identity."
+      },
+      "exercise": {
+        "en": "Which released IDs, excluded-family fields and matched-arm receipts should accompany the next quality comparison?"
+      }
+    },
+    {
+      "id": "event-2026-12-06-verifier-archive-schema-proposal",
+      "date": "2026-12-06",
+      "status": "planned",
+      "title": {
+        "en": "An open archive repair would preserve a new timeout failure instead of losing experimental rollout groups"
+      },
+      "detail": {
+        "en": "An open schema repair lets the rollout archive store the verifier-deadline failure introduced by the accepted scoring change. This addresses lost observability, not evidence that failed episodes or the nightly campaign recovered. Open 12950 reports two December 5 Snowball speed-short replicas lost their rollout groups when FineStore rejected the new verifier_deadline value. The proposal retains that typed failure and its unscored result alongside other group records. Reno admission, preemption and control-publication fingerprints remain separate issues. The public incident description and patch establish a compatibility problem and proposed fix; private Iris jobs and action artifacts were not independently read here. Acceptance into main and a successful native archive/restart receipt are still missing."
+      },
+      "sourceIds": [
+        "M1050"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-06T14:07:55Z",
+      "concept": {
+        "en": "A producer and its archive schema must agree on failure types. Missing archived results are not zero scores."
+      },
+      "exercise": {
+        "en": "What round-trip failure-record test and healthy nightly receipt would verify this repair?"
+      }
+    },
+    {
+      "id": "event-2026-12-06-tpu-cache-write-test",
+      "date": "2026-12-06",
+      "status": "experimental",
+      "title": {
+        "en": "Accepted cache-write batching has large local TPU gains, while end-to-end serving improvement remains unmeasured"
+      },
+      "detail": {
+        "en": "An accepted cache-writing change batches a large operation instead of issuing many sequential writes. Its reported local TPU benchmark is faster, but it does not measure a whole model’s serving latency or Hero GPU training. Merged 12804 reports warmed per-layer writes at 65,535 active rows falling 535.0 to 42.0 milliseconds on v5p-8 and 478.4 to 30.5 on v6e-4. With only 128 active rows in the same wide buffer, 35.1 versus 36.3 milliseconds and 24.3 versus 25.0 show much smaller gains. Padded rows are ignored and repeated destinations keep the last active write. The workload size explains why the large multiplier should not be generalized to every batch. These are public PR-reported device tests, not independent reruns or proof of an adopted main-run change."
+      },
+      "sourceIds": [
+        "M1051"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-06T14:07:55Z",
+      "concept": {
+        "en": "Microbenchmarks depend on the active workload, not just buffer capacity. Local kernel savings may be hidden by other serving costs."
+      },
+      "exercise": {
+        "en": "Which complete prefill and decode timings would show whether large-write gains matter for real requests?"
+      }
+    },
+    {
+      "id": "event-2026-12-06-raw-policy-score-replay",
+      "date": "2026-12-06",
+      "status": "experimental",
+      "title": {
+        "en": "Accepted serving code reports raw-policy token scores, with a bounded TPU replay check"
+      },
+      "detail": {
+        "en": "Accepted serving code separates a model’s raw token probability from the probability used to sample after temperature and filtering. That makes policy comparisons clearer, and a reported small replay checks consistency rather than model quality. Merged 12033 exposes raw scores in policy mode while behavior mode retains the sampler distribution. It also uses a shifted log1p reduction to preserve tiny negative probabilities that subtraction can round to zero. The public PR reports 21 TPUv4 sampler/normalizer cases and 32 gRPC replay scores matching bitwise with zero old/current log-ratio and KL. Those checks qualify this route and test population, not all serving backends or a new Hero handoff. The private job links were not independently executed; no new benchmark capability score follows from exact replay."
+      },
+      "sourceIds": [
+        "M1052"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-06T14:07:55Z",
+      "concept": {
+        "en": "Temperature changes the sampling distribution without changing the raw policy. Comparing mismatched probability definitions can create an artificial policy gap."
+      },
+      "exercise": {
+        "en": "Why should a replay compare the same policy probability definition on both sides?"
+      }
+    },
+    {
+      "id": "event-2026-12-06-integration-branch-merge-boundary",
+      "date": "2026-12-06",
+      "status": "planned",
+      "title": {
+        "en": "A schema cleanup merged into an integration branch, while its mainline delivery remains open"
+      },
+      "detail": {
+        "en": "A shared execution-schema cleanup has a merge receipt, but its destination is an integration branch rather than main. This prevents a closed merged PR from being mistaken for completed mainline delivery. PR 12907 merged into unify-rollout-storage on December 5; its consolidated parent 12906 remains open on eval-evidence-rollout-conversation, and 12908 closed unmerged after being folded into that parent. The design unifies task limits and protocol fingerprints and proposes a pipeline-version change that rebuilds evaluation corpora. Those effects belong to the integration stack until mainline ancestry and actual consuming runs are shown. This is not a new production migration or a reason to silently reinterpret old evaluation identities. Review records now retain merge destination as well as merge time."
+      },
+      "sourceIds": [
+        "M1053",
+        "M1054"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-06T14:07:55Z",
+      "concept": {
+        "en": "A merge is relative to a target branch. Acceptance into a staging branch and delivery to main are different facts."
+      },
+      "exercise": {
+        "en": "Which base ref, ancestry check and consuming-run receipt would establish mainline delivery?"
+      }
+    },
+    {
+      "id": "event-2026-12-06-explicit-shell-completion",
+      "date": "2026-12-06",
+      "status": "confirmed",
+      "title": {
+        "en": "Accepted shell prompts tell the model how to end an episode instead of making it infer the protocol"
+      },
+      "detail": {
+        "en": "An accepted prompt change explicitly tells shell-task agents how to finish their work. This removes an unstated rule, but there is no new controlled quality gain yet. Merged 12698 adds 16 prompt tokens stating that a reply without tool calls ends the episode for non-conversation answers when a shell tool is bound. In the prior curriculum-easy audit, 7.8% ended by clock or stall and passed at less than one-third the self-terminated rate; that correlation motivates the change but does not prove the instruction improves outcomes. Conversation tasks and one-shot tasks without shell tools keep their own protocol. The shell episode revision changes to 2026.12.04.4 with a paired digest; its separate grader-environment dependency is still open. A later comparison must retain prompt and harness identities."
+      },
+      "sourceIds": [
+        "M1055"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-06T14:07:55Z",
+      "concept": {
+        "en": "A hidden interaction rule can turn task execution into protocol guessing. Making it explicit changes the prompt and the evaluation contract."
+      },
+      "exercise": {
+        "en": "How would a matched test separate better stopping behavior from a changed task or grader environment?"
+      }
+    },
+    {
+      "id": "event-2026-12-06-public-measurement-boundaries",
+      "date": "2026-12-06",
+      "status": "unknown",
+      "title": {
+        "en": "Public sources still lack a fresh main-run quality result; a readable canary is an older small test"
+      },
+      "detail": {
+        "en": "Today’s public sources add code and test evidence without a fresh verified main-run quality result. The mandatory Hero design, status and hang threads have no new comments, and the latest standup remains week-ending November 27, published December 3. Finished long-context W&B hero-lce-log65536sq-step390k retains its November 9 row 393490: loss 0.8093996, MFU 34.0806%, 29.1814 seconds/step; readable Paloma 0.75412846 and UncheatableEval 0.46591750 BPB are historical. A separately readable finished canary hero-canary-46541040976-1 is December 1 at 03:34:27 UTC: step 390285, loss 1.1186333, MFU 41.8115%, 23.7857 seconds/step and 129.9308-GiB peak. Its summary Paloma 0.71552312 is not a fresh fixed main-run evaluation; UncheatableEval is absent. Lineages and workloads differ, so these values are not progress comparisons. Named RL projects remain null anonymously; fixed report hashes and HF main f683d02a are unchanged. Today’s dated report 404 and empty exact-author Tarsight discovery do not establish internal inactivity."
+      },
+      "sourceIds": [
+        "M2",
+        "M3",
+        "M45",
+        "M993",
+        "M619",
+        "M1062",
+        "M951",
+        "M1061"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-06T14:07:55Z",
+      "concept": {
+        "en": "Measurement date, run identity and workload must travel with every metric. An old canary can check an estimate without establishing current production progress."
+      },
+      "exercise": {
+        "en": "What same-lineage artifact and timestamp would qualify as a genuinely new main-run evaluation?"
+      }
+    },
     {
       "id": "event-2026-12-05-shared-capacity-confounds-trial",
       "date": "2026-12-05",
