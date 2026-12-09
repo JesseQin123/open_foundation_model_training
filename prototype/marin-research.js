@@ -1,5 +1,5 @@
 window.MARIN_RESEARCH = {
-  "snapshot": "2026-12-08",
+  "snapshot": "2026-12-09",
   "coverageStart": "2026-08-29",
   "language": "en",
   "importedThrough": "2026-09-22",
@@ -6664,6 +6664,234 @@ window.MARIN_RESEARCH = {
       "url": "https://github.com/marin-community/marin/pull/13013",
       "title": "Open repaired OpenSWE cohort with sample-QC limits",
       "kind": "pr"
+    },
+    {
+      "id": "M1111",
+      "url": "https://github.com/marin-community/marin/issues/13050",
+      "title": "[rl] Launch the ~2k-task Big Mochi pilot",
+      "kind": "issue"
+    },
+    {
+      "id": "M1112",
+      "url": "https://github.com/marin-community/marin/issues/13051",
+      "title": "[rl] Build the Big Mochi RL launch preset",
+      "kind": "issue"
+    },
+    {
+      "id": "M1113",
+      "url": "https://github.com/marin-community/marin/issues/13048",
+      "title": "[eval] Big Mochi evaluation readiness",
+      "kind": "issue"
+    },
+    {
+      "id": "M1114",
+      "url": "https://github.com/marin-community/marin/issues/13047",
+      "title": "[eval] Audit Big Mochi training data for ID and OOD eval contamination",
+      "kind": "issue"
+    },
+    {
+      "id": "M1115",
+      "url": "https://github.com/marin-community/marin/issues/13046",
+      "title": "[eval] Prepare out-of-distribution evaluation suite for Big Mochi",
+      "kind": "issue"
+    },
+    {
+      "id": "M1116",
+      "url": "https://github.com/marin-community/marin/issues/13095",
+      "title": "[task-curation] Held-out exclusion misses eval problems that a training source renders differently",
+      "kind": "issue"
+    },
+    {
+      "id": "M1117",
+      "url": "https://github.com/marin-community/marin/issues/13090",
+      "title": "[skyrl] Worker resume test fails since #12705: no ready groups at step 2",
+      "kind": "issue"
+    },
+    {
+      "id": "M1118",
+      "url": "https://github.com/marin-community/marin/issues/13042",
+      "title": "[zephyr] sorted_merge_join after group_by misses matches for some key types",
+      "kind": "issue"
+    },
+    {
+      "id": "M1119",
+      "url": "https://github.com/marin-community/marin/pull/13035",
+      "title": "[task-curation] Declare the Taskforge releases as curation sources",
+      "kind": "pr"
+    },
+    {
+      "id": "M1120",
+      "url": "https://github.com/marin-community/marin/pull/13075",
+      "title": "[taskforge] Carry authored controls in the Taskforge releases",
+      "kind": "pr"
+    },
+    {
+      "id": "M1121",
+      "url": "https://github.com/marin-community/marin/pull/13089",
+      "title": "[rl] Use the Mochi loop-judge control on three racks",
+      "kind": "pr"
+    },
+    {
+      "id": "M1122",
+      "url": "https://github.com/marin-community/marin/pull/13093",
+      "title": "[verifyit] Grade SuperGPQA MCQ answers on worker threads",
+      "kind": "pr"
+    },
+    {
+      "id": "M1123",
+      "url": "https://github.com/marin-community/marin/pull/13094",
+      "title": "[verifyit] Score blank reasoning-gym replies as zero",
+      "kind": "pr"
+    },
+    {
+      "id": "M1124",
+      "url": "https://github.com/marin-community/marin/pull/13084",
+      "title": "[evals] Add marin-2026-12-10 eval policy declaration",
+      "kind": "pr"
+    },
+    {
+      "id": "M1125",
+      "url": "https://github.com/marin-community/marin/pull/13088",
+      "title": "[evals] Add full-context protocols for capped agentic benchmarks",
+      "kind": "pr"
+    },
+    {
+      "id": "M1126",
+      "url": "https://github.com/marin-community/marin/pull/13082",
+      "title": "[evals] Scope privileged profile to bubblewrap and prefer Iris sandbox",
+      "kind": "pr"
+    },
+    {
+      "id": "M1127",
+      "url": "https://github.com/marin-community/marin/pull/13083",
+      "title": "[evals] Raise baseline serving windows and move Gemma 4 to H100x4",
+      "kind": "pr"
+    },
+    {
+      "id": "M1128",
+      "url": "https://github.com/marin-community/marin/pull/13018",
+      "title": "[sft] Drop failed Lean proof attempts from Nemotron Math-Proofs",
+      "kind": "pr"
+    },
+    {
+      "id": "M1129",
+      "url": "https://github.com/marin-community/marin/pull/13017",
+      "title": "[sft] Drop failing competitive-programming rows tested in clean-r2",
+      "kind": "pr"
+    },
+    {
+      "id": "M1130",
+      "url": "https://github.com/marin-community/marin/pull/13057",
+      "title": "[sft] Define the updated 10/05 recipe and its delta store build",
+      "kind": "pr"
+    },
+    {
+      "id": "M1131",
+      "url": "https://github.com/marin-community/marin/pull/13081",
+      "title": "[sft] Add a decontamination pass for 10/05-format SFT stores",
+      "kind": "pr"
+    },
+    {
+      "id": "M1132",
+      "url": "https://github.com/marin-community/marin/pull/13055",
+      "title": "[post-training] Make 10% replay the canonical Mochi SFT recipe",
+      "kind": "pr"
+    },
+    {
+      "id": "M1133",
+      "url": "https://github.com/marin-community/marin/pull/13091",
+      "title": "[sft] Build pre-packed MRCR anti-recency caches from the pinned dataset",
+      "kind": "pr"
+    },
+    {
+      "id": "M1134",
+      "url": "https://github.com/marin-community/marin/pull/13092",
+      "title": "[datakit] Add an opt-in filter for looping chain-of-thought in SFT sources",
+      "kind": "pr"
+    },
+    {
+      "id": "M1135",
+      "url": "https://github.com/marin-community/marin/pull/13037",
+      "title": "[shellbox] Authenticate in-task sandbox launches with the task token",
+      "kind": "pr"
+    },
+    {
+      "id": "M1136",
+      "url": "https://github.com/marin-community/marin/pull/13096",
+      "title": "[shellbox] Size worker pools in CPU-limited machines to the limit",
+      "kind": "pr"
+    },
+    {
+      "id": "M1137",
+      "url": "https://github.com/marin-community/marin/pull/12382",
+      "title": "[task-curation] Use the stored task text for every task digest in a selection",
+      "kind": "pr"
+    },
+    {
+      "id": "M1138",
+      "url": "https://github.com/marin-community/marin/pull/12813",
+      "title": "[task-curation] Route canonical tasks from their declared backend",
+      "kind": "pr"
+    },
+    {
+      "id": "M1139",
+      "url": "https://github.com/marin-community/marin/pull/12814",
+      "title": "Read lowered releases through the panel reader",
+      "kind": "pr"
+    },
+    {
+      "id": "M1140",
+      "url": "https://github.com/marin-community/marin/pull/12970",
+      "title": "[iris] Fix delayed task status updates across CoreWeave federation",
+      "kind": "pr"
+    },
+    {
+      "id": "M1141",
+      "url": "https://github.com/marin-community/marin/pull/13056",
+      "title": "[iris] Restore the budget tiers the control-plane cutover reverted",
+      "kind": "pr"
+    },
+    {
+      "id": "M1142",
+      "url": "https://github.com/marin-community/marin/pull/13060",
+      "title": "[iris] Restore admin for openathena.ai logins on the marin hub",
+      "kind": "pr"
+    },
+    {
+      "id": "M1143",
+      "url": "https://github.com/marin-community/marin/pull/13031",
+      "title": "[rigging] Add periodic credential_process file refresh to marin-cw-creds",
+      "kind": "pr"
+    },
+    {
+      "id": "M1144",
+      "url": "https://github.com/marin-community/marin/pull/13073",
+      "title": "[rigging] Support credential_process and rotating CoreWeave S3 credentials",
+      "kind": "pr"
+    },
+    {
+      "id": "M1145",
+      "url": "https://github.com/marin-community/marin/pull/13044",
+      "title": "[finelog] Point the marin-cw hub at the v2 root",
+      "kind": "pr"
+    },
+    {
+      "id": "M1146",
+      "url": "https://github.com/marin-community/marin/pull/13052",
+      "title": "[finelog] Authenticate marin-cw CLI queries through Cloudflare Access",
+      "kind": "pr"
+    },
+    {
+      "id": "M1147",
+      "url": "https://github.com/marin-community/marin/pull/13077",
+      "title": "[finelog] Create new tables object-backed on node-local servers",
+      "kind": "pr"
+    },
+    {
+      "id": "M1148",
+      "url": "https://github.com/marin-community/marin/pull/13078",
+      "title": "[finelog] Prune released version-0 archive keys in state collection",
+      "kind": "pr"
     }
   ],
   "claimGroups": [
@@ -6743,7 +6971,8 @@ window.MARIN_RESEARCH = {
           "December 5 review: decode graphs12787, norm arithmetic12685, unused offload routing12477, timeout classification12701, agent evaluation protocol12639, V10.1 presets12622, pack-boundary masking12784, faster construction12801, static loop family12699 and callback12700 are merged repository code. Each retains its local measurement and adoption limits; no new main-run deployment is confirmed.",
           "December6: IFBench12905, symbolic-shortcut guard12506 and explicit shell completion12698 merge into main, alongside bounded TPU serving changes. Legacy Atlas ETL stage ports close as superseded without merge. No new main-run adoption is established;12907 merges only into an integration branch.",
           "December 7 review: grader network declaration12977, source-specific grader environment12843 and content-identity promotion12376 are merged into main. Reported experimental reruns after the network fix are scoped use, not a main Hero handoff. The Hero total issue closed on November18, not today.",
-          "December 8: stable repaired-source pins 12966, Iris command supervision 12595, tokenizer loading 12224 and control-plane cutover code 13022 are merged into main. Cutover includes reported live infrastructure checks, with DNS/Loom scope limits; final command follow-ups have local rather than the earlier live qualification. None establishes a new Hero training intervention."
+          "December 8: stable repaired-source pins 12966, Iris command supervision 12595, tokenizer loading 12224 and control-plane cutover code 13022 are merged into main. Cutover includes reported live infrastructure checks, with DNS/Loom scope limits; final command follow-ups have local rather than the earlier live qualification. None establishes a new Hero training intervention.",
+          "December 9: TaskForge import13035, SFT preparation receipts11833, Lean exclusions13018, sandbox fixes13037/13096 and platform follow-ups are accepted on main. Programming exclusions13017 merged only into task/785; digest proposal12382 closed unmerged in favor of open13040. Reported live log migration13044 retains a 3h52m unrecorded interval; broader regional rollout and new Hero adoption are not established."
         ]
       },
       "sourceIds": [
@@ -7055,7 +7284,15 @@ window.MARIN_RESEARCH = {
         "M1103",
         "M1107",
         "M1108",
-        "M1104"
+        "M1104",
+        "M1119",
+        "M979",
+        "M1128",
+        "M1129",
+        "M1137",
+        "M1135",
+        "M1136",
+        "M1145"
       ],
       "reviewStatus": "reviewed"
     },
@@ -7112,7 +7349,8 @@ window.MARIN_RESEARCH = {
           "Shared provider admission12936, queue-versus-startup separation12937, open launch repairs12840, pinned-host copy barrier12932, full-grade budget12930 . IFBench checkers12905 have now merged into main; actual regrading remains separate. The other items remain proposals or branch repairs. V10.1 GPU data approval and current-policy contamination/split receipts remain required.",
           "Atlas v2 pipeline12948, per-task math probes12956, verifier archive12950 and fast_track copy12954 remain open. Launch12840 now consumes a five-family filtered view without math_tir; a negative 50-step mini report is now public; combined-restart qualification remains missing. Memory proposals are recompiled with real pinned-host placement; momentum barrier withdrawn, GPU qualification still absent. Consolidated storage12906 remains open.",
           "Optional masked-timeout judging12975, interval grading12981, launch-branch port12986, release-gate removal12968 and staged POLARIS exclusions12979 remain open. Superseded12967 closed without merge. The combined105+115 restart fails before step1; its incompatible task family remains unidentified. Branch acceptance and dataset selection do not certify healthy operation or input quality.",
-          "Big Mochi sets a December 11 decision gate with unfinished data, ten-rack demonstration, base and evaluation requirements. Task locks 13040/13041, safe skip-step 13009, int64 mixture counters 13033, slim/Bash release pins 13010, Bash backport13004 and storage rotation 13034 remain open. Candidate inventory and reviewed code do not certify runnable task counts or launch readiness."
+          "Big Mochi sets a December 11 decision gate with unfinished data, ten-rack demonstration, base and evaluation requirements. Task locks 13040/13041, safe skip-step 13009, int64 mixture counters 13033, slim/Bash release pins 13010, Bash backport13004 and storage rotation 13034 remain open. Candidate inventory and reviewed code do not certify runnable task counts or launch readiness.",
+          "Big Mochi now plans a roughly2000-task update-and-resume pilot, with step400407 intended instead of an in-time V10.3 base. Ten-rack execution, admitted passing IDs and evaluation gates remain unfinished. Three-rack control13089 targets an integration branch; grader repairs13093/13094, eval policies/protocols, SFT rebuild/removal, replay and MRCR/loop filters remain open. No new large-run launch is confirmed."
         ]
       },
       "sourceIds": [
@@ -7421,7 +7659,16 @@ window.MARIN_RESEARCH = {
         "M1099",
         "M1100",
         "M1101",
-        "M1105"
+        "M1105",
+        "M1111",
+        "M1112",
+        "M1121",
+        "M1122",
+        "M1123",
+        "M1113",
+        "M1130",
+        "M1131",
+        "M1132"
       ],
       "reviewStatus": "reviewed"
     },
@@ -7496,7 +7743,8 @@ window.MARIN_RESEARCH = {
           "The 21-step judge audit proves charges land, not quality benefit; its raw flag trend lacks repeated task IDs. Mix-v2 capacity masks differ287 versus7 starts and grading queues consume startup deadlines. Snowball LR sweep and one-rack decode trial have single-pair/seed and protocol limits; a public 50-step mini report now finds no gain, with private archives not independently rerun.",
           "Reported CPU reproductions find zero-rate AdamH movement, zero-weight fused-CE NaN gradients and truncated earlier-step advantages, without measured current-run impact. TPU cache writes have warmed local device gains and raw-policy scoring has bounded replay equality. December1 canary is finished and historically dated, not a new main-run evaluation.",
           "The public three-arm report at805ebafc4e completes50 steps each: chat means control0.416, judge0.393, closure0.380; closure-minus-control is−0.036 with95% interval[−0.069,−0.004], while the judge interval crosses zero. Agent tests have only6–8 items per evaluation. Step1000 Mochi optimizer comparison covers17 chat evaluations and710 matched items and resolves no overall pairwise winner; agents remain held. Each is one run per arm, with public-report rather than independently rerun private-archive evidence.",
-          "Public CPU reports show huge-integer scoring can stall a whole process and skipped non-finite steps can corrupt parameters or future thresholds; neither is independently rerun or established as a Hero incident here. Slim math_tir reports bounded ARM reference qualification, not a healthy mixed update. The clean-r2 bundle has unresolved broad mini gains and a concentrated GenomeQA length-stop improvement; measurements predate today’s consolidation."
+          "Public CPU reports show huge-integer scoring can stall a whole process and skipped non-finite steps can corrupt parameters or future thresholds; neither is independently rerun or established as a Hero incident here. Slim math_tir reports bounded ARM reference qualification, not a healthy mixed update. The clean-r2 bundle has unresolved broad mini gains and a concentrated GenomeQA length-stop improvement; measurements predate today’s consolidation.",
+          "Reported training-path checks expose SuperGPQA worker-thread errors and blank-answer rewards. Source scans find both wrapped-question exclusion misses and stock-phrase false positives. CPU resume tests expose admission-after-archive timing; TaskForge SAMPLE retains infrastructure and golden failures. These scoped reports are not independently replayed here or main-run quality improvements."
         ]
       },
       "sourceIds": [
@@ -7765,7 +8013,13 @@ window.MARIN_RESEARCH = {
         "M1089",
         "M1090",
         "M1100",
-        "M1095"
+        "M1095",
+        "M1122",
+        "M1123",
+        "M1116",
+        "M1049",
+        "M1117",
+        "M1119"
       ],
       "reviewStatus": "reviewed"
     },
@@ -7839,7 +8093,8 @@ window.MARIN_RESEARCH = {
           "Changed detector definitions, task supply, timeout policy and grader versions can move scores or flag rates without a model improvement. Adam0.3x aggregate gain vanishes without genomeqa; item bootstrap does not measure repeated training. CPU and compile-only fixes cannot establish a GPU drift cure or additive memory savings.",
           "Displayed zero loss does not guarantee valid gradients; same golden answer can coexist with wrong-answer rewards. Atlas row parity does not prove QC or decontamination evidence. Compile busy-time estimates are not exposed wall time, changed memory placement corrects forecasts, and a branch merge is not mainline delivery.",
           "Less response growth and fewer flagged groups do not establish held-out quality gains. The retrospective4K macro0.7261 versus forecast0.7406 is driven by WikiText-103 and PTB; the other14 mean0.7710 versus0.7697 is0.2% above forecast. Discrete drops motivate a rescan but do not prove leakage or quantify score inflation.4K scoring cannot establish long-context benefit.",
-          "A go/no-go date is a decision appointment, not launch evidence. Source labels, manifest locks, isolated reference passes and quality samples cannot substitute for exact consumed-data and execution receipts. A timer on the same stalled process may never fire; zero times NaN does not make a safe skip. Control-plane and per-model lineage must remain distinct."
+          "A go/no-go date is a decision appointment, not launch evidence. Source labels, manifest locks, isolated reference passes and quality samples cannot substitute for exact consumed-data and execution receipts. A timer on the same stalled process may never fire; zero times NaN does not make a safe skip. Control-plane and per-model lineage must remain distinct.",
+          "A useful launch gate requires changed weights and successful checkpoint recovery on the actual pinned mix. Stored-byte identity, semantic question overlap, grader runtime fidelity and filter precision solve different problems. Accepted code or one twenty-item baseline smoke cannot certify a full task pool, new model quality, or all infrastructure deployments."
         ]
       },
       "sourceIds": [
@@ -8053,7 +8308,12 @@ window.MARIN_RESEARCH = {
         "M1089",
         "M1090",
         "M1104",
-        "M1109"
+        "M1109",
+        "M1111",
+        "M1137",
+        "M1116",
+        "M1122",
+        "M1124"
       ],
       "reviewStatus": "reviewed"
     },
@@ -8112,7 +8372,8 @@ window.MARIN_RESEARCH = {
           "Fresh main-run Paloma/UncheatableEval, current-policy filtering receipts, replicated broad-suite efficacy after the negative 50-step mini, failure-storm retained-object cause, admission repair qualification, on-GPU norm/host-copy behavior and exact anonymous current RL telemetry remain unknown. No production promotion follows from accepted code or operator-only run reports.",
           "Current-policy contamination receipts, replicated broad-suite efficacy after the negative 50-step mini, admission/retention repairs, GPU AdamH drift/NaN/credit impacts, on-device memory-proposal savings and fresh main-run Paloma/UncheatableEval remain unresolved. Anonymous named RL project-null and missing dated reports are access/coverage limits, not no-change proof.",
           "The combined restart’s offending family, healthy relaunch, replicated broad-suite quality, exact anonymous RL telemetry, current-policy decontamination, durable Atlas rejection through rebuilds and a new fixed main-run quality result remain unresolved. Upstream code availability is not an adopted vendored fix; a new report can analyze old measurements.",
-          "Qualified Big Mochi passing-ID counts, locked base/ten-rack layout/eval cadence, healthy combined restart, complete first-turn timeout evidence, current-policy contamination coverage, durable Atlas rebuild semantics and a fresh main-run fixed quality result remain unresolved. Historical W&B and anonymous project-null are measurement/access boundaries, not fresh progress or no-work proof."
+          "Qualified Big Mochi passing-ID counts, locked base/ten-rack layout/eval cadence, healthy combined restart, complete first-turn timeout evidence, current-policy contamination coverage, durable Atlas rebuild semantics and a fresh main-run fixed quality result remain unresolved. Historical W&B and anonymous project-null are measurement/access boundaries, not fresh progress or no-work proof.",
+          "Fresh Big Mochi launch/update/restart lineage, ten-rack demonstration, final qualified task IDs, full policy baselines and contamination coverage remain unresolved. V10.3 is no longer the expected in-time base per operator comment, but checklists/configs need alignment. Old W&B metrics remain dated November9/December1, current RL anonymous access is null, and the log migration gap is not recovered."
         ]
       },
       "sourceIds": [
@@ -8400,12 +8661,473 @@ window.MARIN_RESEARCH = {
         "M977",
         "M1092",
         "M1100",
-        "M1109"
+        "M1109",
+        "M1111",
+        "M1113",
+        "M1114",
+        "M1145"
       ],
       "reviewStatus": "reviewed"
     }
   ],
   "updates": [
+    {
+      "id": "event-2026-12-09-pilot-before-scale",
+      "date": "2026-12-09",
+      "status": "planned",
+      "title": {
+        "en": "Big Mochi names a small pilot to prove training and recovery before scaling up"
+      },
+      "detail": {
+        "en": "The larger-run team now asks for a roughly 2,000-task pilot that reaches a real model update and then resumes from a saved checkpoint. This is a readiness plan, not evidence that Big Mochi has launched. Issue 13050 requires a pinned mix, original task IDs, selected/started/scored/admitted counts, a non-skipped optimizer update, inference using the updated weights, and another update after restart. A smaller fallback cannot clear the ten-rack gate. The December 8 operator comment on 12798 identifies the existing production SFT v2 step 400407 as the intended base because V10.3 is unlikely to land in time; the checklist and config still need reconciliation. The December 11 decision gate remains distinct from the later December 21 evaluation freeze. Preset 13051 and three-rack control PR 13089 are open; the latter targets benfeuer/combined-105-115, reports only a CPU fixture plan, and still needs storage access for the published selection. Its 24 trainer nodes plus six four-node inference engines reuse an earlier 50-step control, not a new successful run."
+      },
+      "sourceIds": [
+        "M977",
+        "M1111",
+        "M1112",
+        "M1121",
+        "M1113"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-09T14:25:01Z",
+      "concept": {
+        "en": "A useful pilot proves the whole path from a task to changed weights and a recoverable save."
+      },
+      "exercise": {
+        "en": "List the receipts that distinguish a launch plan, first update and successful restart."
+      }
+    },
+    {
+      "id": "event-2026-12-09-forge-admission",
+      "date": "2026-12-09",
+      "status": "confirmed",
+      "title": {
+        "en": "Accepted TaskForge import code holds back tasks without a working answer control"
+      },
+      "detail": {
+        "en": "Marin accepted code that makes three TaskForge releases selectable while refusing tasks whose grader has no known successful answer. This expands the preparation path, but it does not qualify the inventory for the main run. Merged-main PR 13035 converts 12,534 rows and keeps 4,181 in its local QUICK pass; 7,108 are rejected for missing golden controls, with other named environment or solution defects. Its reported SAMPLE rerun checks 100 rows per release: kept 30/34/47, graded goldens 24/26/43, passed 23/26/40, failed 1/0/3, and infrastructure errors 6/8/4. Fifteen of eighteen infrastructure errors were sandbox startup timeouts; all four grading failures involved missing output directories. These source samples are not a release-wide passing count, include no model review, and publish nothing to the catalog. No FULL campaign has run. Open 13075 proposes carrying authored positive, negative and malformed controls in releases; the private artifacts were not independently replayed here."
+      },
+      "sourceIds": [
+        "M1119",
+        "M1120",
+        "M1085"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-09T14:25:01Z",
+      "concept": {
+        "en": "An empty answer scoring zero does not show that a grader can reward a correct answer."
+      },
+      "exercise": {
+        "en": "Separate converted rows, sampled passes and fully admitted environments."
+      }
+    },
+    {
+      "id": "event-2026-12-09-worker-grader-gap",
+      "date": "2026-12-09",
+      "status": "experimental",
+      "title": {
+        "en": "Small runtime checks find tasks that pass admission but lose their training signal"
+      },
+      "detail": {
+        "en": "Reported checks using the training loader expose two scoring failures that admission tests missed. These are task-level experiments and open repairs, not a new main-run quality result. PR 13093 reports that all 563 SuperGPQA option-letter tasks in the combined selection fail when a worker thread tries to arm a main-thread-only timeout; infrastructure masking then removes their training signal. Its bounded-process change scores all 563 reference letters correctly and wrong or empty replies zero, at about 0.06 seconds per grade. PR 13094 checks one task from each of 98 reasoning-gym sub-tasks on Iris using a host grader, not bubblewrap: nine gave 0.01–0.05 reward to reasoning-only blank answers before the change and none afterwards; reference answers remain 1.0. Neither PR is merged. These replayed/reference checks do not establish real policy learning or full declared-image coverage."
+      },
+      "sourceIds": [
+        "M1122",
+        "M1123"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-09T14:25:01Z",
+      "concept": {
+        "en": "Validate a task through the same loader, thread and sandbox that training uses."
+      },
+      "exercise": {
+        "en": "Explain why a passing main-thread reference check can fail in a rollout worker."
+      }
+    },
+    {
+      "id": "event-2026-12-09-bounded-math-deadline",
+      "date": "2026-12-09",
+      "status": "planned",
+      "title": {
+        "en": "The math-grader stall now has a requested process-isolation repair"
+      },
+      "detail": {
+        "en": "The reported huge-integer grading freeze now has an explicit request for a bounded child-process fix. That would protect other rollouts, but no accepted repair or successful new training run is shown. The December 9 follow-up to 13036 traces a frozen worker on main 275832458a to trainer admission timeout: at least ten minutes, thirty before the first step, with max_retries=0. The author reports a passing process-pool prototype and a port to 12906, without an independently repeated test here. The maintainer requests a draft PR against main and a regression that fails before the fix. Yesterday’s 23-task and 12-response observations remain yesterday’s measurements; this follow-up adds the job-level failure path and repair request, not another measured incident."
+      },
+      "sourceIds": [
+        "M1089"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-09T14:25:01Z",
+      "concept": {
+        "en": "A deadline must run outside the process resource that can become stuck."
+      },
+      "exercise": {
+        "en": "Locate the proposed independent timer and the still-missing merge or run receipt."
+      }
+    },
+    {
+      "id": "event-2026-12-09-question-exclusion",
+      "date": "2026-12-09",
+      "status": "experimental",
+      "title": {
+        "en": "A reported exclusion test keeps the same evaluation question when its prompt is wrapped differently"
+      },
+      "detail": {
+        "en": "A small reproduction shows that the current held-out filter can miss a training copy of an evaluation question. That matters before selecting the new RL pool, but it does not measure contamination in an already running Big Mochi job. Issue 13095 on main 275832458a compares the same question through two importers and gets excluded: False because the exclusion key hashes the rendered final message rather than the underlying question. Its public-source scan reports about 1,260 MATH-test problems, at least eight MATH-500 and fourteen AMC23 problems in DAPO-Math-17k; these are overlapping benchmark views, not additive unique training rows. Normalized containment finds 1,258 MATH-test copies versus 975 by whole-question equality. AIME 1983–2024 is declared EVAL and has fourteen AIME24 items, which is not proof it was trained. Full pool selection, independently rerun row lists and effective exclusions remain unverified."
+      },
+      "sourceIds": [
+        "M1116",
+        "M1114",
+        "M977"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-09T14:25:01Z",
+      "concept": {
+        "en": "Question identity can survive changes in instructions, formatting and answer wrappers."
+      },
+      "exercise": {
+        "en": "Design two prompts that ask the same question but have different text hashes."
+      }
+    },
+    {
+      "id": "event-2026-12-09-overlap-precision",
+      "date": "2026-12-09",
+      "status": "experimental",
+      "title": {
+        "en": "A broader overlap screen also flags unrelated questions that share stock wording"
+      },
+      "detail": {
+        "en": "The proposed Atlas overlap screen has a different problem: a shared phrase can look like a copied question. Its reported scan shows why both missed copies and unnecessary exclusions need checking. A December 9 comment on 12948 at 031a5471db reports that default eight-word features flag 2,883 DAPO prompts against four evaluation corpora: about 1,320 contain a question copy, while 1,563 are different questions sharing stock language; 796 share only one eight-word feature. With GSM8K test added, 31 of 7,473 training tasks are flagged and none is an evaluation question, so strict mode would reject the source. This is an author-reported scan, not an independently rerun count or proof of current production filtering. Atlas v2 remains open."
+      },
+      "sourceIds": [
+        "M1049",
+        "M1116"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-09T14:25:01Z",
+      "concept": {
+        "en": "A useful contamination filter needs both recall for copies and precision against innocent matches."
+      },
+      "exercise": {
+        "en": "Name one positive-copy test and one stock-phrase negative test."
+      }
+    },
+    {
+      "id": "event-2026-12-09-eval-release-smoke",
+      "date": "2026-12-09",
+      "status": "planned",
+      "title": {
+        "en": "A small baseline evaluation works while the full release policy remains under review"
+      },
+      "detail": {
+        "en": "A reported twenty-item baseline smoke test shows one evaluation path working after the infrastructure move. It does not establish a released comparison suite or a new Mochi score. Open policy PR 13084 targets an integration branch and declares 23 full evaluations across fourteen baselines. Together with open 13082/13083 it reports one qwen3.8-27b ds-1000 run: twenty scored, zero errors, reward 0.850, 17m05s and no length stops, at a 262,144-token serving window. These PRs cite the same run, not three replications. Open 13088 adds full-context protocols but leaves existing defaults unchanged; adoption and policy release are deferred. The evaluation-readiness tracker separates December 11 in-loop selection from December 21 policy, OOD and contamination freeze gates. Full model sweeps, anchor parity and the complete audit remain pending."
+      },
+      "sourceIds": [
+        "M1124",
+        "M1126",
+        "M1127",
+        "M1125",
+        "M1113",
+        "M1115",
+        "M1114"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-09T14:25:01Z",
+      "concept": {
+        "en": "One smoke test checks a route; a comparison release also binds datasets, scoring rules and all baselines."
+      },
+      "exercise": {
+        "en": "Identify which claims a twenty-item non-Mochi test cannot support."
+      }
+    },
+    {
+      "id": "event-2026-12-09-sft-preparation-receipts",
+      "date": "2026-12-09",
+      "status": "confirmed",
+      "title": {
+        "en": "Accepted preparation receipts require checks before a dataset can claim it is ready"
+      },
+      "detail": {
+        "en": "Marin merged a dataset preparation gate that checks the actual files, tokens and training masks behind a receipt. This is accepted validation code with small local fixtures, not certification of the full SFT corpus. PR 11833 binds source pins, content digests and evaluation coverage through thirteen-word decontamination, token-and-mask deduplication and Parquet output. It checks referenced files by SHA-256, distinguishes downloaded rows from expanded conversations, verifies retained text and re-encoding, and accounts separately for contaminated and duplicate removals. Repeated identical evidence keeps the original completion time. No full corpus registration was run. The new gate therefore strengthens what a future receipt means without retroactively cleaning step 400407 or filling current-policy coverage gaps."
+      },
+      "sourceIds": [
+        "M979",
+        "M1114"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-09T14:25:01Z",
+      "concept": {
+        "en": "A receipt should certify completed checks against exact content, not just a successful process exit."
+      },
+      "exercise": {
+        "en": "Find the source digest and coverage binding that a full registration would need."
+      }
+    },
+    {
+      "id": "event-2026-12-09-audited-sft-drops",
+      "date": "2026-12-09",
+      "status": "confirmed",
+      "title": {
+        "en": "Accepted SFT filters preserve the previously tested exclusions rather than inventing a broader win"
+      },
+      "detail": {
+        "en": "The Lean failure filter is now accepted on main, while the programming filter merged only into its parent branch. These are recipe changes from the earlier bundled experiment, not evidence of newly trained better weights. PR 13018 retains the tested exclusion list: historically 485,322 UUIDs removed 485,434 of 920,740 Lean rows because some IDs repeat, or 6.31B of 9.92B tokens. A public correction identifies the final identical-file pin as open-athena/marin-sft-data-audit at d6d0211e, instead of the old ablation pin. PR 13017 merged into task/785, not main; its per-partition exclusions cover failed C++, Python and SQL rows, while TACO additions stay excluded. The clean-r2 bundle results remain mixed and cannot isolate any single filter’s causal effect. A merge or moved audit file is not a fresh model comparison."
+      },
+      "sourceIds": [
+        "M1128",
+        "M1129"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-09T14:25:01Z",
+      "concept": {
+        "en": "Track the final artifact pin and merge destination separately from the experiment that motivated a filter."
+      },
+      "exercise": {
+        "en": "Explain why repeated UUIDs can remove more rows than IDs."
+      }
+    },
+    {
+      "id": "event-2026-12-09-rebuild-before-cleaning",
+      "date": "2026-12-09",
+      "status": "planned",
+      "title": {
+        "en": "The updated SFT rebuild and contamination-removal plans have not run"
+      },
+      "detail": {
+        "en": "Two proposals make the next SFT dataset easier to rebuild and clean, but both still lack a completed production-size build. Their safeguards also show why old row positions cannot be reused blindly after rebuilding. Open 13057 plans changes to the 216-store October 5 mix: 174 reused leaves, six kept without reproduced identity, four fix-absent leaves, fifteen rebuilt and seventeen dropped. Six unreproduced stores account for 25.64% of packed sequences; tokenizer copies were not byte-compared. Open 13081 would remove 21,885 distinct conversations from 49 scanned stores, based on 26,204 row/evaluation pairs. Its ledger check validates old positions, but the copy job has not run; changed cache paths are rejected, so the two programming leaves containing 11,773 drops need a new scan after rebuild. Counts are historical scan/plan observations, not completed removals or a clean V10.3 result."
+      },
+      "sourceIds": [
+        "M1130",
+        "M1131",
+        "M1114"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-09T14:25:01Z",
+      "concept": {
+        "en": "A row address belongs to a specific dataset version; rebuilding can invalidate it."
+      },
+      "exercise": {
+        "en": "Order rebuild, rescan, removal and final receipt so each uses the right content."
+      }
+    },
+    {
+      "id": "event-2026-12-09-replay-recipe",
+      "date": "2026-12-09",
+      "status": "planned",
+      "title": {
+        "en": "A proposed lower-replay SFT recipe changes the training plan, not the selected base weights"
+      },
+      "detail": {
+        "en": "The next canonical Mochi SFT recipe proposes less pretraining replay, meaning fewer old general-text examples mixed with instruction data. It is an open configuration change and does not replace the selected step-400407 base. PR 13055 lowers the target from 20.35% to 10%, while whole-block packing makes the actual shares 20.43% and 11.06%; planned updates change from 6,916 to 6,188. The supporting experiments are mixed: Snowball held-out SFT loss favors ten percent on eight of nine sets, whereas Mochi base-checkpoint and short Micro210 comparisons do not establish a consistent win. The V10.1 identity is explicitly separate. No new run, completed checkpoint or adopted production recipe is established."
+      },
+      "sourceIds": [
+        "M1132",
+        "M977"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-09T14:25:01Z",
+      "concept": {
+        "en": "Requested mixture fractions can differ from realized fractions when data is packed in whole blocks."
+      },
+      "exercise": {
+        "en": "Compare target replay, actual replay and measured quality rather than assuming they are interchangeable."
+      }
+    },
+    {
+      "id": "event-2026-12-09-mrcr-cache",
+      "date": "2026-12-09",
+      "status": "planned",
+      "title": {
+        "en": "A proposed long-context cache builder reproduces an older experiment with a public-data caveat"
+      },
+      "detail": {
+        "en": "An open builder would let the SFT launcher consume long conversations while training only on their final answer. It reproduces old experimental caches under specific inputs, not a new long-context capability gain. PR 13091 reports bit-for-bit equality for all 519 original v4e ablation sequences, but the pinned public dataset masks credentials in fifteen rows, so rebuilding from that release differs on those rows. The builder targets a specific Llama-3 token layout, packs at 262,144 tokens and returns a prebuilt format rather than a generic tokenized cache. Integration and a new training run remain unverified; the fifteen changed public rows limit exact reproduction from the published inputs."
+      },
+      "sourceIds": [
+        "M1133"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-09T14:25:01Z",
+      "concept": {
+        "en": "Reproduction needs the same bytes and loss masks, not just the same dataset name."
+      },
+      "exercise": {
+        "en": "State which input must be used for the 519-sequence equality claim."
+      }
+    },
+    {
+      "id": "event-2026-12-09-looping-filter",
+      "date": "2026-12-09",
+      "status": "planned",
+      "title": {
+        "en": "An optional filter would drop repetitive reasoning before testing whether it improves training"
+      },
+      "detail": {
+        "en": "An open data filter screens repeated reasoning and adjusts the affected source weights for a future ablation. Agreement with saved audit draws checks implementation consistency, not improved model behavior. PR 13092 applies prose and repeated-answer signals to four leaves while leaving current default source identities unchanged. Audit draws retain about 5.6% of vendor tokens and 88–90% of three math leaves. Blind checks among flagged math rows label roughly 86%, 85–86% and 60% as looping, so flags are imperfect; thirty of forty vendor looping-slice rows are confirmed. The code agrees with saved 600-row math and 600-row vendor checks. No new filtered training result or default adoption is established."
+      },
+      "sourceIds": [
+        "M1134"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-09T14:25:01Z",
+      "concept": {
+        "en": "A filter’s agreement with its own audit rules differs from accuracy and downstream benefit."
+      },
+      "exercise": {
+        "en": "Explain why sixty-percent precision needs a cost-of-dropping-good-data check."
+      }
+    },
+    {
+      "id": "event-2026-12-09-resume-admission-test",
+      "date": "2026-12-09",
+      "status": "experimental",
+      "title": {
+        "en": "A reported resume-test regression exposes a timing assumption around archived rollouts"
+      },
+      "detail": {
+        "en": "A CPU test now checkpoints before the next trainable groups arrive, so it cannot exercise the recovery path it promises to check. The report identifies a timing regression, not demonstrated loss of production checkpoints. Issue 13090 bisects to rollout archive PR 12705: the old parent passes two of two runs, main fails four of four with zero ready groups, and bypassing the archive commit passes two of two with four groups. Recorded commits take 0.4–0.6 seconds while the tiny training step is shorter; admission now follows durable commit, so the test’s checkpoint comes too early. Later batching 12822 still fails three of three. The issue asks whether to wait explicitly or change archiving; neither resolution nor an independently rerun production failure is confirmed."
+      },
+      "sourceIds": [
+        "M1117"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-09T14:25:01Z",
+      "concept": {
+        "en": "A recovery test must ensure the data it intends to recover exists before saving."
+      },
+      "exercise": {
+        "en": "Distinguish a broken test precondition from a proven production data-loss bug."
+      }
+    },
+    {
+      "id": "event-2026-12-09-sandbox-runtime-repairs",
+      "date": "2026-12-09",
+      "status": "confirmed",
+      "title": {
+        "en": "Accepted sandbox fixes address missing authentication and oversized worker pools"
+      },
+      "detail": {
+        "en": "Accepted runtime fixes let nested sandbox jobs authenticate and tell common tools the CPU budget they actually have. These address concrete execution failures, with bounded live checks rather than proof that every training task now works. Merged-main 13037 reports fifty grading sandboxes without authentication errors and a final-revision sandbox command on CoreWeave. Merged-main 13096 follows a four-CPU agent sandbox launching excessive test workers after seeing host CPU counts; a separate Daytona check now starts four workers instead of 48 and preserves a lower two-CPU affinity. Nine environment hints are defaults that tasks can override; old Python CPU queries and host memory reporting remain unresolved. Separately accepted backend routing 12813 and lowered-panel reading 12814 make selected task contracts readable without granting blanket admission."
+      },
+      "sourceIds": [
+        "M1135",
+        "M1136",
+        "M1138",
+        "M1139"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-09T14:25:01Z",
+      "concept": {
+        "en": "The runtime must preserve identity and resource limits along the whole task launch path."
+      },
+      "exercise": {
+        "en": "Name a resource query that remains misleading after the CPU hints."
+      }
+    },
+    {
+      "id": "event-2026-12-09-stored-task-identity",
+      "date": "2026-12-09",
+      "status": "confirmed",
+      "title": {
+        "en": "The stored-task digest proposal closes in favor of the still-open task-lock work"
+      },
+      "detail": {
+        "en": "The task-digest proposal closed without merge and moved into the still-open task-lock work. Its reported rebuild tests explain the intended fix, but they do not establish accepted mainline handling or a qualified Big Mochi pool. PR 12382 proposed hashing stored JSON text instead of a silently schema-upgraded document: its report matches all 119 released task/probe pairs with stored-text hashes and rebuilds 100,910 manifest rows, including 100,000 training rows. The December 9 closing comment explicitly says 13040 carries this change. That successor remains open, with previously recorded replay and adoption gaps. The old task-health reader mismatch also matters when integrating the change. Stored-byte identity would still need a separate semantic question key to detect reworded evaluation overlap."
+      },
+      "sourceIds": [
+        "M1137",
+        "M1116",
+        "M1096"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-09T14:25:01Z",
+      "concept": {
+        "en": "Closing a superseded PR records a workflow transition, not acceptance of its code."
+      },
+      "exercise": {
+        "en": "Check the successor merge state before describing a superseded repair as delivered."
+      }
+    },
+    {
+      "id": "event-2026-12-09-federation-followup",
+      "date": "2026-12-09",
+      "status": "confirmed",
+      "title": {
+        "en": "Accepted control-plane follow-ups repair status reporting and restore configuration boundaries"
+      },
+      "detail": {
+        "en": "Marin accepted follow-ups to yesterday’s infrastructure move so operators can see task state and retain intended permissions. These are platform changes, not new Hero model updates. Merged-main 12970 reports earlier live federation stalls and a synthetic snapshot-loading improvement from 13.5 seconds to 41 milliseconds, with explicit prior-rollout testing; that synthetic speedup is not GPU training throughput. Budget-tier restoration 13056 alone cannot fix login identity or admin permission; merged 13060 separately restores the admitted-domain admin policy with two collaborator exceptions. Merged 13031 adds refreshable credential files, while broader live-pod rotation 13034 and client compatibility 13073 remain open. The latter reports a five-minute soak using one-minute credentials on 8eaf157e11, not fleet-wide adoption or proof that existing pods refresh."
+      },
+      "sourceIds": [
+        "M1140",
+        "M1141",
+        "M1142",
+        "M1143",
+        "M1105",
+        "M1144"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-09T14:25:01Z",
+      "concept": {
+        "en": "Control-plane responsiveness, user permission and training speed are different measurements."
+      },
+      "exercise": {
+        "en": "Identify which accepted change fixes identity versus merely restoring budget values."
+      }
+    },
+    {
+      "id": "event-2026-12-09-finelog-history",
+      "date": "2026-12-09",
+      "status": "confirmed",
+      "title": {
+        "en": "Reported log-history recovery preserves an explicit gap during the platform move"
+      },
+      "detail": {
+        "en": "The log hub now has a reported live root containing checked history from both sides of the infrastructure move. It still cannot recover rows that neither old nor new hub recorded. Merged-main 13044 reports the December 8 16:43 UTC switch, object-by-object old-table checks and row-by-row legacy/replay comparisons; about 3h52m between hubs is present in neither root. The old root is retained for rollback until December 22. Merged 13052 repairs CLI authentication. Merged 13077 makes new unspecified tables object-backed on node-local servers; existing written legacy tables still need migration and forwarding checks before pod replacement. Merged 13078 repairs cleanup blocked on thirteen of twenty-four converted hub tables without deleting legacy archives. These accepted changes and reported hub migration do not certify all regional rollouts, recover the gap or establish model-quality progress."
+      },
+      "sourceIds": [
+        "M1145",
+        "M1146",
+        "M1147",
+        "M1148"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-09T14:25:01Z",
+      "concept": {
+        "en": "Recovering durable history cannot recreate events that were never recorded."
+      },
+      "exercise": {
+        "en": "Separate recovered historical rows, the unrecorded interval and regional migration prerequisites."
+      }
+    },
+    {
+      "id": "event-2026-12-09-public-evidence-boundary",
+      "date": "2026-12-09",
+      "status": "unknown",
+      "title": {
+        "en": "Public checks still do not expose a new main-run training or quality measurement"
+      },
+      "detail": {
+        "en": "The mandatory public review finds preparation, bounded checks and accepted infrastructure code, but no fresh main-run measurement. Missing anonymous access and missing dated pages leave uncertainty rather than proving that internal work stopped. Hero issues 8435, 8506 and 8870 have no new comments since the overlapping prior cutoff; the latest standup remains week ending November 27, published December 3. Logbooks 105/115 still retain the negative fifty-step report from December 7, not a new successful combined restart. Anonymous W&B still returns the finished log-squared main lineage at its original November 9 observation: step 393490, loss 0.809400, MFU 34.0806%, 29.1814 seconds per training step, Paloma 0.754128 and UncheatableEval 0.465917 BPB at the same step. The December 1 canary is a different workload, not a fresh comparison. Named RL projects and SFT return project-null; fixed reports and HF checkpoint metadata are unchanged, while the queried December 9 completion page returns 404. The exact-author X discovery returns no rows and is not primary evidence. All checks and original metric timestamps are retained in the source audit."
+      },
+      "sourceIds": [
+        "M2",
+        "M3",
+        "M45",
+        "M993",
+        "M619",
+        "M137"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-09T14:25:01Z",
+      "concept": {
+        "en": "A measurement needs its run identity, observation date and comparable conditions."
+      },
+      "exercise": {
+        "en": "State which new launch record and fixed evaluation would resolve today’s main-run unknowns."
+      }
+    },
     {
       "id": "event-2026-12-08-big-mochi-decision-gates",
       "date": "2026-12-08",
