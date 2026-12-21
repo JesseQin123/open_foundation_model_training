@@ -1,5 +1,5 @@
 window.MARIN_RESEARCH = {
-  "snapshot": "2026-12-18",
+  "snapshot": "2026-12-21",
   "coverageStart": "2026-08-29",
   "language": "en",
   "importedThrough": "2026-09-22",
@@ -8890,6 +8890,120 @@ window.MARIN_RESEARCH = {
       "url": "https://github.com/marin-community/marin-logbooks/issues/154",
       "title": "Repair and audit failed Big Mochi hard-task traces",
       "kind": "issue"
+    },
+    {
+      "id": "M1482",
+      "kind": "report",
+      "title": "Paired Full Mini comparison and protocol caveats",
+      "url": "https://github.com/marin-community/marin/issues/13681#issuecomment-7858425548"
+    },
+    {
+      "id": "M1483",
+      "kind": "report",
+      "title": "Final trace audit, corrections and draft fix index",
+      "url": "https://github.com/marin-community/marin/issues/13681#issuecomment-7860631996"
+    },
+    {
+      "id": "M1484",
+      "kind": "pr",
+      "title": "Draft Big Mochi repair #13685",
+      "url": "https://github.com/marin-community/marin/pull/13685"
+    },
+    {
+      "id": "M1485",
+      "kind": "pr",
+      "title": "Draft Big Mochi repair #13686",
+      "url": "https://github.com/marin-community/marin/pull/13686"
+    },
+    {
+      "id": "M1486",
+      "kind": "pr",
+      "title": "Draft Big Mochi repair #13687",
+      "url": "https://github.com/marin-community/marin/pull/13687"
+    },
+    {
+      "id": "M1487",
+      "kind": "pr",
+      "title": "Draft Big Mochi repair #13688",
+      "url": "https://github.com/marin-community/marin/pull/13688"
+    },
+    {
+      "id": "M1488",
+      "kind": "pr",
+      "title": "Draft Big Mochi repair #13689",
+      "url": "https://github.com/marin-community/marin/pull/13689"
+    },
+    {
+      "id": "M1489",
+      "kind": "pr",
+      "title": "Draft Big Mochi repair #13690",
+      "url": "https://github.com/marin-community/marin/pull/13690"
+    },
+    {
+      "id": "M1490",
+      "kind": "pr",
+      "title": "Draft Big Mochi repair #13691",
+      "url": "https://github.com/marin-community/marin/pull/13691"
+    },
+    {
+      "id": "M1491",
+      "kind": "issue",
+      "title": "Marin issue #13705",
+      "url": "https://github.com/marin-community/marin/issues/13705"
+    },
+    {
+      "id": "M1492",
+      "kind": "report",
+      "title": "Mochi–Belay comparison blocked before any steps",
+      "url": "https://github.com/marin-community/marin/issues/13705#issuecomment-7873303524"
+    },
+    {
+      "id": "M1493",
+      "kind": "issue",
+      "title": "Marin issue #13706",
+      "url": "https://github.com/marin-community/marin/issues/13706"
+    },
+    {
+      "id": "M1494",
+      "kind": "report",
+      "title": "Cross-repository top-up build and combined totals",
+      "url": "https://github.com/marin-community/marin-logbooks/issues/161#issuecomment-7887676024"
+    },
+    {
+      "id": "M1495",
+      "kind": "issue",
+      "title": "Marin issue #13716",
+      "url": "https://github.com/marin-community/marin/issues/13716"
+    },
+    {
+      "id": "M1496",
+      "kind": "pr",
+      "title": "Mochi SFT2 continuation recipe and launch report",
+      "url": "https://github.com/marin-community/marin/pull/13703"
+    },
+    {
+      "id": "M1497",
+      "kind": "report",
+      "title": "Two-seed proxy intervention and conditional ablation",
+      "url": "https://github.com/marin-community/marin-logbooks/issues/165#issuecomment-7904888420"
+    },
+    {
+      "id": "M1498",
+      "kind": "report",
+      "title": "Neuron-copy survival without reliable ordinary loss penalty",
+      "url": "https://github.com/marin-community/marin-logbooks/issues/165#issuecomment-7905400130"
+    },
+    {
+      "id": "M1499",
+      "kind": "issue",
+      "title": "Snowball hierarchy comparison and limits",
+      "url": "https://github.com/marin-community/marin-logbooks/issues/163"
+    },
+    {
+      "id": "M1500",
+      "kind": "report",
+      "title": "Intermediate P10 result with final comparison pending",
+      "url": "https://github.com/marin-community/marin-logbooks/issues/163#issuecomment-7914074717"
     }
   ],
   "claimGroups": [
@@ -8998,7 +9112,9 @@ window.MARIN_RESEARCH = {
           "December18: A failed final coordinator was repaired without repeating training or evaluation. A later extraction-only recovery preserves that distinction and avoids labeling the whole run failed.",
           "December18: Accepted source repairs remove answer access, while newer task sets remain separate. These are specific source and grader milestones, not proof that the completed Big Mochi job used the new artifacts or that every sandbox is isolated.",
           "December18: Accepted malformed-output penalties remain off by default after a bounded negative evaluation. Its default remains off because earlier tests did not establish better model quality; the completed Big Mochi run is not shown adopting this newly merged option.",
-          "December18: Accepted evaluation policy changes distinguish residual outages from exhausted judge output. These change evaluation protocol, not model weights, so comparisons must retain their versions and coverage warnings."
+          "December18: Accepted evaluation policy changes distinguish residual outages from exhausted judge output. These change evaluation protocol, not model weights, so comparisons must retain their versions and coverage warnings.",
+          "2026-12-20: A code-context build adds long examples; useful long-context behavior remains untested. A public build report describes more long code examples linked across repository dependencies.",
+          "2026-12-19: The Mochi–Belay comparison stops before training because its data store is missing. A planned comparison of training recipes could not start, so it has produced no model-quality result."
         ]
       },
       "sourceIds": [
@@ -9447,7 +9563,10 @@ window.MARIN_RESEARCH = {
         "M1469",
         "M1471",
         "M1478",
-        "M1479"
+        "M1479",
+        "M1494",
+        "M1491",
+        "M1492"
       ],
       "reviewStatus": "reviewed"
     },
@@ -9510,7 +9629,9 @@ window.MARIN_RESEARCH = {
           "December11 gate has no public pass at review. New13157build70992 is below80000 even before agentic qualification; open13199 private-release-limited locks have zero agentic rows. Launch13 accepted roots do not certify healthy updates. Guard13128 now uses16copies and existing reward rules; earlier penalty-draft diagnostic does not qualify it. New memory and error-handling proposals remain unadopted.",
           "December 15: A small reproduction finds that shuffled data mixtures can stop at the wrong sample. The reproduced problem concerns finite stopping modes; the default restart mode is explicitly unaffected, and no main-run incident is established.",
           "December 16: New proposals address a slow inference engine and unguarded large updates. They respond to observed operational risks, but neither safeguard is established as adopted in the main run.",
-          "December18: Marin outlines a post-training-first roadmap through September2027. It explains where the program intends to spend effort, rather than announcing completed future models or measured new capabilities."
+          "December18: Marin outlines a post-training-first roadmap through September2027. It explains where the program intends to spend effort, rather than announcing completed future models or measured new capabilities.",
+          "2026-12-20: A ten-update Mochi baseline passes its dry run and waits for three racks. The next baseline is prepared to measure whether a short Mochi reinforcement-learning job can run reliably on three racks.",
+          "2026-12-19: Seven proposed repairs target misleading training feedback, but remain draft changes. The run audit proposes repairs for tasks that can punish valid answers or reward invalid work."
         ]
       },
       "sourceIds": [
@@ -9878,7 +9999,16 @@ window.MARIN_RESEARCH = {
         "M1441",
         "M1442",
         "M1443",
-        "M1480"
+        "M1480",
+        "M1495",
+        "M1483",
+        "M1484",
+        "M1485",
+        "M1486",
+        "M1487",
+        "M1488",
+        "M1489",
+        "M1490"
       ],
       "reviewStatus": "reviewed"
     },
@@ -9971,7 +10101,12 @@ window.MARIN_RESEARCH = {
           "December18: Recovered checkpoint scores fill yesterday's gaps without proving a steady quality trend. The resulting complete scores are useful, but the monitor still fluctuates and its best checkpoint is a selected observation.",
           "December18: Packed Snowball is a separate live SFT experiment, with learning results still pending. This is a smaller-model side study, not a continuation of Big Mochi or a completed new model.",
           "December18: A long-duration check supports existing key renewal, and the speculative client rewrite is withdrawn. Review traced the earlier failures to pods created before the renewal helper rollout, so the proposed client-precedence rewrite was closed without merging.",
-          "December18: A trace-repair study quarantines grader-passing software repairs after deeper review. Deeper review removed an entire software-task cohort, showing why automated acceptance needs independent inspection."
+          "December18: A trace-repair study quarantines grader-passing software repairs after deeper review. Deeper review removed an entire software-task cohort, showing why automated acceptance needs independent inspection.",
+          "2026-12-21: A new Mochi SFT continuation reports a launch, with training progress still unverified. An open pull request reports launching a new supervised-training continuation to improve the data used after the completed RL audit.",
+          "2026-12-21: Keeping small routed neurons alive does not yet show that the model needs them. Small Mochi proxy runs kept more routed neurons above a weight-size threshold, but ordinary held-out tests did not consistently show that the model relied on them.",
+          "2026-12-21: Snowball’s instruction tests expose tradeoffs between conflict handling and useful answers. Small Snowball experiments show that better performance on instruction conflicts can come with worse answers to legitimate requests.",
+          "2026-12-20: A small Snowball test favors vLLM for rollout speed, with recovery and quality limits. A short side experiment collected training answers much faster with compiled vLLM than with native serving.",
+          "2026-12-19: A paired review links much of Big Mochi’s chat gain to fewer runaway answers. A public review of the completed run reports better paired chat results, with much of the gain coming from answers that previously repeated until the length limit."
         ]
       },
       "sourceIds": [
@@ -10301,7 +10436,15 @@ window.MARIN_RESEARCH = {
         "M1476",
         "M1475",
         "M1477",
-        "M1481"
+        "M1481",
+        "M1496",
+        "M1497",
+        "M1498",
+        "M1499",
+        "M1500",
+        "M1493",
+        "M1482",
+        "M1483"
       ],
       "reviewStatus": "reviewed"
     },
@@ -10710,7 +10853,8 @@ window.MARIN_RESEARCH = {
           "December 16: The synthetic best.json coverage-intersection bug remains unresolved; new complete Mini-lite receipts do not prove that long-run ranking edge case was repaired. Global gateway isolation, grader-interpreter integrity, long-row 262K fit, packing/overflow numerical equivalence, independently replicated Snowball scaling and multi-day credential delivery remain separate open questions.",
           "December 17: Official training progress is visible even though its anonymous live metrics remain unavailable. Current RL loss and MFU therefore remain unknown and must not be replaced with old pretraining measurements.",
           "December18: A new source audit finds gaps between frozen training inputs and reproducible producer code. It shows why a hash-pinned training input can be identifiable without being rebuildable from main alone.",
-          "December18: Public completion receipts are now available, but anonymous monitoring still hides the RL curves. Current RL loss, MFU and complete live timing curves remain unavailable through that route and must not be replaced with old pretraining rows."
+          "December18: Public completion receipts are now available, but anonymous monitoring still hides the RL curves. Current RL loss, MFU and complete live timing curves remain unavailable through that route and must not be replaced with old pretraining rows.",
+          "2026-12-21: Public monitoring still cannot independently show the new post-training curves. The reviewed public launch and experiment reports do not expose a current anonymous Big Mochi or SFT2 monitoring curve."
         ]
       },
       "sourceIds": [
@@ -11052,6 +11196,241 @@ window.MARIN_RESEARCH = {
     }
   ],
   "updates": [
+    {
+      "id": "event-2026-12-21-continued-sft-launch-reported",
+      "date": "2026-12-21",
+      "status": "experimental",
+      "title": {
+        "en": "A new Mochi SFT continuation reports a launch, with training progress still unverified"
+      },
+      "detail": {
+        "en": "An open pull request reports launching a new supervised-training continuation to improve the data used after the completed RL audit. It provides a concrete recipe and launch identity, but no completed training steps, final checkpoint or quality result in the reviewed receipt. The December 21 issue body describes continuing from SFT step 400407, rather than the RL step-200 policy, on 128 GB200s at interactive priority. Its 262k packed-sequence recipe targets 4,324 updates with about 90% new supervised examples and 10% clean-book replay; the source reports realized shares 89.994% and 10.006%. It lists 127,718 raw Phase 3 rows with 501 removed by the named test-item decontamination, and checks for cross-segment loss leakage and correct EOS targets. Such checks cover the named tests, not all contamination or licensing risks. The PR remains open and unmerged; its operator launch statement is evidence of an experimental launch from proposed code, not main-branch adoption, a public release or a verified running curve. Private source stores and job internals were not inspected."
+      },
+      "sourceIds": [
+        "M1496"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-21T14:00:48.931857+00:00",
+      "concept": {
+        "en": "A new continuation must retain its starting checkpoint and data identity before results can be compared."
+      },
+      "exercise": {
+        "en": "Why does starting from the SFT checkpoint matter when comparing this run with the finished RL policy?"
+      }
+    },
+    {
+      "id": "event-2026-12-21-neuron-survival-proxy",
+      "date": "2026-12-21",
+      "status": "experimental",
+      "title": {
+        "en": "Keeping small routed neurons alive does not yet show that the model needs them"
+      },
+      "detail": {
+        "en": "Small Mochi proxy runs kept more routed neurons above a weight-size threshold, but ordinary held-out tests did not consistently show that the model relied on them. This limits the case for changing or pruning the main model. Two fresh 5,120-update controls showed little early-layer loss change when the routed branch was muted even before many weights shrank. A temporary 16-token attention window plus unit input gain reduced the fraction below 0.3 across layers 0–2 from 43% and 34% to about 2% in each seed. The recovered contribution was clearest when shared paths were also muted, which is a different intervention from ordinary use. All 20,724 layer-0 copies survived a 300-update continuation, yet folding copies back produced no reliable penalty; intact-loss changes were +0.00111 and −0.00159 nats/token across two seeds. These are bounded proxy experiments, not a confirmed cause or repair of production behavior. Larger-scale quality, long contexts and RL remain open."
+      },
+      "sourceIds": [
+        "M1497",
+        "M1498"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-21T14:00:48.931857+00:00",
+      "concept": {
+        "en": "A component can remain numerically large while contributing little to predictions."
+      },
+      "exercise": {
+        "en": "Why is counting surviving neurons insufficient without measuring what happens when they are muted?"
+      }
+    },
+    {
+      "id": "event-2026-12-21-instruction-following-tradeoffs",
+      "date": "2026-12-21",
+      "status": "experimental",
+      "title": {
+        "en": "Snowball’s instruction tests expose tradeoffs between conflict handling and useful answers"
+      },
+      "detail": {
+        "en": "Small Snowball experiments show that better performance on instruction conflicts can come with worse answers to legitimate requests. A promising intermediate follow-up is still awaiting its final comparison, so this is not a general instruction-following improvement or Big Mochi adoption. In the public A–F comparison, arm C passes 127/128 matched conflict pairs versus control B’s 57, but drops from B’s 126 to 48 on quoted distractions and from 63 to 36 on EvalLite. Arm F’s training reward rises from 46.68% to 76.09% while its matched-pair score is only 14/128 and EvalLite 45. Each Snowball recipe has one seed; intervals across prompts do not establish repeatability across training runs. At update 13, follow-up P10 reports 60 all-five records versus B’s 40 at update 25, but varies from 31/32 on pickup/delivery to 0/32 on claim/policy, loses 4.7 points on quotes and still awaits reversed lookup and final EvalLite checks. These synthetic record-selection tests do not test online adversaries."
+      },
+      "sourceIds": [
+        "M1499",
+        "M1500"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-21T14:00:48.931857+00:00",
+      "concept": {
+        "en": "A targeted score can improve while ordinary useful behavior gets worse."
+      },
+      "exercise": {
+        "en": "Which ordinary-task and completion-rate checks should accompany a conflict-resolution score?"
+      }
+    },
+    {
+      "id": "event-2026-12-21-public-review-boundaries",
+      "date": "2026-12-21",
+      "status": "unknown",
+      "title": {
+        "en": "Public monitoring still cannot independently show the new post-training curves"
+      },
+      "detail": {
+        "en": "The reviewed public launch and experiment reports do not expose a current anonymous Big Mochi or SFT2 monitoring curve. Current loss, hardware utilization and step time therefore remain unknown through this route, rather than being filled with older pretraining values. The readable finished lineage hero-lce-log65536sq-step390k still reports its November 9 03:22:20 UTC row: step 393490, loss 0.8093996048, MFU 34.080571%, 29.181364 seconds per training step, Paloma 0.7541284561 and UncheatableEval 0.4659174979 macro bits per byte. These are historical measurements, not December 19–21 progress. The anonymous RL project query returns null. Hero threads #8435 and #8506 have no new operational update; #8870 received an automated stale notice, not an incident resolution. Latest discovered standup remains the week of December 7. All previously readable fixed reports and the December 17 roadmap were byte-unchanged at the December 21 check; two guessed report paths still returned 404, which does not prove no other report exists. Exact-author X discovery returned no rows and is not evidence of silence. Historical days were reconstructed only from dated public records; no December 21 live measurement was assigned to them."
+      },
+      "sourceIds": [
+        "M2",
+        "M3",
+        "M45",
+        "M1414",
+        "M619"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-21T14:00:48.931857+00:00",
+      "concept": {
+        "en": "The time of a measurement is separate from the time a researcher reads it."
+      },
+      "exercise": {
+        "en": "Can a November monitoring row prove that a December continuation is training? Explain the missing link."
+      }
+    },
+    {
+      "id": "event-2026-12-20-native-vllm-pilot",
+      "date": "2026-12-20",
+      "status": "experimental",
+      "title": {
+        "en": "A small Snowball test favors vLLM for rollout speed, with recovery and quality limits"
+      },
+      "detail": {
+        "en": "A short side experiment collected training answers much faster with compiled vLLM than with native serving. It supports keeping vLLM as this test’s baseline, but it does not establish a quality advantage or adoption by Big Mochi. The issue was last updated December 19 at 21:42 New York, before this historical review date. In the standard pair, each arm used eight rollout and 32 learner H100s, 32 groups of four replies per update and a 512-token reply cap. First-batch wait was 470.10 versus 9.51 seconds; policy synchronization was 256.02 versus 116.68 seconds. Native had a smaller mean absolute log ratio against learner rescoring, 0.0114 versus 0.0213; neither matched exactly. Initial scores already differed, 14/100 versus 23/100, with 17 and 16 submission failures. Native was preempted after its first sync; the saved optimizer check lacked state for a full resume, and there is no standard-pair final native score. A separate in-process pair used a different task mix: initial 20 versus 19, recovered native final 19 versus vLLM 23. One run per arm and unequal interruptions cannot establish a reliable learning difference. Private Iris jobs were not independently accessed."
+      },
+      "sourceIds": [
+        "M1493"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-21T14:00:48.931857+00:00",
+      "concept": {
+        "en": "Time to collect answers, agreement with learner scores and final model quality measure different things."
+      },
+      "exercise": {
+        "en": "Which comparison is invalid if one arm has no final evaluation?"
+      }
+    },
+    {
+      "id": "event-2026-12-20-long-context-data-preparation",
+      "date": "2026-12-20",
+      "status": "confirmed",
+      "title": {
+        "en": "A code-context build adds long examples; useful long-context behavior remains untested"
+      },
+      "detail": {
+        "en": "A public build report describes more long code examples linked across repository dependencies. That is data preparation for future training, not evidence that a model can already use a longer context. The December 20 08:36 New York top-up report adds about 3.470 billion estimated tokens to a 25.042-billion-token collection, for 28.512 billion across four languages and 64k–256k length buckets. It reports overlap checks against existing contexts and capped file reuse. The included-file policy retains both permissive and no-license files; no-license is not a permissive license, and zero copyleft files does not resolve all reuse rights. S3 payloads and token estimates were not independently inspected. A separate long-context planning log identifies missing evaluation coverage above 64k, which remains a prerequisite for a capability claim."
+      },
+      "sourceIds": [
+        "M1494"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-21T14:00:48.931857+00:00",
+      "concept": {
+        "en": "Long inputs in a dataset are supply; successful tests at those lengths are evidence of capability."
+      },
+      "exercise": {
+        "en": "What test would you require before calling a 256k-token dataset a 256k-capable model?"
+      }
+    },
+    {
+      "id": "event-2026-12-20-three-rack-baseline-pending",
+      "date": "2026-12-20",
+      "status": "planned",
+      "title": {
+        "en": "A ten-update Mochi baseline passes its dry run and waits for three racks"
+      },
+      "detail": {
+        "en": "The next baseline is prepared to measure whether a short Mochi reinforcement-learning job can run reliably on three racks. The public status says the dry run passed and the job is waiting for hardware, so there are no completed updates or new quality results yet. Created December 20 at 19:51 New York, the plan starts from SFT step 400407, uses 64 GB200s for learning and 128 for inference, and runs ten updates on Snowball tasks with EvalLite 100. It will measure update time, rollout waiting, policy synchronization and served-versus-learner log probabilities. The preset deliberately has no checkpoint or export by default; this measurement plan is not a durable continuation of the finished 200-update Big Mochi run."
+      },
+      "sourceIds": [
+        "M1495"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-21T14:00:48.931857+00:00",
+      "concept": {
+        "en": "A dry run checks configuration; a real run tests behavior under actual hardware and workload."
+      },
+      "exercise": {
+        "en": "Which missing measurements prevent treating this dry run as a completed performance baseline?"
+      }
+    },
+    {
+      "id": "event-2026-12-19-paired-quality-audit",
+      "date": "2026-12-19",
+      "status": "experimental",
+      "title": {
+        "en": "A paired review links much of Big Mochi’s chat gain to fewer runaway answers"
+      },
+      "detail": {
+        "en": "A public review of the completed run reports better paired chat results, with much of the gain coming from answers that previously repeated until the length limit. This helps explain why the final model can improve on a broad panel while the small EvalLite panel barely changes, but it is not a controlled estimate of reasoning improvement. Published late December 18 in New York and reviewed retrospectively for December 19, the analysis pairs 838 SFT step-400407 and RL step-200 trials with no seed mismatches: macro score 34.30% to 42.99%, 134 chat gains versus 53 losses, and 13 agent gains versus 8 losses (reported p=0.38). Of the 134 chat gains, 78 previously hit the 65,536-token cap; 63 of those looped. When both models finished cleanly, 56 gains versus 49 losses were statistically balanced (reported p=0.56). Evaluator revisions differ and SFT sampling at 0.6/0.95 is suspected rather than verified. The requested rescore at temperature=1 and top_p=1 remains a follow-up. This paired macro definition is distinct from the December 18 completion receipt’s 43.26% mean; neither is silently substituted for the other. Underlying private traces were not independently read."
+      },
+      "sourceIds": [
+        "M1482",
+        "M1483"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-21T14:00:48.931857+00:00",
+      "concept": {
+        "en": "A matched list of questions improves comparison, but evaluator and sampling settings must match too."
+      },
+      "exercise": {
+        "en": "Name two settings that must match before attributing the whole score difference to training."
+      }
+    },
+    {
+      "id": "event-2026-12-19-grader-fixes-await-triage",
+      "date": "2026-12-19",
+      "status": "planned",
+      "title": {
+        "en": "Seven proposed repairs target misleading training feedback, but remain draft changes"
+      },
+      "detail": {
+        "en": "The run audit proposes repairs for tasks that can punish valid answers or reward invalid work. All seven associated pull requests remain open drafts at this review, so they do not establish repaired production training. They cover whole-reply structural grading, calendar-name normalization, withholding positive reward when zero tests ran, Taskforge working directories, conflicting plain-text instructions, multiline boxed answers and the documented 30-second shell timeout. The final synthesis corrects earlier estimates: replaying the multiline-box change on all 120 relevant rollouts rescues only two; 47 percent-answer failures need data re-keying because main intentionally interprets percentages as hundredths. A proposed logic-entailment scorer was withheld after generated examples exposed a near-constant-answer loophole. Reported local test passes establish a proposed implementation boundary, not deployment or a stronger model. These dated December 18 New York comments were available before December 19; current open/unmerged status is checked December 21."
+      },
+      "sourceIds": [
+        "M1483",
+        "M1484",
+        "M1485",
+        "M1486",
+        "M1487",
+        "M1488",
+        "M1489",
+        "M1490"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-21T14:00:48.931857+00:00",
+      "concept": {
+        "en": "A repair needs replay on real failures; a promising explanation can shrink after a complete replay."
+      },
+      "exercise": {
+        "en": "Why is two rescued answers out of 120 more useful than an earlier broad rescue estimate?"
+      }
+    },
+    {
+      "id": "event-2026-12-19-recipe-comparison-blocked",
+      "date": "2026-12-19",
+      "status": "confirmed",
+      "title": {
+        "en": "The Mochi–Belay comparison stops before training because its data store is missing"
+      },
+      "detail": {
+        "en": "A planned comparison of training recipes could not start, so it has produced no model-quality result. The operator reports two failed launch attempts caused by a missing pretraining data store, followed by cancellation with zero steps trained. The four-arm plan uses the same d2048 shape on two GB200 racks and would add low-precision arithmetic, architecture changes and optimizer changes cumulatively. Later arms use 6.8% more compute per token and require both equal-token and equal-compute comparisons. The December 19 status comment is explicit that adopted paths only contain metadata referring to the missing store. This is a blocked side comparison, not a restart or regression of the completed 535B post-training run."
+      },
+      "sourceIds": [
+        "M1491",
+        "M1492"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-21T14:00:48.931857+00:00",
+      "concept": {
+        "en": "A launch request and an allocated machine do not prove training has started."
+      },
+      "exercise": {
+        "en": "What observation would distinguish a queued experiment from a run that has actually trained?"
+      }
+    },
     {
       "id": "event-2026-12-18-training-completed",
       "date": "2026-12-18",
