@@ -1,5 +1,5 @@
 window.MARIN_RESEARCH = {
-  "snapshot": "2026-12-21",
+  "snapshot": "2026-12-22",
   "coverageStart": "2026-08-29",
   "language": "en",
   "importedThrough": "2026-09-22",
@@ -9004,6 +9004,138 @@ window.MARIN_RESEARCH = {
       "kind": "report",
       "title": "Intermediate P10 result with final comparison pending",
       "url": "https://github.com/marin-community/marin-logbooks/issues/163#issuecomment-7914074717"
+    },
+    {
+      "id": "M1501",
+      "url": "https://github.com/marin-community/marin/issues/13731",
+      "title": "Marin issue #13731",
+      "kind": "issue"
+    },
+    {
+      "id": "M1502",
+      "url": "https://github.com/marin-community/marin-logbooks/blob/c9baa542c2ebd5be254e5ef616f30ad2fc83c125/logbooks/13731-big-mochi-evals/evidence/matrix.csv",
+      "title": "Frozen full-suite score matrix",
+      "kind": "report"
+    },
+    {
+      "id": "M1503",
+      "url": "https://github.com/marin-community/marin-logbooks/blob/c9baa542c2ebd5be254e5ef616f30ad2fc83c125/logbooks/13731-big-mochi-evals/evidence/README.md",
+      "title": "Public reproduction guide and verification limits",
+      "kind": "report"
+    },
+    {
+      "id": "M1504",
+      "url": "https://github.com/marin-community/marin/issues/13731#issuecomment-7924974657",
+      "title": "Selected commits and run provenance",
+      "kind": "report"
+    },
+    {
+      "id": "M1505",
+      "url": "https://github.com/marin-community/marin/issues/13731#issuecomment-7924959091",
+      "title": "Session-affinity reruns, timing and score limits",
+      "kind": "report"
+    },
+    {
+      "id": "M1506",
+      "url": "https://github.com/marin-community/marin/issues/13731#issuecomment-7924967893",
+      "title": "Overlap-sensitive gains and scan coverage",
+      "kind": "report"
+    },
+    {
+      "id": "M1507",
+      "url": "https://github.com/marin-community/marin/issues/13731#issuecomment-7924969560",
+      "title": "Access to benchmark solutions and tests",
+      "kind": "report"
+    },
+    {
+      "id": "M1508",
+      "url": "https://github.com/marin-community/marin/issues/13731#issuecomment-7924972938",
+      "title": "Evaluation budgets and missing-score policy",
+      "kind": "report"
+    },
+    {
+      "id": "M1509",
+      "url": "https://github.com/marin-community/marin/issues/13731#issuecomment-7924955685",
+      "title": "Eight-checkpoint Mini curve and endpoint discrepancy",
+      "kind": "report"
+    },
+    {
+      "id": "M1510",
+      "url": "https://github.com/marin-community/marin/issues/13731#issuecomment-7932454130",
+      "title": "Mini learning-curve data",
+      "kind": "report"
+    },
+    {
+      "id": "M1511",
+      "url": "https://github.com/marin-community/marin/issues/13681#issuecomment-7921503275",
+      "title": "Causal-language correction",
+      "kind": "report"
+    },
+    {
+      "id": "M1512",
+      "url": "https://github.com/marin-community/marin/issues/13681#issuecomment-7931162731",
+      "title": "Recheck corrections that supersede earlier synthesis",
+      "kind": "report"
+    },
+    {
+      "id": "M1513",
+      "url": "https://github.com/marin-community/marin/issues/13705#issuecomment-7930349496",
+      "title": "Replacement-store relaunch",
+      "kind": "report"
+    },
+    {
+      "id": "M1514",
+      "url": "https://github.com/marin-community/marin/issues/13705#issuecomment-7932538581",
+      "title": "MXFP8 launch and 210-step smoke",
+      "kind": "report"
+    },
+    {
+      "id": "M1515",
+      "url": "https://github.com/marin-community/marin/issues/13751",
+      "title": "Marin issue #13751",
+      "kind": "issue"
+    },
+    {
+      "id": "M1516",
+      "url": "https://github.com/marin-community/marin/issues/13741",
+      "title": "Marin issue #13741",
+      "kind": "issue"
+    },
+    {
+      "id": "M1517",
+      "url": "https://github.com/marin-community/marin/issues/13741#issuecomment-7949063026",
+      "title": "Pre-cooldown checkpoint request",
+      "kind": "report"
+    },
+    {
+      "id": "M1518",
+      "url": "https://github.com/marin-community/marin-logbooks/issues/134#issuecomment-7954367295",
+      "title": "Packed Snowball FTPO first-stage result",
+      "kind": "report"
+    },
+    {
+      "id": "M1519",
+      "url": "https://github.com/marin-community/marin-logbooks/issues/134#issuecomment-7959283239",
+      "title": "Second-stage loop panels and unfinished 32k gate",
+      "kind": "report"
+    },
+    {
+      "id": "M1520",
+      "url": "https://github.com/marin-community/marin-logbooks/issues/165#issuecomment-7941338855",
+      "title": "Five-seed reliance intervention without clear intact-loss gain",
+      "kind": "report"
+    },
+    {
+      "id": "M1521",
+      "url": "https://github.com/marin-community/marin-logbooks/issues/162#issuecomment-7949160755",
+      "title": "Synthetic long-instruction build and checks",
+      "kind": "report"
+    },
+    {
+      "id": "M1522",
+      "url": "https://github.com/marin-community/marin-logbooks/issues/162",
+      "title": "Long-context mix preparation and evaluation readiness",
+      "kind": "issue"
     }
   ],
   "claimGroups": [
@@ -9114,7 +9246,11 @@ window.MARIN_RESEARCH = {
           "December18: Accepted malformed-output penalties remain off by default after a bounded negative evaluation. Its default remains off because earlier tests did not establish better model quality; the completed Big Mochi run is not shown adopting this newly merged option.",
           "December18: Accepted evaluation policy changes distinguish residual outages from exhausted judge output. These change evaluation protocol, not model weights, so comparisons must retain their versions and coverage warnings.",
           "2026-12-20: A code-context build adds long examples; useful long-context behavior remains untested. A public build report describes more long code examples linked across repository dependencies.",
-          "2026-12-19: The Mochi–Belay comparison stops before training because its data store is missing. A planned comparison of training recipes could not start, so it has produced no model-quality result."
+          "2026-12-19: The Mochi–Belay comparison stops before training because its data store is missing. A planned comparison of training recipes could not start, so it has produced no model-quality result.",
+          "December 22: A new full-suite report shows broader Big Mochi gains, with explicit protocol limits. Marin has published a benchmark-by-benchmark comparison of the starting supervised model and the completed RL run.",
+          "December 22: Keeping each evaluation task on one replica improved the measured agent scores. The evaluation team reran Mochi after keeping a task’s turns on the same serving replica, allowing cached conversation work to be reused.",
+          "December 22: The rollout audit withdraws several causal claims after rechecking its evidence. The run-audit author has corrected explanations that went beyond the checked records.",
+          "December 22: Long-context synthetic data is built, while the evaluation suite still has access gaps. A build report describes a new synthetic long-instruction component, providing concrete data supply for future context-extension studies."
         ]
       },
       "sourceIds": [
@@ -9566,7 +9702,16 @@ window.MARIN_RESEARCH = {
         "M1479",
         "M1494",
         "M1491",
-        "M1492"
+        "M1492",
+        "M1501",
+        "M1502",
+        "M1503",
+        "M1504",
+        "M1505",
+        "M1511",
+        "M1512",
+        "M1521",
+        "M1522"
       ],
       "reviewStatus": "reviewed"
     },
@@ -9631,7 +9776,9 @@ window.MARIN_RESEARCH = {
           "December 16: New proposals address a slow inference engine and unguarded large updates. They respond to observed operational risks, but neither safeguard is established as adopted in the main run.",
           "December18: Marin outlines a post-training-first roadmap through September2027. It explains where the program intends to spend effort, rather than announcing completed future models or measured new capabilities.",
           "2026-12-20: A ten-update Mochi baseline passes its dry run and waits for three racks. The next baseline is prepared to measure whether a short Mochi reinforcement-learning job can run reliably on three racks.",
-          "2026-12-19: Seven proposed repairs target misleading training feedback, but remain draft changes. The run audit proposes repairs for tasks that can punish valid answers or reward invalid work."
+          "2026-12-19: Seven proposed repairs target misleading training feedback, but remain draft changes. The run audit proposes repairs for tasks that can punish valid answers or reward invalid work.",
+          "December 22: A synthetic warm-start pilot is proposed for Mochi’s successor, with no training results yet. A new proposal asks whether a short synthetic training stage helps the next model learn ordinary text more efficiently.",
+          "December 22: Snowball reproduction needs earlier checkpoints exported to an accessible format. An open request seeks Snowball checkpoints that other clusters can load before context extension."
         ]
       },
       "sourceIds": [
@@ -10008,7 +10155,10 @@ window.MARIN_RESEARCH = {
         "M1487",
         "M1488",
         "M1489",
-        "M1490"
+        "M1490",
+        "M1515",
+        "M1516",
+        "M1517"
       ],
       "reviewStatus": "reviewed"
     },
@@ -10106,7 +10256,10 @@ window.MARIN_RESEARCH = {
           "2026-12-21: Keeping small routed neurons alive does not yet show that the model needs them. Small Mochi proxy runs kept more routed neurons above a weight-size threshold, but ordinary held-out tests did not consistently show that the model relied on them.",
           "2026-12-21: Snowball’s instruction tests expose tradeoffs between conflict handling and useful answers. Small Snowball experiments show that better performance on instruction conflicts can come with worse answers to legitimate requests.",
           "2026-12-20: A small Snowball test favors vLLM for rollout speed, with recovery and quality limits. A short side experiment collected training answers much faster with compiled vLLM than with native serving.",
-          "2026-12-19: A paired review links much of Big Mochi’s chat gain to fewer runaway answers. A public review of the completed run reports better paired chat results, with much of the gain coming from answers that previously repeated until the length limit."
+          "December 19 historical paired review, corrected on December 22: much of the gain came from answers finishing within the token cap; the recheck does not support describing all of those cases as literal loops. The earlier protocol caveats remain.",
+          "December 22: The blocked Mochi–Belay comparison relaunches on a replacement data store. The side comparison that previously trained zero steps now reports relaunches using an available replacement data store.",
+          "December 22: A Packed Snowball side run reduces measured loops, but longer-context failures remain. A small post-training treatment reports fewer exact repeating tails and higher accuracy on its named test panels.",
+          "December 22: A five-seed proxy test changes early neuron reliance without a clear quality gain. A follow-up now shows a temporary attention intervention can make early routed neurons matter more in a small model."
         ]
       },
       "sourceIds": [
@@ -10444,7 +10597,13 @@ window.MARIN_RESEARCH = {
         "M1500",
         "M1493",
         "M1482",
-        "M1483"
+        "M1483",
+        "M1513",
+        "M1514",
+        "M1518",
+        "M1519",
+        "M1520",
+        "M1512"
       ],
       "reviewStatus": "reviewed"
     },
@@ -10528,7 +10687,8 @@ window.MARIN_RESEARCH = {
           "December 15: attributing the 1,000-trace Snowball collapse specifically to repeated training remains an interpretation; one seed and recipe do not isolate a cause. Best-of-many Mini score inflation and outage probabilities are conditional estimates, not measured Big Mochi rates.",
           "December 16: More rollout capacity has not yet demonstrated sustained useful training speed. This points to a supply and scheduling bottleneck without proving which capacity change will fix it.",
           "December 17: High cache reuse has not removed the wait for the slowest task family. That supports measuring the whole pipeline rather than treating a high cache-hit rate as a speed gain.",
-          "December18: Evaluation pauses may explain a repeating reward pattern by changing which rollouts finish first. This is evidence for a scheduling explanation, not proof that the model repeatedly learns and forgets every ten updates."
+          "December18: Evaluation pauses may explain a repeating reward pattern by changing which rollouts finish first. This is evidence for a scheduling explanation, not proof that the model repeatedly learns and forgets every ten updates.",
+          "December 22: Mini suggests gains arrived early, but the first improvement is not explained by fewer loops alone. The smaller Mini panel suggests much of the observed gain arrived in the first 30 RL updates."
         ]
       },
       "sourceIds": [
@@ -10784,7 +10944,9 @@ window.MARIN_RESEARCH = {
         "M1459",
         "M1460",
         "M1458",
-        "M1448"
+        "M1448",
+        "M1509",
+        "M1510"
       ],
       "reviewStatus": "reviewed"
     },
@@ -10854,7 +11016,9 @@ window.MARIN_RESEARCH = {
           "December 17: Official training progress is visible even though its anonymous live metrics remain unavailable. Current RL loss and MFU therefore remain unknown and must not be replaced with old pretraining measurements.",
           "December18: A new source audit finds gaps between frozen training inputs and reproducible producer code. It shows why a hash-pinned training input can be identifiable without being rebuildable from main alone.",
           "December18: Public completion receipts are now available, but anonymous monitoring still hides the RL curves. Current RL loss, MFU and complete live timing curves remain unavailable through that route and must not be replaced with old pretraining rows.",
-          "2026-12-21: Public monitoring still cannot independently show the new post-training curves. The reviewed public launch and experiment reports do not expose a current anonymous Big Mochi or SFT2 monitoring curve."
+          "2026-12-21: Public monitoring still cannot independently show the new post-training curves. The reviewed public launch and experiment reports do not expose a current anonymous Big Mochi or SFT2 monitoring curve.",
+          "December 22: Training overlap weakens the headline gain; unflagged benchmarks are not certified clean. The new report separates benchmarks with substantial training overlap from those without positive findings so far.",
+          "December 22: New evaluation evidence is public, but current post-training telemetry remains hidden. The new evaluation package makes benchmark arithmetic independently checkable, while anonymous monitoring still does not expose a current RL or SFT2 training curve."
         ]
       },
       "sourceIds": [
@@ -11190,12 +11354,296 @@ window.MARIN_RESEARCH = {
         "M1470",
         "M1445",
         "M1447",
-        "M1480"
+        "M1480",
+        "M1506",
+        "M1507",
+        "M1508"
       ],
       "reviewStatus": "reviewed"
     }
   ],
   "updates": [
+    {
+      "id": "event-2026-12-22-full-suite-published",
+      "date": "2026-12-22",
+      "status": "confirmed",
+      "title": {
+        "en": "A new full-suite report shows broader Big Mochi gains, with explicit protocol limits"
+      },
+      "detail": {
+        "en": "Marin has published a benchmark-by-benchmark comparison of the starting supervised model and the completed RL run. The report gives stronger evidence about where scores improved, while retaining serving, budget and contamination limits instead of treating one average as general intelligence. On 23 equally weighted benchmark scores scaled to 100, SFT step-400407 averages 37.367925 and RL step 200 averages 45.507089, an 8.139164-point increase; these means were independently recalculated from the fixed public matrix. Steps 105 and 150 average 43.530873 and 45.493967. Chat rises 40.27 to 48.74 and agents 29.16 to 36.33 in the published rounded table. Step 150 has the higher agent mean, 39.13; steps 150 and 200 are nearly tied overall. FACTS Grounding falls 33.41 to 24.18, while LiveCodeBench rises 58.39 to 89.19 and IMO AnswerBench 55.20 to 82.33. This full-suite result is distinct from the earlier 838-trial Mini receipts and does not retroactively replace their scores. The comparison uses five evaluation commits across 414 model/benchmark scores, with explicit selected-run provenance, serving reruns and 16 Mochi chat scores retained from the first round. Public files permit arithmetic checks, not independent response regrading or training-batch reconstruction. The report was published December 21 and newly reviewed December 22."
+      },
+      "sourceIds": [
+        "M1501",
+        "M1502",
+        "M1503",
+        "M1504"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-22T18:53:58.376941+00:00",
+      "concept": {
+        "en": "An average is meaningful only with its benchmarks, weights and protocol attached."
+      },
+      "exercise": {
+        "en": "Why should 45.51 on the full suite not replace 43.26 on an earlier Mini evaluation?"
+      }
+    },
+    {
+      "id": "event-2026-12-22-evaluation-serving-reruns",
+      "date": "2026-12-22",
+      "status": "confirmed",
+      "title": {
+        "en": "Keeping each evaluation task on one replica improved the measured agent scores"
+      },
+      "detail": {
+        "en": "The evaluation team reran Mochi after keeping a task’s turns on the same serving replica, allowing cached conversation work to be reused. This confirms an evaluation-serving change, not new training or a clean measurement of the change’s isolated effect. Before the change, 476 of 1,036 step-200 agent trials reached their deadline and 419 had a model request pending. The six-benchmark SFT-to-RL agent gain was 3.40 points before the rerun and 7.18 after; the step-200 agent mean rose from 31.88 to 36.33. SFT rose from 28.48 to 29.16. Deadlines, prompts and scoring rules stayed the same, but the patch also changed request timeouts and bypassed an intermediate service. Server load and repeat-attempt variation remain confounders, so the entire difference cannot be assigned to routing. The report retained every valid rerun, including declines, and kept old scores only where no valid replacement existed. Deadline expiry can still earn verifier credit; it is not automatically a zero."
+      },
+      "sourceIds": [
+        "M1505",
+        "M1504"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-22T18:53:58.376941+00:00",
+      "concept": {
+        "en": "A benchmark can measure both model ability and how much work its serving system finishes before the deadline."
+      },
+      "exercise": {
+        "en": "Which extra changes prevent treating this rerun as a routing-only causal test?"
+      }
+    },
+    {
+      "id": "event-2026-12-22-overlap-sensitive-gains",
+      "date": "2026-12-22",
+      "status": "unknown",
+      "title": {
+        "en": "Training overlap weakens the headline gain; unflagged benchmarks are not certified clean"
+      },
+      "detail": {
+        "en": "The new report separates benchmarks with substantial training overlap from those without positive findings so far. A gain remains after exclusions, but incomplete pretraining coverage prevents calling the remaining set contamination-free. Nine flagged benchmarks improve by 11.82 points, versus 5.77 on the other 14; excluding another five without pretraining checks leaves 4.05 points on nine benchmarks. Those five are ARC-AGI-2, GenomeQA, PDBThink, MRCR and SWE-bench Pro Hard. The scan uses mapped items and generally a 30% threshold on distinct 13-word sequences, not proof that every matched passage reached an optimizer batch. None of the 2,920 excluded task IDs appears in the reported RL selections or attempts; this cannot catch reworded tasks or equivalent answers. Separate solution-access checks flag five Terminal-Bench and one OT-TBLite passes for review and had not reviewed the Mochi reruns. Full-suite chat budgets can reach 131,072 output tokens; a shorter-budget score requires a rerun rather than simply deleting long successful answers."
+      },
+      "sourceIds": [
+        "M1506",
+        "M1507",
+        "M1508"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-22T18:53:58.376941+00:00",
+      "concept": {
+        "en": "No positive match is weaker evidence than a complete search proving no overlap."
+      },
+      "exercise": {
+        "en": "Why is the other-14 score not a clean benchmark score?"
+      }
+    },
+    {
+      "id": "event-2026-12-22-early-gain-interpretation",
+      "date": "2026-12-22",
+      "status": "inference",
+      "title": {
+        "en": "Mini suggests gains arrived early, but the first improvement is not explained by fewer loops alone"
+      },
+      "detail": {
+        "en": "The smaller Mini panel suggests much of the observed gain arrived in the first 30 RL updates. Fewer answers exhausting their budget plausibly explain an important part of that change, but not every early gain or a general reasoning improvement. On the newly published eight-checkpoint Mini series, SFT scores 34.68, step 30 scores 42.07 and step 200 scores 44.50. Repetitive budget-exhausting chat questions fall from 144 at SFT to 123 at step 10 and 74 at step 30. At step 10, switches between loops and completed answers contribute only 0.27 of the 3.60-point gain; at step 30 they contribute 3.34 of 7.39. The series differs from the earlier step-200 43.26 Mini receipt despite both having 838 trials; the report has not established why. Using the old endpoint changes the fraction of final gain reached at step 30 from about 75% to 86%. Mini has different judges, selected questions and shorter chat limits than the full suite. These endpoints and budgets must stay separate."
+      },
+      "sourceIds": [
+        "M1509",
+        "M1510"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-22T18:53:58.376941+00:00",
+      "concept": {
+        "en": "A learning-curve explanation must account for when a behavior changes, not just the final correlation."
+      },
+      "exercise": {
+        "en": "What observation argues against explaining the whole first-ten-step gain by loop reduction?"
+      }
+    },
+    {
+      "id": "event-2026-12-22-audit-causal-corrections",
+      "date": "2026-12-22",
+      "status": "confirmed",
+      "title": {
+        "en": "The rollout audit withdraws several causal claims after rechecking its evidence"
+      },
+      "detail": {
+        "en": "The run-audit author has corrected explanations that went beyond the checked records. This narrows which fixes the evidence supports and prevents earlier causal language from becoming a production recommendation. The revised account says finishing within the token cap is more accurate than literal loop suppression: 7.4 of the roughly 8.7 paired Mini points came from chat trials where only SFT hit its cap, but only 12 of 26 examined cases were literal loops. Neither the spread of “Let me reconsider” into evaluation nor the absence of a KL penalty was causally tested. Hallucinated submit calls are not shown to be rewarded: mean reward is 0.657 with versus 0.650 without. The generated-timeout counts are distinct from optimizer-consumed counts, approximately 5,408 masked failures versus 2,498 trained passes in consumed batches. Unsupported-sentence flags were 36 versus 15 but not statistically significant at the item level, with ten flagged items in each group. The revised Polaris quarantine covers 246 groups and 239 tasks after removing four groups with correct keys. The correction explicitly does not recheck EvalLite or the ten-update reward oscillation. Underlying detailed reports require Marin access and were not independently read."
+      },
+      "sourceIds": [
+        "M1511",
+        "M1512"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-22T18:53:58.376941+00:00",
+      "concept": {
+        "en": "Reproduced counts can remain valid while the explanation attached to them is withdrawn."
+      },
+      "exercise": {
+        "en": "Why should generated rollouts and optimizer-consumed examples use different denominators?"
+      }
+    },
+    {
+      "id": "event-2026-12-22-recipe-comparison-relaunched",
+      "date": "2026-12-22",
+      "status": "experimental",
+      "title": {
+        "en": "The blocked Mochi–Belay comparison relaunches on a replacement data store"
+      },
+      "detail": {
+        "en": "The side comparison that previously trained zero steps now reports relaunches using an available replacement data store. This removes the reported access blocker, but changes the data identity and does not yet deliver final recipe results. All four arms will use the Harrier August 16 store with August 18 phase weights, the same 200 cells and tokenizer; the operator reports each cell has at least as many tokens and a one-CPU cross-region read test passed. Run 1 relaunched at revision 6a904a52e7, and the MXFP8 arm launched at 2affccff13. Its 210-step smoke matched the first arm’s loss within +0.004 but was about 4.5% slower, 4.44 versus 4.25 seconds per step. At this d2048 shape it measures a precision/quality tradeoff, not an established speedup. The planned 80,680-step endpoints, architecture and optimizer arms remain separate future evidence. Operator launch comments are explicit side-experiment receipts, not changes to the completed Big Mochi RL lineage."
+      },
+      "sourceIds": [
+        "M1513",
+        "M1514"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-22T18:53:58.376941+00:00",
+      "concept": {
+        "en": "Replacing missing input data can unblock a study while changing exactly what study can be reproduced."
+      },
+      "exercise": {
+        "en": "Which store identity must a reproduction use after this relaunch?"
+      }
+    },
+    {
+      "id": "event-2026-12-22-successor-pretraining-pilot",
+      "date": "2026-12-22",
+      "status": "planned",
+      "title": {
+        "en": "A synthetic warm-start pilot is proposed for Mochi’s successor, with no training results yet"
+      },
+      "detail": {
+        "en": "A new proposal asks whether a short synthetic training stage helps the next model learn ordinary text more efficiently. It is a small-model research plan ahead of the 2027 successor, not adoption or a measured benefit. Four width-512 MoE arms would use three paired seeds, eight H100s, 4,096 positions and the same later text batches. Ordinary uninterrupted training and a same-text altered-batch schedule control for optimizer restarts; bracket and cellular-grid synthetic sequences test transfer under that schedule. Each first stage spends about 201 million of 16.48 billion positions. The proposal notes that its bounded-depth bracket generator has short average completed-pair spans and therefore cannot by itself demonstrate long-distance recall. Synthetic transfer, schedule effects and total compute must be measured separately."
+      },
+      "sourceIds": [
+        "M1515"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-22T18:53:58.376941+00:00",
+      "concept": {
+        "en": "A synthetic curriculum needs a same-schedule real-text control to isolate what the synthetic content adds."
+      },
+      "exercise": {
+        "en": "Which control separates synthetic-data benefit from a change in update count?"
+      }
+    },
+    {
+      "id": "event-2026-12-22-snowball-checkpoint-access",
+      "date": "2026-12-22",
+      "status": "planned",
+      "title": {
+        "en": "Snowball reproduction needs earlier checkpoints exported to an accessible format"
+      },
+      "detail": {
+        "en": "An open request seeks Snowball checkpoints that other clusters can load before context extension. It identifies a reproducibility gap, not a completed public checkpoint release. The request says step 156,000 is retained on GCS but unavailable through the named Hugging Face intermediates, while CoreWeave jobs cannot read that GCS source. It asks for a loadable HF config and safetensors, source-run/data-stage metadata, and tags for retained intermediates; a follow-up also requests the pre-cooldown step 141,000 and, if retained, step 102,000. These are attributed access observations, not an independent inventory of every private repository. Publication and a successful restore remain the acceptance criteria."
+      },
+      "sourceIds": [
+        "M1516",
+        "M1517"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-22T18:53:58.376941+00:00",
+      "concept": {
+        "en": "A checkpoint is reproducible only when another environment can obtain and restore its complete state."
+      },
+      "exercise": {
+        "en": "What would prove this export request is complete beyond a repository name?"
+      }
+    },
+    {
+      "id": "event-2026-12-22-snowball-loop-treatment",
+      "date": "2026-12-22",
+      "status": "experimental",
+      "title": {
+        "en": "A Packed Snowball side run reduces measured loops, but longer-context failures remain"
+      },
+      "detail": {
+        "en": "A small post-training treatment reports fewer exact repeating tails and higher accuracy on its named test panels. It is a Packed Snowball side run, not a Big Mochi repair or proof that looping is solved generally. After two 15-update stages, the saved export reports exact tail loops on math16k falling from 103/512 to 3/512, with pass@1 rising 40.23% to 50.59% and no unassessed math cases. On a different 384-case 32k panel, loops fall from 25.00% to 5.73%, with a conservative upper bound 6.25%, while pass@1 rises 53.91% to 61.20%. The longer panel still misses the stated less-than-2% gate. Stage 3 is reported running; it is not a measured completion. The selected checkpoint minimized the same reported loop metric, so independent held-out evaluation and broader regression checks remain necessary. Private exports and grader labels were not independently inspected."
+      },
+      "sourceIds": [
+        "M1518",
+        "M1519"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-22T18:53:58.376941+00:00",
+      "concept": {
+        "en": "A treatment can pass one budget-specific gate while failing another longer-budget panel."
+      },
+      "exercise": {
+        "en": "Why does the 0.59% math result not establish that every looping domain is below 2%?"
+      }
+    },
+    {
+      "id": "event-2026-12-22-neuron-reliance-followup",
+      "date": "2026-12-22",
+      "status": "experimental",
+      "title": {
+        "en": "A five-seed proxy test changes early neuron reliance without a clear quality gain"
+      },
+      "detail": {
+        "en": "A follow-up now shows a temporary attention intervention can make early routed neurons matter more in a small model. This strengthens a diagnostic result from yesterday, while the authors still report no clear improvement in the intact model’s loss. Across five seeds, a 16-token window in layers 0–2 for 256 updates raises the average loss cost of muting those routed outputs from +0.00094 to +0.01632 nats/token. A longer layer-0-only window reaches +0.00120, and other treatments yield different reliance and weight-size patterns. The report separates hardware-matched proxy controls from the full-model joint ablation the proxy misses. More reliance under a component-removal test is not itself better prediction quality, production-scale transfer or justification for splitting/pruning the 535B model."
+      },
+      "sourceIds": [
+        "M1520"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-22T18:53:58.376941+00:00",
+      "concept": {
+        "en": "A diagnostic intervention can prove a component matters more without proving the whole system is better."
+      },
+      "exercise": {
+        "en": "Which additional measurement would turn a stronger muting penalty into a quality claim?"
+      }
+    },
+    {
+      "id": "event-2026-12-22-long-context-synthetic-preparation",
+      "date": "2026-12-22",
+      "status": "confirmed",
+      "title": {
+        "en": "Long-context synthetic data is built, while the evaluation suite still has access gaps"
+      },
+      "detail": {
+        "en": "A build report describes a new synthetic long-instruction component, providing concrete data supply for future context-extension studies. It does not establish that the model learned from it or that all long-context tests are ready. The operator reports 393,001 samples and 30,306,491,078 tokenizer-measured tokens across five families and 32k–256k buckets, with zero duplicate sample IDs. A frozen-manifest decontamination test reports zero hits; that only covers its named manifests and matching procedure. Some 2,135 examples share a question plus a 96-token answer prefix within a cell, so unique IDs do not imply entirely unique content. Rows are text with JSON messages, not a finished tokenized training cache. A separate staging update leaves the suite manifest building because the unauthenticated lane cannot read gated GPQA; RULER wrapper and decoding choices also need to match for comparisons. Private output files were not independently read."
+      },
+      "sourceIds": [
+        "M1521",
+        "M1522"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-22T18:53:58.376941+00:00",
+      "concept": {
+        "en": "Data availability, duplicate identity and evaluation readiness are separate checks."
+      },
+      "exercise": {
+        "en": "Why do zero duplicate IDs and zero manifest matches not prove the dataset is fully unique and contamination-free?"
+      }
+    },
+    {
+      "id": "event-2026-12-22-monitoring-and-evidence-limits",
+      "date": "2026-12-22",
+      "status": "unknown",
+      "title": {
+        "en": "New evaluation evidence is public, but current post-training telemetry remains hidden"
+      },
+      "detail": {
+        "en": "The new evaluation package makes benchmark arithmetic independently checkable, while anonymous monitoring still does not expose a current RL or SFT2 training curve. Current post-training loss, MFU and step time remain unknown through that route, and the SFT2 PR still contains a launch report rather than completed-step or final-quality receipts. The readable finished Hero lineage remains hero-lce-log65536sq-step390k with its November 9 03:22:20 UTC row: step 393490, loss 0.8093996048, MFU 34.080571%, 29.181364 seconds per training step, Paloma 0.7541284561 and UncheatableEval 0.4659174979 macro bits per byte. These remain historical, not fresh progress. Mandatory Hero threads and the latest discovered December 7 standup were rechecked; automated stale messages do not resolve incidents. The blog index changed, but the checkpoint article read from it is dated November 17, not a new December release. Previously readable fixed reports remain byte-identical; two guessed artifact paths still return 404, which does not prove no report exists. The full-suite issue references a FACTS investigation comment that returned 404; the score decline is supported by the fixed matrix, while that missing explanation is not independently verified. Exact-author X discovery returned zero rows without widening the search."
+      },
+      "sourceIds": [
+        "M2",
+        "M3",
+        "M45",
+        "M1414",
+        "M619",
+        "M686"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-22T18:53:58.376941+00:00",
+      "concept": {
+        "en": "A newly found page is not necessarily a newly published event."
+      },
+      "exercise": {
+        "en": "Which dates distinguish a current retrieval from the old measurement and publication it contains?"
+      }
+    },
     {
       "id": "event-2026-12-21-continued-sft-launch-reported",
       "date": "2026-12-21",
