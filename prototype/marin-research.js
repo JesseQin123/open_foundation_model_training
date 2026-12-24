@@ -1,5 +1,5 @@
 window.MARIN_RESEARCH = {
-  "snapshot": "2026-12-22",
+  "snapshot": "2026-12-23",
   "coverageStart": "2026-08-29",
   "language": "en",
   "importedThrough": "2026-09-22",
@@ -9136,6 +9136,24 @@ window.MARIN_RESEARCH = {
       "url": "https://github.com/marin-community/marin-logbooks/issues/162",
       "title": "Long-context mix preparation and evaluation readiness",
       "kind": "issue"
+    },
+    {
+      "id": "M1523",
+      "kind": "pr",
+      "title": "Marin #13786",
+      "url": "https://github.com/marin-community/marin/pull/13786"
+    },
+    {
+      "id": "M1524",
+      "kind": "issue",
+      "title": "Marin #13777",
+      "url": "https://github.com/marin-community/marin/issues/13777"
+    },
+    {
+      "id": "M1525",
+      "kind": "issue",
+      "title": "Marin #13771",
+      "url": "https://github.com/marin-community/marin/issues/13771"
     }
   ],
   "claimGroups": [
@@ -9778,7 +9796,9 @@ window.MARIN_RESEARCH = {
           "2026-12-20: A ten-update Mochi baseline passes its dry run and waits for three racks. The next baseline is prepared to measure whether a short Mochi reinforcement-learning job can run reliably on three racks.",
           "2026-12-19: Seven proposed repairs target misleading training feedback, but remain draft changes. The run audit proposes repairs for tasks that can punish valid answers or reward invalid work.",
           "December 22: A synthetic warm-start pilot is proposed for Mochi’s successor, with no training results yet. A new proposal asks whether a short synthetic training stage helps the next model learn ordinary text more efficiently.",
-          "December 22: Snowball reproduction needs earlier checkpoints exported to an accessible format. An open request seeks Snowball checkpoints that other clusters can load before context extension."
+          "December 22: Snowball reproduction needs earlier checkpoints exported to an accessible format. An open request seeks Snowball checkpoints that other clusters can load before context extension.",
+          "December 23: New RL data is held out of production until reward quality checks pass. A proposal keeps both UltraData splits out of the production mix while screening for misleading rewards.",
+          "December 23: A serving-engine comparison will measure total update cost before proposing a switch. A new plan asks whether SGLang would save enough total GPU-hours to justify replacing the current vLLM baseline."
         ]
       },
       "sourceIds": [
@@ -10158,7 +10178,9 @@ window.MARIN_RESEARCH = {
         "M1490",
         "M1515",
         "M1516",
-        "M1517"
+        "M1517",
+        "M1524",
+        "M1525"
       ],
       "reviewStatus": "reviewed"
     },
@@ -10259,7 +10281,8 @@ window.MARIN_RESEARCH = {
           "December 19 historical paired review, corrected on December 22: much of the gain came from answers finishing within the token cap; the recheck does not support describing all of those cases as literal loops. The earlier protocol caveats remain.",
           "December 22: The blocked Mochi–Belay comparison relaunches on a replacement data store. The side comparison that previously trained zero steps now reports relaunches using an available replacement data store.",
           "December 22: A Packed Snowball side run reduces measured loops, but longer-context failures remain. A small post-training treatment reports fewer exact repeating tails and higher accuracy on its named test panels.",
-          "December 22: A five-seed proxy test changes early neuron reliance without a clear quality gain. A follow-up now shows a temporary attention intervention can make early routed neurons matter more in a small model."
+          "December 22: A five-seed proxy test changes early neuron reliance without a clear quality gain. A follow-up now shows a temporary attention intervention can make early routed neurons matter more in a small model.",
+          "December 23: A Snowball recovery test restores the next update, but the next full-scale save still fails. A proposed checkpoint repair now passes small-model restore tests and a bounded 67B continuation."
         ]
       },
       "sourceIds": [
@@ -10603,7 +10626,8 @@ window.MARIN_RESEARCH = {
         "M1518",
         "M1519",
         "M1520",
-        "M1512"
+        "M1512",
+        "M1523"
       ],
       "reviewStatus": "reviewed"
     },
@@ -11018,7 +11042,8 @@ window.MARIN_RESEARCH = {
           "December18: Public completion receipts are now available, but anonymous monitoring still hides the RL curves. Current RL loss, MFU and complete live timing curves remain unavailable through that route and must not be replaced with old pretraining rows.",
           "2026-12-21: Public monitoring still cannot independently show the new post-training curves. The reviewed public launch and experiment reports do not expose a current anonymous Big Mochi or SFT2 monitoring curve.",
           "December 22: Training overlap weakens the headline gain; unflagged benchmarks are not certified clean. The new report separates benchmarks with substantial training overlap from those without positive findings so far.",
-          "December 22: New evaluation evidence is public, but current post-training telemetry remains hidden. The new evaluation package makes benchmark arithmetic independently checkable, while anonymous monitoring still does not expose a current RL or SFT2 training curve."
+          "December 22: New evaluation evidence is public, but current post-training telemetry remains hidden. The new evaluation package makes benchmark arithmetic independently checkable, while anonymous monitoring still does not expose a current RL or SFT2 training curve.",
+          "December 23: Current post-training curves remain unavailable despite active preparation and recovery work. The checked public sources do not establish a new completed main-run milestone today."
         ]
       },
       "sourceIds": [
@@ -11357,12 +11382,107 @@ window.MARIN_RESEARCH = {
         "M1480",
         "M1506",
         "M1507",
-        "M1508"
+        "M1508",
+        "M1496",
+        "M1501"
       ],
       "reviewStatus": "reviewed"
     }
   ],
   "updates": [
+    {
+      "id": "event-2026-12-23-offloaded-restore-test",
+      "date": "2026-12-23",
+      "status": "experimental",
+      "title": {
+        "en": "A Snowball recovery test restores the next update, but the next full-scale save still fails"
+      },
+      "detail": {
+        "en": "A proposed checkpoint repair now passes small-model restore tests and a bounded 67B continuation. This is encouraging recovery evidence, but the large run still stopped while attempting its next save, so complete restart-and-save reliability is not established. The open, unmerged PR repairs missing optimizer entries and refreshes the CPU master-weight copy; simply making loading succeed could otherwise let the next optimizer step overwrite restored weights with initial ones. Fresh-process tests on two H100s match the restored weights and next step exactly for both checkpoint formats, using a tiny data-parallel model. Snowball 67B resumed its original step-80 checkpoint with full CPU optimizer offload and context/pipeline parallelism: step-81 loss matched every logged digit, gradient norms were 0.11480 versus 0.11477, and subsequent trainer–sampler discrepancies stayed within the original range. Optimizer tensors were not directly compared at 67B scale. Another restart trained through step 83 but hit Ray’s host-memory threshold during the step-84 save, before the writer logged its plan. The memory cause remains under investigation. Saved checkpoints need no format conversion according to the author. This side-run test is not evidence that Big Mochi production adopted the patch."
+      },
+      "sourceIds": [
+        "M1523"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-24T03:14:34.390160+00:00",
+      "concept": {
+        "en": "Loading a checkpoint is only part of recovery; the next optimizer step and the next save must work too."
+      },
+      "exercise": {
+        "en": "What failure would a load-only test miss if CPU optimizer weights were stale?"
+      }
+    },
+    {
+      "id": "event-2026-12-23-ultradata-held-back",
+      "date": "2026-12-23",
+      "status": "planned",
+      "title": {
+        "en": "New RL data is held out of production until reward quality checks pass"
+      },
+      "detail": {
+        "en": "A proposal keeps both UltraData splits out of the production mix while screening for misleading rewards. Passing a supplied answer through a grader checks its formatting contract, not whether the answer key is true. CPU processing covered 44,284 rows. Math replay initially accepted 31,694 of 32,412, while a case-insensitive binary patch exposed a fixed-answer loophole: boxed Yes earned credit on 5,350 of 7,775 binary questions. Knowledge exact matching accepted 11,870 of 11,872 supplied keys but rejected all 11,870 after an unchanged answer received an Answer prefix. A separate 1,152-item multiple-choice subset accepted correct letters across formats and rejected 9,669 wrong letters plus 9,669 wrong option texts; five correct option texts still failed. The author proposes model-based quality review of 17,188 nonbinary Math questions and 1,152 multiple-choice Knowledge questions, with subject filtering for a science pilot. A renamed evaluation copy is explicitly identified. Learned-critic testing comes after reward checks, and neither the proposed critic nor these subsets have an evidenced production launch. External small-model recipe gains do not isolate the critic effect or establish transfer to Mochi."
+      },
+      "sourceIds": [
+        "M1524"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-24T03:14:34.390160+00:00",
+      "concept": {
+        "en": "A grader can accept its own key while rewarding a constant answer or rejecting equivalent correct phrasing."
+      },
+      "exercise": {
+        "en": "Which negative control reveals why reference-answer replay is insufficient?"
+      }
+    },
+    {
+      "id": "event-2026-12-23-rollout-engine-comparison-proposed",
+      "date": "2026-12-23",
+      "status": "planned",
+      "title": {
+        "en": "A serving-engine comparison will measure total update cost before proposing a switch"
+      },
+      "detail": {
+        "en": "A new plan asks whether SGLang would save enough total GPU-hours to justify replacing the current vLLM baseline. It contains no measured engine win or adopted switch. The staged comparison starts with response, token-score and route correctness, then matched serving workloads, then live RL with natural stopping. It proposes at least three paired repeats with alternating order, the same checkpoint and empty rollout queues. Task IDs, graders, family quotas, sampling, GPU allocation and sandbox capacity must match; weight refreshes must be verified on every rank. The cost measure includes learner and inference GPU time through final drain, retries and refreshes, divided by completed updates, alongside held-out quality and family-specific timeout/truncation rates. Numerical tolerances, update count and the minimum savings needed to cover engineering and maintenance remain to be agreed. This is preparation for the next run, not new throughput or quality evidence."
+      },
+      "sourceIds": [
+        "M1525"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-24T03:14:34.390160+00:00",
+      "concept": {
+        "en": "A fast server can still make an RL job expensive if learners wait, refreshes pause or retries multiply."
+      },
+      "exercise": {
+        "en": "What costs would a tokens-per-second-only comparison leave out?"
+      }
+    },
+    {
+      "id": "event-2026-12-23-review-limits",
+      "date": "2026-12-23",
+      "status": "unknown",
+      "title": {
+        "en": "Current post-training curves remain unavailable despite active preparation and recovery work"
+      },
+      "detail": {
+        "en": "The checked public sources do not establish a new completed main-run milestone today. SFT2 still has an open launch-report PR rather than a new completed-step or final-evaluation receipt; preparation and side-run recovery should not be relabeled main-run adoption. Hero design, status and incident threads, updated related work and the latest discovered December 7 standup were checked. Previously readable fixed reports remain byte-identical in this retrieval; guessed artifact URLs still returning 404 do not prove no report exists. Anonymous RL monitoring returns a null project. The readable finished hero-lce-log65536sq-step390k row is still measured November 9 at 03:22:20 UTC: step 393490, loss 0.8093996048, MFU 34.080571%, 29.181364 seconds per step, Paloma 0.7541284561 and UncheatableEval 0.4659174979 macro bits per byte. These are not December 23 progress; current RL/SFT2 loss, MFU and timing remain unknown. Yesterday’s full-suite result stays a separate fixed evaluation, not a live curve. Exact-author X discovery returned no rows and is only supplemental. Source-index queries initially failed and were successfully retried; no access failure was treated as no change."
+      },
+      "sourceIds": [
+        "M2",
+        "M3",
+        "M45",
+        "M1414",
+        "M1496",
+        "M1501"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-24T03:14:34.390160+00:00",
+      "concept": {
+        "en": "Evidence about a plan, a side test and the main run must retain different identities and observation times."
+      },
+      "exercise": {
+        "en": "Which explicit receipt would justify promoting a proposed repair to main-run adoption?"
+      }
+    },
     {
       "id": "event-2026-12-22-full-suite-published",
       "date": "2026-12-22",
