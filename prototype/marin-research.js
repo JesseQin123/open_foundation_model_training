@@ -1,5 +1,5 @@
 window.MARIN_RESEARCH = {
-  "snapshot": "2026-12-23",
+  "snapshot": "2026-12-24",
   "coverageStart": "2026-08-29",
   "language": "en",
   "importedThrough": "2026-09-22",
@@ -9154,6 +9154,24 @@ window.MARIN_RESEARCH = {
       "kind": "issue",
       "title": "Marin #13771",
       "url": "https://github.com/marin-community/marin/issues/13771"
+    },
+    {
+      "id": "M1526",
+      "kind": "pr",
+      "title": "Marin #13831",
+      "url": "https://github.com/marin-community/marin/pull/13831"
+    },
+    {
+      "id": "M1527",
+      "kind": "pr",
+      "title": "Marin #13841",
+      "url": "https://github.com/marin-community/marin/pull/13841"
+    },
+    {
+      "id": "M1528",
+      "kind": "issue",
+      "title": "Marin #13829",
+      "url": "https://github.com/marin-community/marin/issues/13829"
     }
   ],
   "claimGroups": [
@@ -9798,7 +9816,9 @@ window.MARIN_RESEARCH = {
           "December 22: A synthetic warm-start pilot is proposed for Mochi’s successor, with no training results yet. A new proposal asks whether a short synthetic training stage helps the next model learn ordinary text more efficiently.",
           "December 22: Snowball reproduction needs earlier checkpoints exported to an accessible format. An open request seeks Snowball checkpoints that other clusters can load before context extension.",
           "December 23: New RL data is held out of production until reward quality checks pass. A proposal keeps both UltraData splits out of the production mix while screening for misleading rewards.",
-          "December 23: A serving-engine comparison will measure total update cost before proposing a switch. A new plan asks whether SGLang would save enough total GPU-hours to justify replacing the current vLLM baseline."
+          "December 23: A serving-engine comparison will measure total update cost before proposing a switch. A new plan asks whether SGLang would save enough total GPU-hours to justify replacing the current vLLM baseline.",
+          "December 23: A new contest benchmark passes offline judge checks but has no model scores. An open proposal adds recent programming contests to help test problems newer than Big Mochi’s training data.",
+          "December 23: A proposed task filter reduces extreme repetition demands without fixing reward hacking. An open converter change would defer instruction tasks that demand unusually many keyword or placeholder repetitions."
         ]
       },
       "sourceIds": [
@@ -10180,7 +10200,9 @@ window.MARIN_RESEARCH = {
         "M1516",
         "M1517",
         "M1524",
-        "M1525"
+        "M1525",
+        "M1526",
+        "M1527"
       ],
       "reviewStatus": "reviewed"
     },
@@ -10282,7 +10304,8 @@ window.MARIN_RESEARCH = {
           "December 22: The blocked Mochi–Belay comparison relaunches on a replacement data store. The side comparison that previously trained zero steps now reports relaunches using an available replacement data store.",
           "December 22: A Packed Snowball side run reduces measured loops, but longer-context failures remain. A small post-training treatment reports fewer exact repeating tails and higher accuracy on its named test panels.",
           "December 22: A five-seed proxy test changes early neuron reliance without a clear quality gain. A follow-up now shows a temporary attention intervention can make early routed neurons matter more in a small model.",
-          "December 23: A Snowball recovery test restores the next update, but the next full-scale save still fails. A proposed checkpoint repair now passes small-model restore tests and a bounded 67B continuation."
+          "December 23: A Snowball recovery test restores the next update, but the next full-scale save still fails. A proposed checkpoint repair now passes small-model restore tests and a bounded 67B continuation.",
+          "December 23: A small-model study warns that recipe comparisons need repeated training runs. A public small-model study reports that error bars over evaluation items can overstate certainty when both recipes would be trained again."
         ]
       },
       "sourceIds": [
@@ -10627,7 +10650,8 @@ window.MARIN_RESEARCH = {
         "M1519",
         "M1520",
         "M1512",
-        "M1523"
+        "M1523",
+        "M1528"
       ],
       "reviewStatus": "reviewed"
     },
@@ -11043,7 +11067,8 @@ window.MARIN_RESEARCH = {
           "2026-12-21: Public monitoring still cannot independently show the new post-training curves. The reviewed public launch and experiment reports do not expose a current anonymous Big Mochi or SFT2 monitoring curve.",
           "December 22: Training overlap weakens the headline gain; unflagged benchmarks are not certified clean. The new report separates benchmarks with substantial training overlap from those without positive findings so far.",
           "December 22: New evaluation evidence is public, but current post-training telemetry remains hidden. The new evaluation package makes benchmark arithmetic independently checkable, while anonymous monitoring still does not expose a current RL or SFT2 training curve.",
-          "December 23: Current post-training curves remain unavailable despite active preparation and recovery work. The checked public sources do not establish a new completed main-run milestone today."
+          "December 23: Current post-training curves remain unavailable despite active preparation and recovery work. The checked public sources do not establish a new completed main-run milestone today.",
+          "December 23: No new main-run milestone is established by today’s checked evidence. The public review found active evaluation and task-preparation work, without a new completed SFT2 or main-run deployment receipt."
         ]
       },
       "sourceIds": [
@@ -11384,12 +11409,107 @@ window.MARIN_RESEARCH = {
         "M1507",
         "M1508",
         "M1496",
-        "M1501"
+        "M1501",
+        "M1523"
       ],
       "reviewStatus": "reviewed"
     }
   ],
   "updates": [
+    {
+      "id": "event-2026-12-24-fresh-contest-evaluation",
+      "date": "2026-12-24",
+      "status": "planned",
+      "title": {
+        "en": "A new contest benchmark passes offline judge checks but has no model scores"
+      },
+      "detail": {
+        "en": "An open proposal adds recent programming contests to help test problems newer than Big Mochi’s training data. It has verified judge plumbing offline, but could not launch evaluation-service smoke or full-population runs, so no model has been scored. The proposed fresh-contests set contains 47 ICPC-style problems from four contests dated September 26 through November 29, 2026, pinned at dataset revision c1fc77b9c54e7bc4f2ca733e9f8140fd92a41a23 under the reported CC BY-SA 4.0 package license. It reuses LiveCodeBench Pro prompts, grading environment and recipe with a distinct corpus identity. Accepted jury solutions pass all 47, sample-answer-printing programs fail all 47, and 230 of 232 known-wrong C++ submissions fail. The two accepted known-wrong submissions remain a limit, not a perfect-grader claim. Difficulty labels derive from contest standings rather than Codeforces ratings. A later contest date helps only when the evaluated checkpoint’s actual data cutoff and subsequent exposure are also checked. The PR is unmerged, and this is not a new Big Mochi score."
+      },
+      "sourceIds": [
+        "M1526"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-24T17:12:08.498778+00:00",
+      "concept": {
+        "en": "A benchmark needs both positive and negative judge controls before its model scores are interpretable."
+      },
+      "exercise": {
+        "en": "What do the two accepted known-wrong submissions prevent us from claiming?"
+      }
+    },
+    {
+      "id": "event-2026-12-24-count-filter-proposed",
+      "date": "2026-12-24",
+      "status": "planned",
+      "title": {
+        "en": "A proposed task filter reduces extreme repetition demands without fixing reward hacking"
+      },
+      "detail": {
+        "en": "An open converter change would defer instruction tasks that demand unusually many keyword or placeholder repetitions. It narrows one incentive for low-quality answers, but leaves the grader unchanged and has no measured RL effect. The proposed limits are keyword frequency above six and placeholders above eight, following ranges in a later training source. Of 14,973 pinned rows, main converts 14,358 and the branch 13,336, deferring 1,022 as unsupported rather than defective. Kept prompts and constraints stay unchanged. A reply repeating a keyword six times can still pass; letter counts and highlighted-section instructions are unchanged. The author had no access to the cited rollout archives, so the share of stuffed passes removed by these thresholds is unmeasured. No task set or lock changes until rebuild and relock, and the PR remains open and unmerged. This is preparation, not a repair adopted by the completed main run."
+      },
+      "sourceIds": [
+        "M1527"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-24T17:12:08.498778+00:00",
+      "concept": {
+        "en": "Reducing extreme task demands can change incentives without making the remaining reward reliable."
+      },
+      "exercise": {
+        "en": "Why does a converter patch not change an already frozen training task set?"
+      }
+    },
+    {
+      "id": "event-2026-12-24-training-seed-uncertainty",
+      "date": "2026-12-24",
+      "status": "experimental",
+      "title": {
+        "en": "A small-model study warns that recipe comparisons need repeated training runs"
+      },
+      "detail": {
+        "en": "A public small-model study reports that error bars over evaluation items can overstate certainty when both recipes would be trained again. It supports measuring training-seed variation in that setting, but does not change a current Marin gate or prove transfer to 535B training. The author combines public swarm, Delphi and DataDecide records with 202 own small Llama runs. On the named swarm repeats, paired item standard errors call 76%–87% of same-recipe pairs different on the 51-task OBE Easy BPB metric, against a nominal 5%; clustered unpaired item errors give 4%–13%. Reported full-seed Uncheatable BPB standard deviations are 0.0008–0.0014 across four public families at 8.6e18–4.7e19 compute. These describe those budgets and protocols, not a universal seed requirement. Shared seeds reduce variance in the author’s PyTorch grid but not Calvin’s TPU grid, and whether small-model accuracy predicts disjoint larger-task rankings better than perplexity remains open. This is an attributed research result, not an independent rerun or a production recipe result."
+      },
+      "sourceIds": [
+        "M1528"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-24T17:12:08.498778+00:00",
+      "concept": {
+        "en": "Uncertainty across questions and uncertainty across newly trained models answer different questions."
+      },
+      "exercise": {
+        "en": "Which repeat is needed if the decision is whether to retrain recipe A or recipe B?"
+      }
+    },
+    {
+      "id": "event-2026-12-24-review-boundaries",
+      "date": "2026-12-24",
+      "status": "unknown",
+      "title": {
+        "en": "No new main-run milestone is established by today’s checked evidence"
+      },
+      "detail": {
+        "en": "The public review found active evaluation and task-preparation work, without a new completed SFT2 or main-run deployment receipt. Current post-training loss, MFU and step time remain unavailable through anonymous RL monitoring, rather than being inferred from the old pretraining run. Mandatory Hero threads, related updated issues and PRs, and the latest discovered week-of-December-7 standup were rechecked. Previously readable fixed artifacts were byte-identical; guessed report paths returning 404 do not establish absence of other reports. The finished hero-lce-log65536sq-step390k row remains measured November 9 at 03:22:20 UTC: step 393490, loss 0.8093996048, MFU 34.080571%, 29.181364 seconds per step, Paloma 0.7541284561 and UncheatableEval 0.4659174979 macro bits per byte. These are not December 24 progress. The recovery proposal still reports the full-scale save-after-resume gap rather than a newly completed save. Tarsight was unavailable this run, so required exact-account social discovery could not be refreshed; no broader or substitute social search was used. This supplemental gap does not invalidate the primary-source review and must not be described as account silence."
+      },
+      "sourceIds": [
+        "M2",
+        "M3",
+        "M45",
+        "M1414",
+        "M1496",
+        "M1523",
+        "M1501"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-24T17:12:08.498778+00:00",
+      "concept": {
+        "en": "A missing supplemental discovery channel is an evidence limit, not evidence that nothing was posted."
+      },
+      "exercise": {
+        "en": "Which primary run receipt would change today’s main-run conclusion?"
+      }
+    },
     {
       "id": "event-2026-12-23-offloaded-restore-test",
       "date": "2026-12-23",
