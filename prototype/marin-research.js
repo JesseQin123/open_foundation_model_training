@@ -1,5 +1,5 @@
 window.MARIN_RESEARCH = {
-  "snapshot": "2026-12-24",
+  "snapshot": "2026-12-25",
   "coverageStart": "2026-08-29",
   "language": "en",
   "importedThrough": "2026-09-22",
@@ -9172,6 +9172,30 @@ window.MARIN_RESEARCH = {
       "kind": "issue",
       "title": "Marin #13829",
       "url": "https://github.com/marin-community/marin/issues/13829"
+    },
+    {
+      "id": "M1529",
+      "kind": "pr",
+      "title": "Marin #13849",
+      "url": "https://github.com/marin-community/marin/pull/13849"
+    },
+    {
+      "id": "M1530",
+      "kind": "pr",
+      "title": "Marin #13848",
+      "url": "https://github.com/marin-community/marin/pull/13848"
+    },
+    {
+      "id": "M1531",
+      "kind": "pr",
+      "title": "Marin #13878",
+      "url": "https://github.com/marin-community/marin/pull/13878"
+    },
+    {
+      "id": "M1532",
+      "kind": "pr",
+      "title": "Marin #13863",
+      "url": "https://github.com/marin-community/marin/pull/13863"
     }
   ],
   "claimGroups": [
@@ -9286,7 +9310,8 @@ window.MARIN_RESEARCH = {
           "December 22: A new full-suite report shows broader Big Mochi gains, with explicit protocol limits. Marin has published a benchmark-by-benchmark comparison of the starting supervised model and the completed RL run.",
           "December 22: Keeping each evaluation task on one replica improved the measured agent scores. The evaluation team reran Mochi after keeping a task’s turns on the same serving replica, allowing cached conversation work to be reused.",
           "December 22: The rollout audit withdraws several causal claims after rechecking its evidence. The run-audit author has corrected explanations that went beyond the checked records.",
-          "December 22: Long-context synthetic data is built, while the evaluation suite still has access gaps. A build report describes a new synthetic long-instruction component, providing concrete data supply for future context-extension studies."
+          "December 22: Long-context synthetic data is built, while the evaluation suite still has access gaps. A build report describes a new synthetic long-instruction component, providing concrete data supply for future context-extension studies.",
+          "December 23: Snowball v0.2 training recipes enter main while model publication remains separate. The repository accepted the training presets behind the reported Snowball v0.2 lineage."
         ]
       },
       "sourceIds": [
@@ -9747,7 +9772,9 @@ window.MARIN_RESEARCH = {
         "M1511",
         "M1512",
         "M1521",
-        "M1522"
+        "M1522",
+        "M1529",
+        "M1530"
       ],
       "reviewStatus": "reviewed"
     },
@@ -9818,7 +9845,9 @@ window.MARIN_RESEARCH = {
           "December 23: New RL data is held out of production until reward quality checks pass. A proposal keeps both UltraData splits out of the production mix while screening for misleading rewards.",
           "December 23: A serving-engine comparison will measure total update cost before proposing a switch. A new plan asks whether SGLang would save enough total GPU-hours to justify replacing the current vLLM baseline.",
           "December 23: A new contest benchmark passes offline judge checks but has no model scores. An open proposal adds recent programming contests to help test problems newer than Big Mochi’s training data.",
-          "December 23: A proposed task filter reduces extreme repetition demands without fixing reward hacking. An open converter change would defer instruction tasks that demand unusually many keyword or placeholder repetitions."
+          "December 23: A proposed task filter reduces extreme repetition demands without fixing reward hacking. An open converter change would defer instruction tasks that demand unusually many keyword or placeholder repetitions.",
+          "December 23: A Mochi evaluation proposal combines speculative decoding and dedicated serving. An open change proposes a DSpark drafter, session routing, prefix caching and a dedicated Terminal-Bench server for Mochi evaluations.",
+          "December 23: An alert proposal covers jobs that go silent during initialization. An open monitoring fix would page a running Hero root that stopped reporting before initialization finished."
         ]
       },
       "sourceIds": [
@@ -10202,7 +10231,9 @@ window.MARIN_RESEARCH = {
         "M1524",
         "M1525",
         "M1526",
-        "M1527"
+        "M1527",
+        "M1531",
+        "M1532"
       ],
       "reviewStatus": "reviewed"
     },
@@ -11068,7 +11099,8 @@ window.MARIN_RESEARCH = {
           "December 22: Training overlap weakens the headline gain; unflagged benchmarks are not certified clean. The new report separates benchmarks with substantial training overlap from those without positive findings so far.",
           "December 22: New evaluation evidence is public, but current post-training telemetry remains hidden. The new evaluation package makes benchmark arithmetic independently checkable, while anonymous monitoring still does not expose a current RL or SFT2 training curve.",
           "December 23: Current post-training curves remain unavailable despite active preparation and recovery work. The checked public sources do not establish a new completed main-run milestone today.",
-          "December 23: No new main-run milestone is established by today’s checked evidence. The public review found active evaluation and task-preparation work, without a new completed SFT2 or main-run deployment receipt."
+          "December 23: No new main-run milestone is established by today’s checked evidence. The public review found active evaluation and task-preparation work, without a new completed SFT2 or main-run deployment receipt.",
+          "December 23: Current public evidence does not establish a new completed main-run milestone. The checked sources distinguish an accepted Snowball recipe from pending model review and proposed Mochi evaluation changes."
         ]
       },
       "sourceIds": [
@@ -11416,6 +11448,100 @@ window.MARIN_RESEARCH = {
     }
   ],
   "updates": [
+    {
+      "id": "event-2026-12-25-snowball-recipe-accepted",
+      "date": "2026-12-25",
+      "status": "confirmed",
+      "title": {
+        "en": "Snowball v0.2 training recipes enter main while model publication remains separate"
+      },
+      "detail": {
+        "en": "The repository accepted the training presets behind the reported Snowball v0.2 lineage. This improves recipe inspectability but does not establish a public model release or final evaluation. PR 13849 merged December 25 at 11:49 UTC, adding Dr. Doom FTPO, multi-domain RLVR and its task builder. The selected FTPO step is 15 and the later RLVR selection is step 40 of a 50-step preset. The separate open catalog PR pins a77a78b47c7d23932a3a042f0535d8bfc5afba19 and says the model is private for review while the final three of 23 December-policy benchmarks finish. This is Snowball work, not adoption by the completed 535B Big Mochi run."
+      },
+      "sourceIds": [
+        "M1529",
+        "M1530"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-25T18:08:24.808629+00:00",
+      "concept": {
+        "en": "Recipe acceptance, model release and evaluation completion require separate receipts."
+      },
+      "exercise": {
+        "en": "Which evidence is still needed to call this a public model release?"
+      }
+    },
+    {
+      "id": "event-2026-12-25-evaluation-serving-proposed",
+      "date": "2026-12-25",
+      "status": "planned",
+      "title": {
+        "en": "A Mochi evaluation proposal combines speculative decoding and dedicated serving"
+      },
+      "detail": {
+        "en": "An open change proposes a DSpark drafter, session routing, prefix caching and a dedicated Terminal-Bench server for Mochi evaluations. No completed rerun or adopted main-training change is established. The author reports the old setup decoded at 20–26 tokens per second with 56–58% timeouts and cites a 2.11-times SPEED-Bench drafter result at k=4. That is not measured Terminal-Bench acceleration or accuracy. Probabilistic drafting and standard rejection verification are selected to preserve the target distribution. The PR remains unmerged; future scores need their serving protocol recorded before comparison with the prior full suite."
+      },
+      "sourceIds": [
+        "M1531"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-25T18:08:24.808629+00:00",
+      "concept": {
+        "en": "A faster serving setup can change deadline-limited scores without changing target weights."
+      },
+      "exercise": {
+        "en": "Why is a drafter speed result not a benchmark accuracy gain?"
+      }
+    },
+    {
+      "id": "event-2026-12-25-initialization-alert-pending",
+      "date": "2026-12-25",
+      "status": "planned",
+      "title": {
+        "en": "An alert proposal covers jobs that go silent during initialization"
+      },
+      "detail": {
+        "en": "An open monitoring fix would page a running Hero root that stopped reporting before initialization finished. It has query-level tests, but no deployed bridge image or observed production page is evidenced. The proposal shares the silence predicate between stall and telemetry rules, retaining the 45-minute startup allowance and five-minute pending period. Tests evaluate both routes on the same DuckDB database. The author reports 466 branch tests versus 464 on main, with a Docker-dependent test failing in both; Grafana itself did not evaluate the rules. Concurrent roots of one run still have a retry-coverage gap. Repository tests are not deployment evidence."
+      },
+      "sourceIds": [
+        "M1532"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-25T18:08:24.808629+00:00",
+      "concept": {
+        "en": "A tested alert query must still be deployed and exercised through its notification path."
+      },
+      "exercise": {
+        "en": "Which runtime check would demonstrate the new page reaches its destination?"
+      }
+    },
+    {
+      "id": "event-2026-12-25-review-limits",
+      "date": "2026-12-25",
+      "status": "unknown",
+      "title": {
+        "en": "Current public evidence does not establish a new completed main-run milestone"
+      },
+      "detail": {
+        "en": "The checked sources distinguish an accepted Snowball recipe from pending model review and proposed Mochi evaluation changes. SFT2 still lacks a new completed-step or final-quality receipt in the public launch PR. Mandatory Hero threads, related updated issues and the latest December-7 standup were rechecked. Previously readable fixed reports remain byte-identical; guessed URLs returning 404 do not prove no report exists. Anonymous RL monitoring returns a null project. The finished hero-lce-log65536sq-step390k row is still measured November 9 at 03:22:20 UTC: step 393490, loss 0.8093996048, MFU 34.080571%, 29.181364 seconds per step, Paloma 0.7541284561 and UncheatableEval 0.4659174979 macro bits per byte. These are historical, not December 25 progress. Current RL loss, MFU and timing remain unknown. Tarsight was unavailable and no substitute social search was used. Query delays were retried rather than treated as no change."
+      },
+      "sourceIds": [
+        "M2",
+        "M3",
+        "M45",
+        "M1414",
+        "M1496",
+        "M1501"
+      ],
+      "reviewStatus": "reviewed",
+      "checkedAt": "2026-12-25T18:08:24.808629+00:00",
+      "concept": {
+        "en": "An old measurement remains historical even when read again today."
+      },
+      "exercise": {
+        "en": "What new receipt would change the main-run conclusion?"
+      }
+    },
     {
       "id": "event-2026-12-24-fresh-contest-evaluation",
       "date": "2026-12-24",
